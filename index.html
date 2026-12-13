@@ -21,7 +21,8 @@ title: Purple
   {% if site.home_video and site.home_video != "" %}{% include video.html id=site.home_video title="Purple in 30 seconds" %}{% else %}<figure class="media"><div class="ph"><span class="play" aria-hidden="true">&#9654;</span>Video to come: Purple in 30 seconds. Set home_video in _config.yml</div></figure>{% endif %}
 </div></div></section>
 
-<section class="sec" id="squeeze"><div class="wrap">
+<section class="sec" id="squeeze"><div class="wrap sec-media flip">
+  {% include image.html src="/assets/img/rent-to-buy.jpg" alt="A street of terraced houses with cars parked along it" %}
   <div class="sec-head reveal">
     <h2>Why you pay more <span>and get less</span></h2>
     <p class="sec-lede">Most people don’t mind a business making a profit. What they object to is paying more every year for something that keeps getting worse.</p>
@@ -35,22 +36,28 @@ title: Purple
     <p class="kicker">Who the country works for</p>
     <h2>Earning, <span>not taking.</span></h2>
     <p class="sec-lede">You will be told the problem is your neighbour: the migrant down the road, the family on benefits, the young who won’t work or the old who won’t move. While we argue with each other, the people profiting from it carry on.</p>
-    <p class="sec-lede">We think the country should work for the people who keep it going. That means people who build things, teach, care for others, fix things or run a business. It also means the landlord who lets out a flat at a fair rent and keeps it in good repair.</p>
+    <p class="sec-lede">We think the country should work for the people who keep it going: people who build things, teach, care for others, fix things or run a business.</p>
+    <p class="sec-lede">That includes a fair deal for the landlord who has kept a flat in good repair. Under <a href="{{ '/policies/home/rent-to-buy/' | relative_url }}">Rent-to-Buy</a>, every tenant gradually buys the home they live in, so renting for life comes to an end. The landlord is repaid the full value of the home, and that value rises each year with inflation or wages, whichever is lower.</p>
     <p class="sec-lede">The problem is a wealthy few who own what the rest of us can’t do without, from water companies to thousands of homes, and use that to take more and give less. The rules let them do it, and we want to change the rules.</p>
     <p class="sec-lede">We want a country that works for more of us. Those who have more will pay more. Those who get rich by squeezing others, rather than by making or doing something useful, will be hit hardest.</p>
   </div>
 </div></section>
 
-<section class="statement"><div class="wrap reveal"><p>Divided, they take. <span>Together, we own.</span></p></div></section>
+<section class="statement photo" style="background-image:url('{{ '/assets/img/income-tax.jpg' | relative_url }}')"><div class="wrap reveal"><p>Divided, they take. <span>Together, we own.</span></p></div></section>
 
-<section class="sec tint" id="billionaires"><div class="wrap">
+<section class="sec tint" id="billionaires"><div class="wrap sec-media">
+  <div>
   <div class="sec-head reveal">
     <h2>Why billionaires <span>shouldn’t exist</span></h2>
     <p class="sec-lede">We want people to do well. A good career, a business you built, a home you own and something to leave your children are worth working for.</p>
-    <p class="sec-lede">Past a certain point, money stops buying a better life. There is only so much anyone can live in, eat or wear. Beyond that, a fortune can be spent on two things. One is power over newspapers, politicians and the rest of us. The other is buying up what other people need, so that it makes still more money.</p>
+    <p class="sec-lede">But past a certain point, more money cannot make your life any better. You can only live in so many houses, eat so many meals and wear so many clothes. A billion pounds is far beyond that point. Spent at £1,000 a day, it would last more than 2,700 years.</p>
+    <p class="sec-lede">What a fortune that size does buy is power: over politics, over the news and over the people who work for you. Elon Musk bought Twitter, renamed it X, and has used it to <a href="https://www.npr.org/2025/01/07/g-s1-41296/starmer-attacks-elon-musk">call for a new election and for the Prime Minister to be jailed</a>.</p>
+    <p class="sec-lede">It happens here too. In September 2026 two crypto billionaires <a href="https://www.irishnews.com/news/uk/crypto-billionaires-want-nothing-in-exchange-for-72m-donations-says-reform-CXFHVDMDHFIFPKRXHF3XJBWLZU/">gave Reform UK £36 million each</a>. Together that is about three-quarters of what every party spent at the 2024 general election. Lord Sainsbury has given <a href="https://bylinetimes.com/2024/08/21/labour-donors-general-election/">more than £30 million</a> to Labour, the Liberal Democrats and other political causes over a decade. Whichever party gets the money, no ordinary voter can match it.</p>
     <p class="sec-lede">Nobody earns a billion pounds through their own work. We are still working out the best policies to end fortunes on that scale, and we will publish them when we have.</p>
   </div>
   <a class="btn violet" href="{{ '/policies/money/wealth/' | relative_url }}">Where we’ve got to</a>
+  </div>
+  {% include image.html src="/assets/img/wealth.jpg" alt="Office towers of the City of London" %}
 </div></section>
 
 <section class="sec" id="promises"><div class="wrap">
