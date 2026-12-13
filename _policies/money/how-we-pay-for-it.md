@@ -93,16 +93,18 @@ If tax doesn't pay for spending in the household sense, why tax at all? Tax does
 
 **We bring changes in step by step.** The Debt Jubilee starts in year two, after a year of setting up. Civil service pay rises over five years. New civilian research funding is phased in over five years. Nothing hits the economy all at once.
 
-**We put the brake in law.** Under our Inflation Brake Rule, the brake is not left to a minister's judgement.
+**We put the brake in law.** Under our Inflation Brake Rule, the brake is not left to a minister's judgement alone.
 
 - **The trigger.** Underlying inflation, which leaves out energy and food prices, stays above 3.5% for two quarters in a row.
-- **The referee.** An independent Fiscal Council, which replaces the Office for Budget Responsibility, confirms the trigger has been met. It also decides whether the cause is spending at home or a shock from abroad.
+- **The referee.** An independent Fiscal Council, which replaces the Office for Budget Responsibility, confirms the trigger has been met. It also publishes its judgement on the cause: spending at home, or a shock from abroad.
+- **If a minister disagrees,** they must set out their reasons to Parliament and win a vote in the Commons, within about ten sitting days. If they lose, or no vote is held, the Council's judgement stands.
+- **No blaming abroad for ever.** A ruling that the cause is abroad lasts three months and must then be made again. After a year above 3.5%, the measures for a cause at home apply, whatever has been decided.
 - **If the cause is at home,** the government must act within 60 days, using measures agreed in advance and in this order. First, slow down programmes that are still being phased in. Second, raise contributions into everyone's Sovereign Wealth Fund pension pot for a set period. That money is not lost. It comes back to you as savings. Third, add a temporary surcharge on the top income tax bands and on large financial portfolios.
 - **If the cause is abroad,** such as a jump in energy prices, we respond with targeted measures such as price caps, windfall taxes and help with essentials. Raising taxes on everyone would only make families poorer without fixing the cause.
-- **What is never cut.** Income protection payments and the payment for each child are never used as a brake.
+- **What is never cut.** Income protection, disability support, the state pension and child payments are never used as a brake.
 - **It works both ways.** If inflation stays below 1% and unemployment is rising, the brake comes off.
 
-The Bank of England still sets interest rates, but as a backstop. Its main job becomes keeping borrowing costs low and steady. Higher interest rates hit mortgage holders, renters and small businesses first, so we would rather use tax and timing.
+The Bank of England still sets interest rates, but as a backstop. Its remit changes so that tax and spending are the first tool against rising prices. Higher interest rates hit mortgage holders, renters and small businesses first, so we would rather use tax and timing.
 
 **We tackle the costs that come from extraction.** A large share of what people pay goes on rent and interest, not on things being made. Rent-to-buy turns rent into ownership, and the Debt Jubilee clears household debt. These reduce what families pay to people who own things, not to people who make things.
 
