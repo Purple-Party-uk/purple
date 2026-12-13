@@ -4,7 +4,7 @@ nav: home
 title: Purple
 ---
 {% comment %}
-  Homepage = the vision. Order: hero, six goals, how we get there, how we pay for it, our first year, join and donate.
+  Homepage = the story first. Order: hero, film, why you pay more and get less, earning not taking, slogan band, billionaires, six goals, how we're different, time to live (money), how we get there, our first year, who we are, where our money comes from, join and donate.
   Promises come from _data/promises.yml; the timeline from _data/plan.yml.
 {% endcomment %}
 <section class="hero2">
@@ -12,7 +12,7 @@ title: Purple
   <div class="wrap hero2-inner">
     <p class="kicker on-dark reveal">Our vision for Britain</p>
     <h1 class="reveal">The country got richer. You didn’t. <em>Let’s change that.</em></h1>
-    <p class="hero2-sub reveal">A Britain that belongs to the people who live and work in it. This is our plan to build it, step by step, with what each step costs and how we pay for it.</p>
+    <p class="hero2-sub reveal">Most of us work because we have to, and working people always have. Nobody handed us the vote, the weekend, holiday pay or the NHS. People organised and fought for them, and that is still how things get better.</p>
     <div class="ctas reveal"><a class="btn" href="{{ '/plan/' | relative_url }}">See how we get there</a><a class="btn light" href="{{ '/join/' | relative_url }}">Join Purple</a></div>
   </div>
 </section>
@@ -21,11 +21,43 @@ title: Purple
   {% if site.home_video and site.home_video != "" %}{% include video.html id=site.home_video title="Purple in 30 seconds" %}{% else %}<figure class="media"><div class="ph"><span class="play" aria-hidden="true">&#9654;</span>Video to come: Purple in 30 seconds. Set home_video in _config.yml</div></figure>{% endif %}
 </div></div></section>
 
+<section class="sec" id="squeeze"><div class="wrap">
+  <div class="sec-head reveal">
+    <h2>Why you pay more <span>and get less</span></h2>
+    <p class="sec-lede">Most people don’t mind a business making a profit. What they object to is paying more every year for something that keeps getting worse.</p>
+    <p class="sec-lede">Take renting. There are decent landlords, but too many put the rent up every year and leave repairs undone. Meanwhile your rent pays off the mortgage on a house you will never own.</p>
+    <p class="sec-lede">The same happens with the things we all depend on. For years, water companies paid out to their shareholders instead of fixing pipes and sewers. In April 2025 household water bills went up by <a href="https://www.water.org.uk/annual-average-bill-changes-2025-2026">an average of 26%</a>, yet in 2025 sewage still poured into our rivers and seas for <a href="https://www.gov.uk/government/news/fewer-and-shorter-storm-overflow-spills-in-2025-new-monitoring-data-shows">almost 1.9 million hours</a>.</p>
+  </div>
+</div></section>
+
+<section class="sec tint" id="earning"><div class="wrap">
+  <div class="sec-head reveal">
+    <p class="kicker">Who the country works for</p>
+    <h2>Earning, <span>not taking.</span></h2>
+    <p class="sec-lede">You will be told the problem is your neighbour: the migrant down the road, the family on benefits, the young who won’t work or the old who won’t move. While we argue with each other, the people profiting from it carry on.</p>
+    <p class="sec-lede">We think the country should work for the people who keep it going. That means people who build things, teach, care for others, fix things or run a business. It also means the landlord who lets out a flat at a fair rent and keeps it in good repair.</p>
+    <p class="sec-lede">The problem is a wealthy few who own what the rest of us can’t do without, from water companies to thousands of homes, and use that to take more and give less. The rules let them do it, and we want to change the rules.</p>
+    <p class="sec-lede">We want a country that works for more of us. Those who have more will pay more. Those who get rich by squeezing others, rather than by making or doing something useful, will be hit hardest.</p>
+  </div>
+</div></section>
+
+<section class="statement"><div class="wrap reveal"><p>Divided, they take. <span>Together, we own.</span></p></div></section>
+
+<section class="sec tint" id="billionaires"><div class="wrap">
+  <div class="sec-head reveal">
+    <h2>Why billionaires <span>shouldn’t exist</span></h2>
+    <p class="sec-lede">We want people to do well. A good career, a business you built, a home you own and something to leave your children are worth working for.</p>
+    <p class="sec-lede">Past a certain point, money stops buying a better life. There is only so much anyone can live in, eat or wear. Beyond that, a fortune can be spent on two things. One is power over newspapers, politicians and the rest of us. The other is buying up what other people need, so that it makes still more money.</p>
+    <p class="sec-lede">Nobody earns a billion pounds through their own work. We are still working out the best policies to end fortunes on that scale, and we will publish them when we have.</p>
+  </div>
+  <a class="btn violet" href="{{ '/policies/money/wealth/' | relative_url }}">Where we’ve got to</a>
+</div></section>
+
 <section class="sec" id="promises"><div class="wrap">
   <div class="sec-head reveal">
-    <p class="kicker">The Britain we’re building</p>
+    <p class="kicker">What we build together</p>
     <h2>Six promises. <span>Yes, we have a plan.</span></h2>
-    <p class="sec-lede">Imagine a Britain where your rent builds a home you own, and your work builds savings that are yours. Where no one is one bad month away from losing everything, and no one grows rich just by sitting on what they already have. Where the things we all depend on, from energy and water to the trains and the NHS, are run for the people who use them. Where politics answers to voters, not donors, and your rights do not depend on being in the majority. A country that makes things, and shares what it makes.</p>
+    <p class="sec-lede">On our own, most of us will never own much more than what we earn this month. Together we can own our homes, our water and our energy, and a fund that pays our pensions. Here is what that looks like.</p>
   </div>
   <ol class="promises">
   {% for p in site.data.promises limit:6 %}{% assign stg = nil %}{% if p.stage %}{% assign stg = site.data.plan.stages | where: "id", p.stage | first %}{% endif %}
@@ -45,7 +77,34 @@ title: Purple
   {% include image.html src="/assets/img/home-classroom.jpg" alt="A teacher writing on a blackboard in front of a classroom" %}
 </div></section>
 
-<section class="sec" id="road"><div class="wrap">
+
+
+<section class="sec tint" id="different"><div class="wrap">
+  <div class="sec-head reveal">
+    <h2>How we’re <span>different</span></h2>
+  </div>
+  <div class="fy-grid">
+    <a class="fy reveal" href="{{ '/policies/home/rent-to-buy/' | relative_url }}"><span class="fy-k">01</span><h3>Everyone an owner</h3><p>We tax the largest fortunes, but we also want you to own things. Your rent buys you a share of your home through Rent-to-Buy. You get a pot in the national wealth fund in your own name. Your mortgage comes from a lender owned by its members.</p><span class="fy-go">How Rent-to-Buy works</span></a>
+    <a class="fy reveal" href="{{ '/policies/democracy/' | relative_url }}"><span class="fy-k">02</span><h3>Cleaning up politics</h3><p>Politics should answer to voters, not to donors, lobbyists or newspaper owners. Our plan ends all donations to parties except from individual voters, capped at £50 every six months. It bans second jobs and gifts for MPs, replaces the House of Lords, caps how much of the news any one owner controls, and punishes those who knowingly spread misinformation.</p><span class="fy-go">Read our plan to clean up politics</span></a>
+    <a class="fy reveal" href="{{ '/how-we-pay-for-it/' | relative_url }}"><span class="fy-k">03</span><h3>Honest about cost</h3><p>Every step in our plan comes with what it costs and the tax that pays for it. Where we haven’t worked something out yet, we say so.</p><span class="fy-go">How we pay for it</span></a>
+  </div>
+</div></section>
+
+<section class="sec" id="pay"><div class="wrap">
+  <div class="sec-head reveal">
+    <p class="kicker">What changes for you</p>
+    <h2>Time <span>to live.</span></h2>
+    <p class="sec-lede">Nobody should be one bad month away from losing everything, or have to take any job at any price to keep a roof over their head. As output per hour rises, the working week gets shorter.</p>
+    <p class="sec-lede">Most of the tax burden moves off work. The first £20,000 you earn is tax-free, and National Insurance goes.</p>
+    <p class="sec-lede"><b>No VAT on everyday spending.</b> Clothes, phone bills, petrol and repairs come with 20% less tax at the till. The law will make sure shops pass the cut on. VAT stays only on luxuries, gambling, tobacco and alcohol.</p>
+    <p class="sec-lede"><b>For businesses:</b> if you don’t sell luxuries, gambling, tobacco or alcohol, you stop collecting VAT. No more registration, and no more quarterly returns.</p>
+    <p class="sec-lede">A government is not a household. It creates the pounds it spends, and tax takes pounds back out, so that spending doesn’t push up prices. The real limit is what Britain can make and do, not money.</p>
+  </div>
+  <p class="note pay-note">For every step in the plan, we will publish what it costs and how we keep prices steady while we do it. Our costings are best estimates, and we show our working so you can check them.</p>
+  <a class="btn violet" href="{{ '/how-we-pay-for-it/' | relative_url }}">How we pay for it</a>
+</div></section>
+
+<section class="sec tint" id="road"><div class="wrap">
   <div class="sec-head split reveal">
     <div><p class="kicker">How we get there</p>
     <h2>Year one, we start. <span>By year five, you’ll feel it.</span></h2></div>
@@ -65,21 +124,6 @@ title: Purple
   {% endfor %}
   </ol>
   <a class="btn violet" href="{{ '/plan/' | relative_url }}">Read the full plan</a>
-</div></section>
-
-<section class="sec tint" id="pay"><div class="wrap">
-  <div class="sec-head reveal">
-    <h2>How we pay for it</h2>
-    <p class="sec-lede">A government is not a household. It creates the pounds it spends, and tax takes pounds back out, so that spending doesn’t push up prices. The real limit is what Britain can make and do, not money.</p>
-    <p class="sec-lede">We tax what people take, not what they make. The first £20,000 you earn is tax-free, and National Insurance goes. The bill moves to land, large fortunes and the biggest businesses.</p>
-  </div>
-  <ul class="pay-steps reveal">
-    <li><b>From year 1:</b> close loopholes, tax gains from wealth the same as wages, a minimum tax on fortunes above £5 million, and a surcharge on share buybacks.</li>
-    <li><b>From years 2–5:</b> one Business Value Tax replaces VAT, corporation tax and employers’ National Insurance. A land tax replaces business rates. A fairer property tax replaces council tax and stamp duty.</li>
-    <li><b>Throughout:</b> an independent Fiscal Council checks the numbers, and an Inflation Brake in law tells the government what to do if prices rise too fast.</li>
-  </ul>
-  <p class="note pay-note">For every step in the plan, we will publish what it costs and how we keep prices steady while we do it. Our costings are best estimates, and we show our working so you can check them.</p>
-  <a class="btn violet" href="{{ '/how-we-pay-for-it/' | relative_url }}">How we pay for it</a>
 </div></section>
 
 {% assign fy_bills = site.bills | where_exp: "b", "b.first_year != false" %}
@@ -103,9 +147,20 @@ title: Purple
     <p class="kicker">Who we are</p>
     <blockquote class="leader-quote big">{{ L.quote }}</blockquote>
     <p class="leader-sign"><b>{{ L.name }}</b>, {{ L.role }}</p>
-    <p class="sec-lede">Purple is a new party, run by people with jobs and lives outside politics. Every donor over £1,000 is named, and every interest is declared.</p>
+    <p class="sec-lede">Purple is a new party, run by people with jobs and lives outside politics. Every interest is declared.</p>
     <a class="btn violet" href="{{ '/about/' | relative_url }}">Meet the team</a>
   </div>
+</div></section>
+
+<section class="sec" id="money"><div class="wrap">
+  <div class="sec-head reveal">
+    <p class="kicker">Where our money comes from</p>
+    <h2>Open about every pound</h2>
+    <p class="sec-lede">For forty years, the tax system and the rules of the market have rewarded people who take more than they make. We want to change those rules.</p>
+    <p class="sec-lede">Until the law changes, Purple needs donations to exist, like every other party. What we can do now is be open about them. We publish every donor who gives more than £1,000, and no donation, however large, buys access to anyone in Purple.</p>
+    <p class="sec-lede">If what you’ve read here makes sense to you, join us.</p>
+  </div>
+  <a class="btn violet" href="{{ '/donate/' | relative_url }}">See who funds us</a>
 </div></section>
 
 <section class="involve"><div class="wrap involve-grid">
