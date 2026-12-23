@@ -984,3 +984,8 @@ body.dark-top:not(.scrolled) .menu .donate.active{background:var(--violet);color
 .stance p{max-width:680px;}
 .stance .big{margin-top:0;}
 .stance .plink{display:inline-block;margin-top:8px;}
+
+/* Still to come notice (written by purple_admin) */
+.soon-note{margin:0 0 32px;padding:18px 22px;border-left:4px solid var(--teal);background:var(--wash);border-radius:0 6px 6px 0;}
+.soon-note p,.body .soon-note p{margin:0 0 6px;font-family:inherit;font-weight:600;}
+.soon-note ul,.body .soon-note ul{margin:0;padding-left:20px;}

@@ -17,6 +17,7 @@ Static site built with Jekyll. GitHub Pages builds it for you: no software to in
 | The 12 policy areas | `_themes/*.md` ("What we stand for" statement goes in the body, below the `---`) |
 | A policy | `_policies/<area>/<policy>.md` (summary at the top, full text below the `---`) |
 | A bill (Parts, clauses, schedules) | `_bills/*.md` (explanatory notes go below the `---`) |
+| Agencies | `_agencies/*.md` (written by purple_admin) |
 | Speeches & Writing list | `_data/writing.yml` |
 | Donation figures and donors over £1,000 | `_data/donations.yml` (set `example: false` once real) |
 | Home, About, Donate, Join, Privacy pages | `index.html`, `about.html`, `donate.html`, `join.html`, `privacy.html` |
