@@ -12,21 +12,15 @@ We pay off up to £100,000 of every adult's household debt, once, starting with 
 
 ## Delivery
 
-Year 1 is the first year of a Purple government. Each session of Parliament is counted as one year.
-
-**The policy** starts in Year 2 and is fully running in Year 6.
+We have not yet decided when this happens.
 
 ### The bill
 
-| Bill | Introduced | Becomes law | Comes into force |
-|---|---|---|---|
-| Debt Jubilee Bill | Not set yet | Not set yet | Not set yet |
+- Debt Jubilee Bill
 
 ### The public body
 
-| Body | What it is | Set up in | Operating from |
-|---|---|---|---|
-| Jubilee Agency | New | By Year 1 | Year 1 |
+- Jubilee Agency
 
 ## Impact
 

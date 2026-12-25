@@ -18,11 +18,9 @@ image: "/assets/img/uploads/p10.jpg"
 image_alt: "Receipts"
 image_credit: "NIKON CORPORATION, NIKON D50"
 video: "LxJW7hl8oqM"
-still_to_come:
-  text: "Still to come. We are still working on these parts:"
-  items:
-    - { name: "Debt Jubilee Bill", kind: bill }
-    - { name: "Jubilee Agency", kind: agency }
+pending:
+  - { name: "Debt Jubilee Bill", kind: bill }
+  - { name: "Jubilee Agency", kind: agency }
 ---
 
 ## The problem
