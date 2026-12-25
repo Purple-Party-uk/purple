@@ -50,7 +50,7 @@ Nav: The Plan · Policies · First Year · Join. The homepage is the vision.
 
 | Content | File |
 |---|---|
-| Six homepage promises and their tests | purple_admin, Timeline, The public Plan (it writes `_data/promises.yml`) |
+| Homepage promises and their tests | purple_admin, Timeline, The public Plan (it writes `_data/promises.yml`) |
 | The Plan: stages, front-page timeline and what we introduce when | purple_admin, Timeline, The public Plan (it writes `_data/plan.yml`) |
 | Status labels (Vision · Costed brief · Draft bill) | `_data/status.yml` |
 | Cost tiers (Low / Medium / High) | `_data/cost_tiers.yml` |

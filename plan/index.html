@@ -64,12 +64,12 @@ lede: "What changes, and when. Each step pays for the next."
 </div></section>
 
 {% comment %} Only promises whose test has been written. {% endcomment %}
-{% assign tested = 0 %}{% capture tests %}{% for p in site.data.promises limit:6 %}{% assign t0 = p.test | slice: 0, 1 %}{% if p.test and p.test != "" and t0 != "[" %}{% assign tested = tested | plus: 1 %}{% assign stg = site.data.plan.stages | where: "id", p.stage | first %}
+{% assign tested = 0 %}{% capture tests %}{% for p in site.data.promises %}{% assign t0 = p.test | slice: 0, 1 %}{% if p.test and p.test != "" and t0 != "[" %}{% assign tested = tested | plus: 1 %}{% assign stg = site.data.plan.stages | where: "id", p.stage | first %}
       <tr><td><strong>{{ p.promise }}</strong></td><td>{{ p.test }}</td><td><a href="#{{ p.stage }}">{{ stg.label }}</a></td></tr>{% endif %}{% endfor %}{% endcapture %}
 {% if tested > 0 %}<section class="sec tint" id="tests"><div class="wrap">
   <div class="sec-head">
     <p class="kicker">Hold us to it</p>
-    <h2>{% if tested == 6 %}Six promises. <span>Six tests you can check.</span>{% else %}Our promises. <span>Tests you can check.</span>{% endif %}</h2>
+    <h2>{% if tested > 1 and tested == site.data.promises.size %}{% capture pn %}{% include count-word.html n=tested %}{% endcapture %}{% assign pn = pn | strip %}{{ pn }} promises. <span>{{ pn }} tests you can check.</span>{% else %}Our promises. <span>Tests you can check.</span>{% endif %}</h2>
   </div>
   <div class="table-scroll"><table class="ptable tests">
     <thead><tr><th scope="col">Promise</th><th scope="col">The test</th><th scope="col">By</th></tr></thead>

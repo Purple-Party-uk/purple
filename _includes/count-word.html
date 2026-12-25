@@ -1,0 +1,1 @@
+{% comment %} include.n as a capitalised word up to twelve, then as a number. {% endcomment %}{% assign cw = "One,Two,Three,Four,Five,Six,Seven,Eight,Nine,Ten,Eleven,Twelve" | split: "," %}{% if include.n > 0 and include.n <= 12 %}{% assign cwi = include.n | minus: 1 %}{{ cw[cwi] }}{% else %}{{ include.n }}{% endif %}
