@@ -2,7 +2,7 @@
 key: income-tax
 theme: money
 order: 1
-title: "Income tax reform"
+title: "Income Tax Reform"
 summary: "Pay no income tax on your first £20,000, with rates rising step by step above that."
 bills: ['tax-bill']
 # paper: /assets/papers/income-tax.pdf   # full policy paper; uncomment once uploaded
