@@ -1,6 +1,6 @@
 ---
 key: rent-to-buy
-theme: home
+theme: "money"
 order: 1
 title: "Rent to buy"
 summary: "Every rent payment buys you a share of your home, and within 25 years it is yours."
@@ -8,12 +8,15 @@ bills: []
 # paper: /assets/papers/rent-to-buy.pdf   # full policy paper; uncomment once uploaded
 flagship: true
 flag_order: 2
-costing: not-yet-costed
 costing_note: "The Debt Jubilee is costed in its own policy. The running costs, the maintenance payments, the money the Sovereign Wealth Fund ties up and the returns it gives up have not yet been modelled."
 image: /assets/img/rent-to-buy.jpg
 image_alt: "A street of Victorian terraced houses with cars parked along both sides"
 image_position: "center 55%"
 # video: YOUTUBE_ID             # uncomment and paste the video ID
+paper: "/papers/home/rent-to-buy/"
+pending:
+  - { name: "Rent-to-Buy Bill", kind: bill }
+  - { name: "National Housing Maintenance Agency", kind: agency }
 ---
 
 ## The problem
