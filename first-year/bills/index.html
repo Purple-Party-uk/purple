@@ -5,7 +5,7 @@ title: The Bills
 heading: "The Bills"
 parent_title: "Our first year"
 parent_url: /first-year/
-lede: "The laws we would pass in our first year. We aim to publish between 25 and 40. Each one links to the policy it delivers."
+lede: "The laws we would pass in our first year. Each one links to the policy it delivers."
 ---
 {% assign fy_bills = site.bills | where_exp: "b", "b.first_year != false" %}
 {% assign themes = site.themes | sort: "order" %}
@@ -16,10 +16,11 @@ lede: "The laws we would pass in our first year. We aim to publish between 25 an
     <label><span>Status</span><select id="bstatus"><option value="">Any status</option>{% for s in site.data.status %}<option value="{{ s.key }}">{{ s.label }}</option>{% endfor %}</select></label>
     <label><span>Costs money</span><select id="bcost"><option value="">Either</option><option value="yes">Yes</option><option value="no">No</option><option value="tbc">Not yet known</option></select></label>
   </div>
-  <p class="bill-count" id="bcount" aria-live="polite">{{ fy_bills.size }} bills</p>
+  <p class="note">{% include fy-count.html %}</p>
+  <p class="bill-count" id="bcount" aria-live="polite">{{ fy_bills.size }} bill{% if fy_bills.size != 1 %}s{% endif %}</p>
   <div class="table-scroll"><table class="ptable" id="btable">
     <thead><tr><th scope="col">Bill</th><th scope="col">What it does</th><th scope="col">Area</th><th scope="col">Status</th><th scope="col">Costs money</th><th scope="col">Policy</th></tr></thead>
-    <tbody>{% for b in fy_bills %}{% include status-of.html doc=b %}{% assign btheme = "" %}{% assign th = nil %}{% if b.theme %}{% assign btheme = b.theme %}{% elsif b.policies.size > 0 %}{% assign fp = site.policies | where: "key", b.policies[0] | first %}{% if fp %}{% assign btheme = fp.theme %}{% endif %}{% endif %}{% if btheme != "" %}{% assign th = site.themes | where: "key", btheme | first %}{% endif %}{% if b.costs_money == true %}{% assign bc = "yes" %}{% elsif b.costs_money == false %}{% assign bc = "no" %}{% elsif b.costs_money %}{% assign bc = b.costs_money %}{% else %}{% assign bc = "tbc" %}{% endif %}
+    <tbody>{% for b in fy_bills %}{% include status-of.html doc=b %}{% assign btheme = "" %}{% assign th = nil %}{% if b.theme %}{% assign btheme = b.theme %}{% assign th = site.themes | where: "key", btheme | first %}{% endif %}{% if th == nil and b.policies.size > 0 %}{% assign fp = site.policies | where: "key", b.policies[0] | first %}{% if fp.theme %}{% assign btheme = fp.theme %}{% assign th = site.themes | where: "key", btheme | first %}{% endif %}{% endif %}{% if b.costs_money == true %}{% assign bc = "yes" %}{% elsif b.costs_money == false %}{% assign bc = "no" %}{% elsif b.costs_money %}{% assign bc = b.costs_money %}{% else %}{% assign bc = "tbc" %}{% endif %}
       <tr data-theme="{{ btheme }}" data-status="{{ st_key }}" data-cost="{{ bc }}" data-text="{{ b.title | append: ' ' | append: b.summary | downcase | escape }}">
         <td><a href="{{ b.url | relative_url }}"><strong>{{ b.title }}</strong></a></td>
         <td>{{ b.summary }}</td>

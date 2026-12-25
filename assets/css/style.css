@@ -779,8 +779,8 @@ h2.mini{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:upper
 
 /* Bills tools */
 .bill-tools{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:12px;margin-bottom:20px;}
-.bill-tools label{display:flex;flex-direction:column;gap:6px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
-.bill-tools input,.bill-tools select{font:inherit;font-size:16px;text-transform:none;letter-spacing:0;font-weight:400;color:var(--ink);padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);}
+.bill-tools label{display:flex;min-width:0;flex-direction:column;gap:6px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+.bill-tools input,.bill-tools select{width:100%;min-width:0;box-sizing:border-box;font:inherit;font-size:16px;text-transform:none;letter-spacing:0;font-weight:400;color:var(--ink);padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);}
 .bill-tools input:focus,.bill-tools select:focus{border-color:var(--violet);outline:none;}
 .bill-count{font-size:14.5px;color:var(--muted);margin:0 0 8px;}
 

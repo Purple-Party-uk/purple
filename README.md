@@ -55,7 +55,8 @@ Nav: The Plan · Policies · First Year · Join. The homepage is the vision.
 | Status labels (Vision · Costed brief · Draft bill) | `_data/status.yml` |
 | Cost tiers (Low / Medium / High) | `_data/cost_tiers.yml` |
 | First Budget scorecard | `_data/budget.yml` |
-| King's Speech text | `first-year/kings-speech/index.html` |
+| King's Speech text | purple_admin, Timeline, King's Speech for session 1 (it writes `_data/kings_speech.yml`) |
+| How many first-year bills are planned | purple_admin, Timeline (it writes `_data/first_year.yml`) |
 
 Status is worked out automatically: "Draft bill" once any clause has text, "Costed brief" once the policy has `costing:`, otherwise "Vision". Set `status:` in a policy or bill to override.
 
@@ -72,5 +73,5 @@ Timing labels come from a fixed set tied to the Plan stages in `_data/plan.yml`.
 | `when: [years2-5, beyond]` | Phased, Year 2 onwards |
 
 An unrecognised key shows TBC. The stages' `id`, `timing`, `from` and `to` are fixed, and purple_admin uses the same ones.
-Bills are listed under First Year unless they set `first_year: false`. Add `theme:` and `costs_money: yes | no` to a bill to fill the Bills table.
+Bills are listed under First Year unless they set `first_year: false`. purple_admin writes that line, `theme:` and `costs_money:`. Until the speech or the Budget has content, their pages say they are being prepared.
 `/bills/` redirects to `/first-year/bills/`. Individual bill pages stay at `/bills/<key>/`.

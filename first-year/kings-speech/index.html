@@ -10,16 +10,15 @@ lede: "The programme we would set out for the first session of Parliament."
 {% assign fy_bills = site.bills | where_exp: "b", "b.first_year != false" %}
 <section class="sec"><div class="wrap">
   <article class="body speech">
-    {% comment %} Replace the placeholder paragraphs below with the speech text. {% endcomment %}
-    <p><span class="phtxt">[Opening of the speech: the purpose of this Government’s first session.]</span></p>
-    <p><span class="phtxt">[Section on the economy, tax and the first Budget.]</span></p>
-    <p><span class="phtxt">[Section on homes, work and public services.]</span></p>
-    <p><span class="phtxt">[Section on democracy, justice and Britain’s place in the world.]</span></p>
-    <p><span class="phtxt">[Closing.]</span></p>
+    {% comment %} Written by purple_admin (_data/kings_speech.yml). The first mention of a published bill in each paragraph becomes a link. {% endcomment %}
+    {% for p in site.data.kings_speech.paragraphs %}{% if p.heading %}<h2>{{ p.heading | escape }}</h2>
+    {% else %}{% assign line = p.text | escape %}{% for b in site.bills %}{% assign name = b.title | escape %}{% if line contains name %}{% capture to %}<a href="{{ b.url | relative_url }}">{{ name }}</a>{% endcapture %}{% assign line = line | replace_first: name, to %}{% endif %}{% endfor %}<p>{{ line }}</p>
+    {% endif %}{% else %}<p>Our first King’s Speech is being prepared. {% if fy_bills.size > 0 %}The bills published so far are below.{% endif %}</p>
+    {% endfor %}
   </article>
 </div></section>
-<section class="sec tint" id="bills"><div class="wrap">
-  <div class="sec-head split"><div><p class="kicker">Announced in the speech</p><h2>The Bills</h2></div><a class="plink" href="{{ '/first-year/bills/' | relative_url }}">Filter and search all the Bills</a></div>
+{% if fy_bills.size > 0 %}<section class="sec tint" id="bills"><div class="wrap">
+  <div class="sec-head split"><div><p class="kicker">Our first session</p><h2>The Bills</h2></div><a class="plink" href="{{ '/first-year/bills/' | relative_url }}">Filter and search all the Bills</a></div>
   <div class="table-scroll"><table class="ptable">
     <thead><tr><th scope="col">Bill</th><th scope="col">What it does</th><th scope="col">Policy</th><th scope="col">Status</th></tr></thead>
     <tbody>{% for b in fy_bills %}{% include status-of.html doc=b %}
@@ -28,4 +27,4 @@ lede: "The programme we would set out for the first session of Parliament."
         <td>{% include badge.html key=st_key label=st_label %}</td></tr>
     {% endfor %}</tbody>
   </table></div>
-</div></section>
+</div></section>{% endif %}

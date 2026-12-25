@@ -135,16 +135,17 @@ title: Purple
 </div></section>
 
 {% assign fy_bills = site.bills | where_exp: "b", "b.first_year != false" %}
+{% include fy-ready.html %}
 <section class="sec" id="first-year"><div class="wrap">
   <div class="sec-head reveal">
     <p class="kicker">Our first year</p>
     <h2>Our first year. <span>What we’d pass, and how we pay for it.</span></h2>
-    <p class="sec-lede">Year one is already written: the King’s Speech, the first Budget, and the bills to deliver them. You can read them now.</p>
+    <p class="sec-lede">{% if speech_ready and budget_ready %}Year one is already written: the King’s Speech, the first Budget, and the bills to deliver them. You can read them now.{% else %}We are writing year one in full: the King’s Speech, the first Budget, and the bills to deliver them. Each part is published here when it is ready.{% endif %}</p>
   </div>
   <div class="fy-grid">
-    <a class="fy reveal" href="{{ '/first-year/kings-speech/' | relative_url }}"><span class="fy-k">01</span><h3>The King’s Speech</h3><p>The programme for our first session of Parliament.</p><span class="fy-go">Read the speech</span></a>
-    <a class="fy reveal" href="{{ '/first-year/budget/' | relative_url }}"><span class="fy-k">02</span><h3>The first Budget</h3><p>What each measure costs and raises, and how we pay for it.</p><span class="fy-go">See the Budget</span></a>
-    <a class="fy reveal" href="{{ '/first-year/bills/' | relative_url }}"><span class="fy-k">03</span><h3>The Bills</h3><p>{{ fy_bills.size }} published so far, out of the 25 to 40 we aim for. Read the laws, not just the promises.</p><span class="fy-go">Browse the Bills</span></a>
+    <a class="fy reveal" href="{{ '/first-year/kings-speech/' | relative_url }}"><span class="fy-k">01</span><h3>The King’s Speech</h3><p>The programme for our first session of Parliament.</p><span class="fy-go">{% if speech_ready %}Read the speech{% else %}Being prepared{% endif %}</span></a>
+    <a class="fy reveal" href="{{ '/first-year/budget/' | relative_url }}"><span class="fy-k">02</span><h3>The first Budget</h3><p>What each measure costs and raises, and how we pay for it.</p><span class="fy-go">{% if budget_ready %}See the Budget{% else %}Being prepared{% endif %}</span></a>
+    <a class="fy reveal" href="{{ '/first-year/bills/' | relative_url }}"><span class="fy-k">03</span><h3>The Bills</h3><p>{% include fy-count.html %} Read the laws, not just the promises.</p><span class="fy-go">Browse the Bills</span></a>
   </div>
 </div></section>
 
