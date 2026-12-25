@@ -13,6 +13,16 @@ costing_note: "Household debt from the Bank of England (mortgages, Q1 2026; cons
 # image: /assets/img/debt-jubilee.jpg   # uncomment when you have a photo
 # image_alt: "Describe the photo"
 # video: YOUTUBE_ID             # uncomment and paste the video ID
+paper: "/papers/money/debt-jubilee/"
+image: "/assets/img/uploads/p10.jpg"
+image_alt: "Receipts"
+image_credit: "NIKON CORPORATION, NIKON D50"
+video: "LxJW7hl8oqM"
+still_to_come:
+  text: "Still to come. We are still working on these parts:"
+  items:
+    - { name: "Debt Jubilee Bill", kind: bill }
+    - { name: "Jubilee Agency", kind: agency }
 ---
 
 ## The problem
@@ -112,8 +122,6 @@ If a tenant's home has not yet joined rent-to-buy when the Jubilee is paid, thei
 ### When
 
 In year two of a Purple government, after a year of setting up the system that checks who qualifies and what they owe.
-
-## Some examples
 
 | Who | What happens |
 |---|---|
