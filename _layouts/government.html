@@ -1,0 +1,45 @@
+---
+layout: default
+---
+{% comment %}
+  How government would change. purple_admin writes the page itself (how-government-would-change/index.html) and removes it when it is taken down.
+  changes: departments renamed, merged, split, closed, added, or a public body moved. bodies: Purple's new and reconfigured agencies.
+  A body links to its own page once that is published, and a policy to its page.
+{% endcomment %}
+<div class="page-head"><div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/first-year/' | relative_url }}">Our first year</a> / {{ page.title }}</nav>
+  <h1>{{ page.title }}</h1>
+  <p class="lede">What we would change about the way government is organised, and why.</p>
+</div></div>
+{% assign n_when = 0 %}{% assign n_cost = 0 %}{% for c in page.changes %}{% if c.when %}{% assign n_when = n_when | plus: 1 %}{% endif %}{% if c.cost %}{% assign n_cost = n_cost | plus: 1 %}{% endif %}{% endfor %}
+{% if page.changes.size > 0 %}<section class="sec" id="departments"><div class="wrap">
+  <div class="sec-head"><h2>Departments</h2></div>
+  <div class="table-scroll"><table class="ptable gov">
+    <thead><tr><th scope="col">Today</th><th scope="col">What it becomes</th><th scope="col">Why</th>{% if n_when > 0 %}<th scope="col">When</th>{% endif %}{% if n_cost > 0 %}<th scope="col">Cost</th>{% endif %}</tr></thead>
+    <tbody>{% for c in page.changes %}{% assign pol = nil %}{% if c.policy %}{% assign pol = site.policies | where: "key", c.policy | first %}{% endif %}
+      <tr id="change-{{ c.id }}">
+        <td>{% if c.today %}<strong>{% for n in c.today %}{{ n | escape }}{% unless forloop.last %}</strong><br><strong>{% endunless %}{% endfor %}</strong>{% if c.from %}<br><span class="muted">under {{ c.from | join: ", " | escape }}</span>{% endif %}{% else %}<span class="muted">Doesn’t exist</span>{% endif %}</td>
+        <td><span class="muted">{{ c.kind }}</span><br>{% if c.becomes %}<strong>{% if c.kind == "Moved" %}Under {% endif %}{% for n in c.becomes %}{{ n | escape }}{% unless forloop.last %}</strong><br><strong>{% endunless %}{% endfor %}</strong>{% endif %}</td>
+        <td class="why">{{ c.reason | escape }}{% if pol %}{% if c.reason %} {% endif %}<a href="{{ pol.url | relative_url }}">{{ pol.title }}</a>{% endif %}</td>{% if n_when > 0 %}
+        <td class="when">{{ c.when | default: "Not decided" }}</td>{% endif %}{% if n_cost > 0 %}
+        <td>{{ c.cost }}</td>{% endif %}
+      </tr>{% endfor %}
+    </tbody>
+  </table></div>
+</div></section>{% endif %}
+{% assign b_when = 0 %}{% assign b_dept = 0 %}{% for b in page.bodies %}{% if b.when %}{% assign b_when = b_when | plus: 1 %}{% endif %}{% if b.department %}{% assign b_dept = b_dept | plus: 1 %}{% endif %}{% endfor %}
+{% if page.bodies.size > 0 %}<section class="sec{% if page.changes.size > 0 %} tint{% endif %}" id="agencies"><div class="wrap">
+  <div class="sec-head"><h2>Agencies</h2></div>
+  <div class="table-scroll"><table class="ptable gov">
+    <thead><tr><th scope="col">Agency</th><th scope="col">What changes</th><th scope="col">Replaces or absorbs</th>{% if b_dept > 0 %}<th scope="col">Department</th>{% endif %}{% if b_when > 0 %}<th scope="col">Operating from</th>{% endif %}</tr></thead>
+    <tbody>{% for b in page.bodies %}{% assign pg = site.agencies | where: "title", b.title | first %}
+      <tr>
+        <td>{% if pg %}<a href="{{ pg.url | relative_url }}"><strong>{{ b.title | escape }}</strong></a>{% else %}<strong>{{ b.title | escape }}</strong>{% endif %}</td>
+        <td>{{ b.kind }}</td>
+        <td>{% for r in b.replaces %}{{ r | escape }}{% unless forloop.last %}<br>{% endunless %}{% endfor %}</td>{% if b_dept > 0 %}
+        <td>{{ b.department | escape }}</td>{% endif %}{% if b_when > 0 %}
+        <td class="when">{{ b.when }}</td>{% endif %}
+      </tr>{% endfor %}
+    </tbody>
+  </table></div>
+</div></section>{% endif %}

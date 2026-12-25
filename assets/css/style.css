@@ -1043,3 +1043,8 @@ body.dark-top:not(.scrolled) .menu .donate.active{background:var(--violet);color
 .ptable .cond ul{list-style:none;margin:0;padding:0;}
 .ptable .cond li + li{margin-top:4px;}
 .ptable .what a{color:inherit;}
+
+/* How government would change */
+.ptable.gov .why{max-width:420px;}
+.ptable.gov td br + strong{line-height:1.7;}
+@media (max-width:760px){.ptable.gov{min-width:680px;}}

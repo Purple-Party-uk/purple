@@ -41,6 +41,7 @@ nav: policies
     {{ page_html }}
     {% endif %}
     {% assign all_text = content | strip %}{% if all_text == "" or written == false %}<p class="developing">This policy is being developed. The details will be published here.</p>{% elsif waiting %}<p class="developing">The rest of this policy is being developed and will be published here.</p>{% endif %}
+    {% comment %} One line when a change to a department is part of this policy, and only while that page is published. {% endcomment %}{% assign gov = site.pages | where: "layout", "government" | first %}{% if gov %}{% assign mine = gov.changes | where: "policy", page.key %}{% if mine.size > 0 %}<p class="gov-line">This policy also changes how government is organised. <a href="{{ gov.url | relative_url }}#change-{{ mine[0].id }}">{{ gov.title }}</a></p>{% endif %}{% endif %}
     {% include say-form.html %}
   </article>
   <aside class="side">

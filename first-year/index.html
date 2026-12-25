@@ -14,4 +14,5 @@ lede: "The first twelve months, set out precisely: what we would announce, what 
     <a class="fy" href="{{ '/first-year/bills/' | relative_url }}"><span class="fy-k">03</span><h3>The Bills</h3><p>{% include fy-count.html %} Filter by area and status.</p><span class="fy-go">Browse the Bills</span></a>
   </div>
   <p class="note wide">Everything promised in the King’s Speech and the Bills has to be paid for in the Budget. If a bill costs money, it appears in the Budget scorecard.</p>
+  {% comment %} Only while purple_admin has the page published. {% endcomment %}{% assign gov = site.pages | where: "layout", "government" | first %}{% if gov %}<p class="fy-links"><span>Departments and agencies:</span><a href="{{ gov.url | relative_url }}">{{ gov.title }}</a></p>{% endif %}
 </div></section>
