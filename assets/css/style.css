@@ -310,7 +310,8 @@ footer .logo-dot{fill:var(--teal-on-dark);}
 .donors{width:100%;border-collapse:collapse;font-size:16px;}
 .donors th{text-align:left;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);padding:0 16px 12px 0;border-bottom:2px solid var(--ink);}
 .donors td{padding:14px 16px 14px 0;border-bottom:1px solid var(--line);}
-.donors .num{text-align:right;padding-right:0;font-variant-numeric:tabular-nums;font-weight:600;}
+/* .num is also the front page's tiles, so a table cell has to undo that. */
+.donors .num:nth-child(n){display:table-cell;text-align:right;padding-left:16px;padding-right:0;border-left:0;font-variant-numeric:tabular-nums;font-weight:600;}
 .donate-final{background:var(--teal);color:#fff;text-align:center;}
 .donate-final h2{font-size:34px;margin-bottom:22px;}
 @media (max-width:760px){.counters{grid-template-columns:1fr;}}
