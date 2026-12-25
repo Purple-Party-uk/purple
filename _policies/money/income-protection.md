@@ -13,6 +13,7 @@ costing_note: "Rough estimate, still to be properly modelled. Assumes about half
 # image: /assets/img/income-protection.jpg   # uncomment when you have a photo
 # image_alt: "Describe the photo"
 # video: YOUTUBE_ID             # uncomment and paste the video ID
+nations: "The whole of the UK"
 ---
 
 ## The problem
