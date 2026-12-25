@@ -123,8 +123,8 @@ title: Purple
     <li class="stage reveal">
       <a href="{{ '/plan/' | relative_url }}#{{ s.id }}">
         <span class="stage-label">{{ s.label }}</span>
-        <span class="stage-span">{{ s.span }}</span>
-        <span class="stage-short">{{ s.short }}</span>
+        {% if s.span != "" %}<span class="stage-span">{{ s.span }}</span>{% endif %}
+        {% if s.short != "" %}<span class="stage-short">{{ s.short }}</span>{% endif %}
         <ul>{% for st in s.steps %}<li>{{ st }}</li>{% endfor %}</ul>
       </a>
       {% if s.id == "year1" %}<p class="fy-links small"><a href="{{ '/first-year/kings-speech/' | relative_url }}">King’s Speech</a><a href="{{ '/first-year/budget/' | relative_url }}">Budget</a><a href="{{ '/first-year/bills/' | relative_url }}">Bills</a></p>{% endif %}

@@ -14,38 +14,46 @@ lede: "What changes, and when. Each step pays for the next."
   {% for s in site.data.plan.stages %}<a href="#{{ s.id }}"><b>{{ s.label }}</b><span>{{ s.span }}</span></a>{% endfor %}
 </div></nav>
 
+{% comment %}
+  A policy shows only while its own page is published. Its area, status, link and (without a line of its own) title come from that page.
+  The cost column appears once at least half the policies shown have a cost.
+{% endcomment %}
+{% assign n_items = 0 %}{% assign n_cost = 0 %}{% for s in site.data.plan.stages %}{% for it in s.items %}{% assign pol = nil %}{% if it.policy and it.policy != "" %}{% assign pol = site.policies | where: "key", it.policy | first %}{% endif %}{% if pol %}{% assign n_items = n_items | plus: 1 %}{% if it.cost %}{% assign n_cost = n_cost | plus: 1 %}{% endif %}{% endif %}{% endfor %}{% endfor %}
+{% assign twice = n_cost | times: 2 %}{% assign show_cost = false %}{% if n_cost > 0 and twice >= n_items %}{% assign show_cost = true %}{% endif %}
 {% for s in site.data.plan.stages %}
+{% capture rows %}{% for it in s.items %}{% assign pol = nil %}{% if it.policy and it.policy != "" %}{% assign pol = site.policies | where: "key", it.policy | first %}{% endif %}{% if pol %}{% assign th = site.themes | where: "key", pol.theme | first %}{% include status-of.html doc=pol %}
+        <tr>
+          <td class="when">{{ it.when }}</td>
+          <td class="what"><strong><a href="{{ pol.url | relative_url }}">{{ it.title | default: pol.title }}</a></strong></td>
+          <td>{% if th %}<a href="{{ th.url | relative_url }}">{{ th.name }}</a>{% endif %}</td>
+          <td>{% include badge.html key=st_key label=st_label %}</td>{% if show_cost %}
+          <td>{% if it.cost %}{% assign cd = site.data.cost_tiers | where: "key", it.cost | first %}<span class="cost c-{{ cd.key }}">{{ cd.label }}</span>{% endif %}</td>{% endif %}
+          <td class="cond">{% if it.needs or it.condition %}<ul>{% for n in it.needs %}{% assign pg = nil %}{% if n.kind == "bill" %}{% assign pg = site.bills | where: "title", n.name | first %}{% else %}{% assign pg = site.agencies | where: "title", n.name | first %}{% endif %}<li>{% if pg %}<a href="{{ pg.url | relative_url }}">{{ n.name }}</a>{% else %}{{ n.name }}{% endif %}</li>{% endfor %}{% if it.condition %}<li>{{ it.condition }}</li>{% endif %}</ul>{% elsif it.ready %}Nothing: it can start straight away{% else %}<span class="muted">Being worked out</span>{% endif %}</td>
+        </tr>{% endif %}{% endfor %}{% endcapture %}{% assign has_rows = false %}{% if rows contains "<tr>" %}{% assign has_rows = true %}{% endif %}
+{% comment %} The short list: up to five, those named by a front-page line first. {% endcomment %}
+{% assign shown = 0 %}{% assign total = 0 %}{% capture short_list %}{% for pass in (1..2) %}{% for it in s.items %}{% assign pol = nil %}{% if it.policy and it.policy != "" %}{% assign pol = site.policies | where: "key", it.policy | first %}{% endif %}{% if pol %}{% if pass == 1 %}{% assign total = total | plus: 1 %}{% endif %}{% assign lead = false %}{% if site.data.plan.headline contains it.policy %}{% assign lead = true %}{% endif %}{% assign mine = false %}{% if pass == 1 and lead %}{% assign mine = true %}{% endif %}{% if pass == 2 and lead == false %}{% assign mine = true %}{% endif %}{% if mine and shown < 5 %}{% assign shown = shown | plus: 1 %}<li>{{ it.title | default: pol.title }}</li>{% endif %}{% endif %}{% endfor %}{% endfor %}{% endcapture %}
 <section class="sec stage-sec{% cycle '', ' tint' %}" id="{{ s.id }}"><div class="wrap">
   <div class="stage-grid">
     <div class="stage-head">
-      <p class="kicker">{{ s.span }}</p>
+      {% if s.span and s.span != "" %}<p class="kicker">{{ s.span }}</p>{% endif %}
       <h2>{{ s.label }}</h2>
     </div>
     <div class="stage-plain">
-      <p class="look-plain">{% if s.look contains "[" %}<span class="phtxt">{{ s.look }}</span>{% else %}{{ s.look }}{% endif %}</p>
-      <ul class="changes">{% for it in s.items limit:3 %}<li>{{ it.title }}</li>{% endfor %}</ul>
+      {% assign look_start = s.look | slice: 0, 1 %}{% if s.look and s.look != "" and look_start != "[" %}<p class="look-plain">{{ s.look }}</p>{% endif %}
+      {% if has_rows %}<ul class="changes">{{ short_list }}</ul>{% if total > shown %}<p class="more-below">And {{ total | minus: shown }} more, in the detail below.</p>{% endif %}
+      {% else %}<p class="none-yet">Policies for this stage are being published.</p>{% endif %}
       {% if s.id == "year1" %}<p class="fy-links"><span>Our first year in full:</span><a href="{{ '/first-year/kings-speech/' | relative_url }}">King’s Speech</a><a href="{{ '/first-year/budget/' | relative_url }}">Budget</a><a href="{{ '/first-year/bills/' | relative_url }}">Bills</a></p>{% endif %}
     </div>
   </div>
-  <details class="detail">
-    <summary>See the detail <span>When, cost and what has to be in place first</span></summary>
+  {% if has_rows %}<details class="detail">
+    <summary>See the detail <span>{% if show_cost %}When, cost and what{% else %}When, and what{% endif %} has to be in place first</span></summary>
     <div class="table-scroll"><table class="ptable">
-      <thead><tr><th scope="col">When</th><th scope="col">What we introduce</th><th scope="col">Area</th><th scope="col">Status</th><th scope="col">Cost</th><th scope="col">What has to be in place first</th></tr></thead>
-      <tbody>
-      {% for it in s.items %}{% assign th = nil %}{% assign pol = nil %}{% assign bil = nil %}{% assign sd = nil %}{% assign cd = nil %}{% if it.theme and it.theme != "" %}{% assign th = site.themes | where: "key", it.theme | first %}{% endif %}{% if it.policy and it.policy != "" %}{% assign pol = site.policies | where: "key", it.policy | first %}{% endif %}{% if it.bill and it.bill != "" %}{% assign bil = site.bills | where: "key", it.bill | first %}{% endif %}{% if it.status and it.status != "" %}{% assign sd = site.data.status | where: "key", it.status | first %}{% endif %}{% if it.cost and it.cost != "" %}{% assign cd = site.data.cost_tiers | where: "key", it.cost | first %}{% endif %}
-        <tr>
-          <td class="when">{{ it.when }}</td>
-          <td class="what"><strong>{{ it.title }}</strong>{% if pol or bil %}<span class="links">{% if pol %}<a href="{{ pol.url | relative_url }}">Policy</a>{% endif %}{% if bil %}<a href="{{ bil.url | relative_url }}">Bill</a>{% endif %}</span>{% endif %}</td>
-          <td>{% if th %}<a href="{{ th.url | relative_url }}">{{ th.name }}</a>{% endif %}</td>
-          <td>{% if sd %}{% include badge.html key=sd.key label=sd.label %}{% endif %}</td>
-          <td>{% if cd %}<span class="cost c-{{ cd.key }}">{{ cd.label }}</span>{% endif %}</td>
-          <td class="cond">{% if it.condition and it.condition != "" %}{{ it.condition }}{% else %}<span class="muted">Nothing: can start straight away</span>{% endif %}</td>
-        </tr>
-      {% endfor %}
+      <thead><tr><th scope="col">When</th><th scope="col">What we introduce</th><th scope="col">Area</th><th scope="col">Status</th>{% if show_cost %}<th scope="col">Cost</th>{% endif %}<th scope="col">What has to be in place first</th></tr></thead>
+      <tbody>{{ rows }}
       </tbody>
     </table></div>
     <p class="note"><a href="#labels">What the labels mean</a></p>
-  </details>
+  </details>{% endif %}
 </div></section>
 {% endfor %}
 
@@ -55,27 +63,28 @@ lede: "What changes, and when. Each step pays for the next."
   <a class="btn violet" href="{{ pay.url | relative_url }}">Read how we pay for it</a>
 </div></section>
 
-<section class="sec tint" id="tests"><div class="wrap">
+{% comment %} Only promises whose test has been written. {% endcomment %}
+{% assign tested = 0 %}{% capture tests %}{% for p in site.data.promises limit:6 %}{% assign t0 = p.test | slice: 0, 1 %}{% if p.test and p.test != "" and t0 != "[" %}{% assign tested = tested | plus: 1 %}{% assign stg = site.data.plan.stages | where: "id", p.stage | first %}
+      <tr><td><strong>{{ p.promise }}</strong></td><td>{{ p.test }}</td><td><a href="#{{ p.stage }}">{{ stg.label }}</a></td></tr>{% endif %}{% endfor %}{% endcapture %}
+{% if tested > 0 %}<section class="sec tint" id="tests"><div class="wrap">
   <div class="sec-head">
     <p class="kicker">Hold us to it</p>
-    <h2>Six promises. <span>Six tests you can check.</span></h2>
+    <h2>{% if tested == 6 %}Six promises. <span>Six tests you can check.</span>{% else %}Our promises. <span>Tests you can check.</span>{% endif %}</h2>
   </div>
   <div class="table-scroll"><table class="ptable tests">
     <thead><tr><th scope="col">Promise</th><th scope="col">The test</th><th scope="col">By</th></tr></thead>
-    <tbody>{% for p in site.data.promises limit:6 %}{% assign stg = nil %}{% if p.stage %}{% assign stg = site.data.plan.stages | where: "id", p.stage | first %}{% endif %}
-      <tr><td><strong>{{ p.promise }}</strong></td><td>{% if p.test contains "[" %}<span class="phtxt">{{ p.test }}</span>{% else %}{{ p.test }}{% endif %}</td><td><a href="#{{ p.stage }}">{{ stg.label }}</a></td></tr>
-    {% endfor %}</tbody>
+    <tbody>{{ tests }}</tbody>
   </table></div>
-</div></section>
+</div></section>{% endif %}
 
 <section class="sec" id="labels"><div class="wrap">
   <details class="detail">
-    <summary>What the labels mean <span>Status, cost and timing, for anyone checking our working</span></summary>
+    <summary>What the labels mean <span>Status{% if show_cost %}, cost{% endif %} and timing, for anyone checking our working</span></summary>
     <div class="keys">
       <div><h2 class="mini">Status</h2>{% include status-legend.html %}</div>
-      <div><h2 class="mini">Cost per year, once in place</h2>
+      {% if show_cost %}<div><h2 class="mini">Cost per year, once in place</h2>
         <dl class="legend">{% for c in site.data.cost_tiers %}<div><dt><span class="cost c-{{ c.key }}">{{ c.label }}</span></dt><dd>{{ c.range }}</dd></div>{% endfor %}</dl>
-      </div>
+      </div>{% endif %}
     </div>
     <div class="keys single"><div><h2 class="mini">Timing</h2>
       <dl class="legend legend-timing">

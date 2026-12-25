@@ -1036,3 +1036,10 @@ body.dark-top:not(.scrolled) .menu .donate.active{background:var(--violet);color
   .paper table.years{display:table;font-size:7.5pt;break-inside:avoid;} .paper table.years th,.paper table.years td{padding:3pt 4pt;}
   .body a{color:#000;} .body a[href^="http"]::after{content:" (" attr(href) ")";font-size:9pt;overflow-wrap:anywhere;}
 }
+
+/* The Plan: a stage with more policies than the short list holds, or with none yet */
+.more-below{margin:14px 0 0;color:var(--muted);}
+.none-yet{margin:0 0 8px;font-size:17.5px;color:var(--muted);}
+.ptable .cond ul{list-style:none;margin:0;padding:0;}
+.ptable .cond li + li{margin-top:4px;}
+.ptable .what a{color:inherit;}

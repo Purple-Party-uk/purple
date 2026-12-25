@@ -25,8 +25,8 @@ nav: policies
     <div class="strip-col"><h3>{{ clabel }}</h3><ul>
     {% assign found = 0 %}
     {% for stg in site.data.plan.stages %}{% assign use = false %}{% if cid == "later" %}{% if stg.id == "years6-10" or stg.id == "beyond" %}{% assign use = true %}{% endif %}{% elsif stg.id == cid %}{% assign use = true %}{% endif %}
-      {% if use %}{% for it in stg.items %}{% if it.theme == page.key %}{% assign found = found | plus: 1 %}{% assign pol = nil %}{% if it.policy and it.policy != "" %}{% assign pol = site.policies | where: "key", it.policy | first %}{% endif %}
-        <li>{% if pol %}<a href="{{ pol.url | relative_url }}">{{ it.title }}</a>{% else %}{{ it.title }}{% endif %}<span>{{ it.when }}</span></li>
+      {% if use %}{% for it in stg.items %}{% assign pol = nil %}{% if it.policy and it.policy != "" %}{% assign pol = site.policies | where: "key", it.policy | first %}{% endif %}{% if pol and pol.theme == page.key %}{% assign found = found | plus: 1 %}
+        <li><a href="{{ pol.url | relative_url }}">{{ it.title | default: pol.title }}</a><span>{{ it.when }}</span></li>
       {% endif %}{% endfor %}{% endif %}
     {% endfor %}
     {% if found == 0 %}<li class="muted">Being worked out. <a href="{{ '/plan/' | relative_url }}">See the plan</a></li>{% endif %}

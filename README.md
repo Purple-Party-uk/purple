@@ -50,8 +50,8 @@ Nav: The Plan · Policies · First Year · Join. The homepage is the vision.
 
 | Content | File |
 |---|---|
-| Six homepage promises and their tests | `_data/promises.yml` |
-| The Plan: stages and what we introduce when | `_data/plan.yml` |
+| Six homepage promises and their tests | purple_admin, Timeline, The public Plan (it writes `_data/promises.yml`) |
+| The Plan: stages, front-page timeline and what we introduce when | purple_admin, Timeline, The public Plan (it writes `_data/plan.yml`) |
 | Status labels (Vision · Costed brief · Draft bill) | `_data/status.yml` |
 | Cost tiers (Low / Medium / High) | `_data/cost_tiers.yml` |
 | First Budget scorecard | `_data/budget.yml` |
@@ -71,6 +71,6 @@ Timing labels come from a fixed set tied to the Plan stages in `_data/plan.yml`.
 | `when: [year1, years2-5]` | Phased, Years 1–5 (spans stages: first stage, last stage) |
 | `when: [years2-5, beyond]` | Phased, Year 2 onwards |
 
-An unrecognised key shows TBC. Change a stage's `timing`, `from` or `to` in `_data/plan.yml` and every label follows.
+An unrecognised key shows TBC. The stages' `id`, `timing`, `from` and `to` are fixed, and purple_admin uses the same ones.
 Bills are listed under First Year unless they set `first_year: false`. Add `theme:` and `costs_money: yes | no` to a bill to fill the Bills table.
 `/bills/` redirects to `/first-year/bills/`. Individual bill pages stay at `/bills/<key>/`.
