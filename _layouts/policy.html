@@ -11,6 +11,7 @@ nav: policies
   <div class="ph-labels"><span class="tag">{{ t.name }}</span>{% include costing-badge.html doc=page %}{% include when-tag.html doc=page %}</div>
   <h1>{{ page.title }}</h1>
   <p class="lede">{{ page.summary }}</p>
+  {% if page.nations %}<p class="covers">Where it applies: {{ page.nations }}</p>{% endif %}
 </div></div>
 <div class="wrap doc">
   <article class="body">

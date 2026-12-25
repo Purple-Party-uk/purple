@@ -989,3 +989,42 @@ body.dark-top:not(.scrolled) .menu .donate.active{background:var(--violet);color
 .soon-note{margin:0 0 32px;padding:18px 22px;border-left:4px solid var(--teal);background:var(--wash);border-radius:0 6px 6px 0;}
 .soon-note p,.body .soon-note p{margin:0 0 6px;font-family:inherit;font-weight:600;}
 .soon-note ul,.body .soon-note ul{margin:0;padding-left:20px;}
+
+/* Where a policy applies, under the summary (from purple_admin's nations field) */
+.page-head .covers{position:relative;margin:16px 0 0;font-size:15.5px;color:#CFCBEE;}
+
+/* Pictures in the text, with their credit */
+.body .media img{display:block;width:100%;height:auto;border-radius:6px;}
+
+/* Full policy papers */
+.body.paper{min-width:0;}
+@media screen and (max-width:640px){.paper table{display:block;overflow-x:auto;}}
+.paper h3{font-size:20px;margin:32px 0 10px;}
+.paper h4{font-size:17.5px;margin:26px 0 8px;font-weight:700;letter-spacing:-0.01em;}
+.paper table.years{display:block;overflow-x:auto;font-size:12.5px;white-space:nowrap;}
+.paper table.years th,.paper table.years td{padding:9px 5px;text-align:right;}
+.paper table.years th:first-child,.paper table.years td:first-child{text-align:left;width:auto;}
+.paper table.years thead th{letter-spacing:0;text-transform:none;}
+
+/* Printing, or saving as a PDF: the text and nothing else */
+@media print{
+  @page{margin:18mm 16mm;}
+  .site-header,footer,.side,.say,.crumbs,.ph-media,.ph-credit,.podcast,.media:has(.video-embed),.media:has(.ph),.btn,#toast,.imprint{display:none!important;}
+  body,.page-head,.page-head.theme{background:#fff!important;color:#000!important;}
+  .page-head::before,.page-head::after{display:none!important;}
+  main,#app{margin:0!important;padding:0!important;}
+  .page-head{border:0;margin:0!important;}
+  .page-head .wrap,.wrap{max-width:none;padding:0!important;position:static!important;}
+  .page-head,.page-head *{overflow:visible!important;background-image:none!important;-webkit-text-fill-color:#000!important;}
+  .page-head h1,.page-head .lede,.page-head .covers,.page-head.has-image h1{color:#000!important;animation:none!important;opacity:1!important;text-shadow:none!important;}
+  .page-head h1{font-size:26pt;}
+  .ph-labels .tag,.page-head .ph-labels .tag{color:#000!important;background:none!important;padding:0!important;height:auto!important;}
+  .doc{display:block;padding:14pt 0 0!important;}
+  .body{max-width:none;}
+  .body p,.body li{font-size:11pt;line-height:1.5;orphans:3;widows:3;}
+  .body h2{font-size:16pt;margin:22pt 0 6pt;} .paper h3{font-size:13pt;margin:14pt 0 4pt;} .paper h4{font-size:11.5pt;}
+  .body h2,.body h3,.body h4{break-after:avoid;}
+  .body table{font-size:9.5pt;overflow:visible;border-radius:0;} .body tr,.body .media{break-inside:avoid;}
+  .paper table.years{display:table;font-size:7.5pt;break-inside:avoid;} .paper table.years th,.paper table.years td{padding:3pt 4pt;}
+  .body a{color:#000;} .body a[href^="http"]::after{content:" (" attr(href) ")";font-size:9pt;overflow-wrap:anywhere;}
+}

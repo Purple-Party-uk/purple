@@ -1,7 +1,8 @@
-{% comment %}Usage: {% include image.html src="/assets/img/file.jpg" alt="..." %}. With no src, shows a grey placeholder; pass caption="what the photo should show" and optionally ratio="4/3" (default 16/9).{% endcomment %}
+{% comment %}Usage: {% include image.html src="/assets/img/file.jpg" alt="..." credit="..." %}. The credit is optional and shows under the picture. With no src, shows a grey placeholder; pass caption="what the photo should show" and optionally ratio="4/3" (default 16/9).{% endcomment %}
 <figure class="media">
 {% if include.src %}
   <img src="{{ include.src | relative_url }}" alt="{{ include.alt }}" loading="lazy">
+  {% if include.credit %}<figcaption>{{ include.credit }}</figcaption>{% endif %}
 {% else %}
   <div class="ph-photo" style="aspect-ratio:{{ include.ratio | default: '16/9' }}" role="img" aria-label="Photo to come{% if include.caption %}: {{ include.caption | escape }}{% endif %}"><span>Photo needed{% if include.caption %}: {{ include.caption }}{% endif %}</span></div>
 {% endif %}

@@ -18,6 +18,8 @@ Static site built with Jekyll. GitHub Pages builds it for you: no software to in
 | A policy | `_policies/<area>/<policy>.md` (summary at the top, full text below the `---`) |
 | A bill (Parts, clauses, schedules) | `_bills/*.md` (explanatory notes go below the `---`) |
 | Agencies | `_agencies/*.md` (written by purple_admin) |
+| Full policy papers | `_papers/<area>/<policy>.md` (written by purple_admin; each is replaced whole when its policy is published) |
+| Pictures added in purple_admin | `assets/img/uploads/` |
 | Speeches & Writing list | `_data/writing.yml` |
 | Donation figures and donors over £1,000 | `_data/donations.yml` (set `example: false` once real) |
 | Home, About, Donate, Join, Privacy pages | `index.html`, `about.html`, `donate.html`, `join.html`, `privacy.html` |

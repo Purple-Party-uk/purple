@@ -1,0 +1,27 @@
+---
+layout: default
+nav: policies
+---
+{% comment %} The full policy paper behind a policy page. Written by purple_admin into _papers/, at the same path as the policy in _policies/. {% endcomment %}
+{% assign p = site.policies | where: "key", page.policy | first %}
+{% assign t = site.themes | where: "key", page.theme | first %}
+<div class="page-head paper-head"><div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/policies/' | relative_url }}">Policies</a> / {% if t %}<a href="{{ t.url | relative_url }}">{{ t.name }}</a> / {% endif %}{% if p %}<a href="{{ p.url | relative_url }}">{{ p.title }}</a> / {% endif %}Full policy paper</nav>
+  <div class="ph-labels"><span class="tag">Full policy paper</span></div>
+  <h1>{{ page.policy_title }}</h1>
+  {% if page.nations %}<p class="covers">Where it applies: {{ page.nations }}</p>{% endif %}
+</div></div>
+<div class="wrap doc">
+  <article class="body paper">
+    {{ content }}
+    {% include say-form.html %}
+  </article>
+  <aside class="side">
+    {% if p %}<div class="panel"><h3>The short version</h3><p class="small">What this policy does, in plain English.</p><a class="btn" href="{{ p.url | relative_url }}">Read the short version</a></div>{% endif %}
+    {% for bid in p.bills %}{% assign b = site.bills | where: "key", bid | first %}{% if b %}
+    <div class="panel bill"><h3>{{ b.title }}</h3><p class="small">The draft law that puts this policy into effect.</p><a class="btn" href="{{ b.url | relative_url }}">Read the bill</a></div>
+    {% endif %}{% endfor %}
+    <div class="panel toc"><h3>On this page</h3><ul id="toc"></ul></div>
+    <div class="panel"><h3>Keep a copy</h3><p class="small">Print it, or choose “Save as PDF” in the print window.</p><button type="button" class="btn" onclick="window.print()">Print or save</button></div>
+  </aside>
+</div>
