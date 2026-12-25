@@ -773,8 +773,9 @@ h2.mini{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:upper
 .ptable .links{display:flex;gap:12px;margin-top:4px;font-size:14px;}
 .ptable .links a{color:var(--teal-dark);font-weight:600;}
 .ptable .cond{color:var(--muted);font-size:14.5px;max-width:280px;}
-.ptable .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;}
-.ptable.score td:last-child{padding-right:0;}
+.ptable .num{display:table-cell;border-left:0;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;}
+.ptable.score td:last-child,.ptable.score th:last-child{padding-right:0;}
+.ptable.score .num,.ptable.score .num:nth-child(n){padding-left:16px;}
 .ptable tr[hidden]{display:none;}
 
 /* Bills tools */

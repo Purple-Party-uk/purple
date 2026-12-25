@@ -7,23 +7,23 @@ parent_title: "Our first year"
 parent_url: /first-year/
 lede: "What each measure in our first Budget costs, what it raises, and the net effect. Then how we pay for it."
 ---
-{% comment %} Scorecard rows come from _data/budget.yml. Figures in £bn a year. {% endcomment %}
+{% comment %} Scorecard rows come from _data/budget.yml, which purple_admin writes. Figures in £bn a year. A row whose policy is no longer on the site is left out. {% endcomment %}
 {% include fy-ready.html %}
 {% assign t_cost = 0 %}{% assign t_rev = 0 %}{% assign t_known = true %}
 <section class="sec"><div class="wrap">
-{% if budget_ready %}<div class="sec-head split"><div><p class="kicker">Scorecard</p><h2>Every measure, costed. <span>Our best estimates, open to challenge.</span></h2></div>
+{% if budget_ready %}<div class="sec-head split"><div><p class="kicker">Scorecard{% if site.data.budget.year and site.data.budget.year != "[Year]" %}, {{ site.data.budget.year | replace: "-", "–" }}{% endif %}</p><h2>Every measure, costed. <span>Our best estimates, open to challenge.</span></h2></div>
   {% if site.fiscal_model_url and site.fiscal_model_url != "" %}<a class="btn violet" href="{{ site.fiscal_model_url }}">Open the fiscal model</a>{% endif %}</div>
   <div class="table-scroll"><table class="ptable score">
-    <thead><tr><th scope="col">Measure</th><th scope="col" class="num">Cost</th><th scope="col" class="num">Revenue</th><th scope="col" class="num">Net effect</th><th scope="col">Policy</th></tr></thead>
-    <tbody>{% for m in site.data.budget.measures %}{% assign pol = nil %}{% if m.policy and m.policy != "" %}{% assign pol = site.policies | where: "key", m.policy | first %}{% endif %}
-      <tr><td><strong>{{ m.name }}</strong></td>
-        <td class="num">{% if m.cost != nil %}£{{ m.cost }}bn{% assign t_cost = t_cost | plus: m.cost %}{% else %}<span class="phtxt">[£bn]</span>{% assign t_known = false %}{% endif %}</td>
-        <td class="num">{% if m.revenue != nil %}£{{ m.revenue }}bn{% assign t_rev = t_rev | plus: m.revenue %}{% else %}<span class="phtxt">[£bn]</span>{% assign t_known = false %}{% endif %}</td>
-        <td class="num">{% if m.cost != nil and m.revenue != nil %}{% assign net = m.revenue | minus: m.cost %}{% if net >= 0 %}+{% endif %}£{{ net }}bn{% else %}<span class="muted">–</span>{% endif %}</td>
-        <td>{% if pol %}<a href="{{ pol.url | relative_url }}">{{ pol.title }}</a>{% endif %}</td></tr>
+    <thead><tr><th scope="col">Measure</th><th scope="col" class="num">Cost</th><th scope="col" class="num">Revenue</th><th scope="col" class="num">Net effect</th></tr></thead>
+    <tbody>{% for m in site.data.budget.measures %}{% assign pol = nil %}{% if m.policy and m.policy != "" %}{% assign pol = site.policies | where: "key", m.policy | first %}{% unless pol %}{% continue %}{% endunless %}{% endif %}
+      <tr><td>{% if pol %}<a href="{{ pol.url | relative_url }}"><strong>{{ m.name | escape }}</strong></a>{% else %}<strong>{{ m.name | escape }}</strong>{% endif %}</td>
+        <td class="num">{% if m.cost != nil %}{% include bn.html v=m.cost %}{% assign t_cost = t_cost | plus: m.cost %}{% else %}<span class="phtxt">[£bn]</span>{% assign t_known = false %}{% endif %}</td>
+        <td class="num">{% if m.revenue != nil %}{% include bn.html v=m.revenue %}{% assign t_rev = t_rev | plus: m.revenue %}{% else %}<span class="phtxt">[£bn]</span>{% assign t_known = false %}{% endif %}</td>
+        <td class="num">{% if m.cost != nil and m.revenue != nil %}{% assign net = m.revenue | minus: m.cost %}{% include bn.html v=net sign=true %}{% else %}<span class="muted">–</span>{% endif %}</td></tr>
     {% endfor %}</tbody>
-    <tfoot><tr><th scope="row">Total</th>{% if t_known %}{% assign t_net = t_rev | minus: t_cost %}<td class="num">£{{ t_cost }}bn</td><td class="num">£{{ t_rev }}bn</td><td class="num">{% if t_net >= 0 %}+{% endif %}£{{ t_net }}bn</td>{% else %}<td class="num" colspan="3"><span class="muted">Totals appear once every row is filled in</span></td>{% endif %}<td></td></tr></tfoot>
+    <tfoot><tr><th scope="row">Total</th>{% if t_known %}{% assign t_net = t_rev | minus: t_cost %}<td class="num">{% include bn.html v=t_cost %}</td><td class="num">{% include bn.html v=t_rev %}</td><td class="num">{% include bn.html v=t_net sign=true %}</td>{% else %}<td class="num" colspan="3"><span class="muted">Totals appear once every row is filled in</span></td>{% endif %}</tr></tfoot>
   </table></div>
+  <p class="note">Cost is new spending, less any savings. Revenue is new income, less any tax it replaces. A minus in the last column means the measure costs more than it raises. All in 2026–27 prices.</p>
   <p class="note">These are our best estimates, built from published figures. We don’t have the Treasury’s models, so some will be wrong. If you can show us where, <a href="{{ '/about/#corrections' | relative_url }}">tell us</a> and we’ll correct it publicly.</p>
   {% else %}<article class="body"><p>Our first Budget is being prepared. It will list what each measure costs, what it raises and the net effect.</p></article>
   {% endif %}</div></section>
