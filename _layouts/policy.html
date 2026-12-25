@@ -16,7 +16,7 @@ nav: policies
 <div class="wrap doc">
   <article class="body">
     {% include still-to-come.html %}
-    {% include video.html id=page.video title=page.title intro=page.video_intro link=page.video_link %}
+    {% if page.video %}{% include video.html id=page.video title=page.title intro=page.video_intro link=page.video_link %}{% endif %}
     {% assign cost_h = '<h2 id="what-it-costs">What it costs</h2>' %}
     {% if content contains cost_h %}
       {% assign before_cost = content | split: cost_h | first %}
