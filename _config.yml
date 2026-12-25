@@ -27,6 +27,12 @@ collections:
   bills:
     output: true
     permalink: /bills/:name/
+  agencies:
+    output: true
+    permalink: /agencies/:name/
+  papers:
+    output: true
+    permalink: /papers/:path/
 
 defaults:
   - scope: { type: themes }
@@ -35,5 +41,9 @@ defaults:
     values: { layout: policy }
   - scope: { type: bills }
     values: { layout: bill }
+  - scope: { type: agencies }
+    values: { layout: agency }
+  - scope: { type: papers }
+    values: { layout: paper }
 
 exclude: [README.md]

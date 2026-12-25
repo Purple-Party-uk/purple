@@ -1,0 +1,13 @@
+{% comment %}
+  "The detail" box on a policy page: the full paper, the draft bill and the public bodies.
+  Each is a link if it is published, or says that it isn't yet.
+  purple_admin writes bills and agencies (published ones, by key), pending (linked but not published: name and kind)
+  and new_law: false (no bill is needed) into the page's front matter.
+{% endcomment %}{% assign pend_bills = page.pending | where: "kind", "bill" %}{% assign pend_bodies = page.pending | where: "kind", "agency" %}{% assign bill_n = pend_bills.size %}{% assign body_n = pend_bodies.size %}
+{% capture bills_html %}{% for bid in page.bills %}{% assign b = site.bills | where: "key", bid | first %}{% if b %}{% assign bill_n = bill_n | plus: 1 %}<a href="{{ b.url | relative_url }}">{{ b.title }}</a>{% endif %}{% endfor %}{% for i in pend_bills %}<span class="dt-soon">{{ i.name | escape }}<small>In development</small></span>{% endfor %}{% endcapture %}
+{% capture bodies_html %}{% for aid in page.agencies %}{% assign a = site.agencies | where: "key", aid | first %}{% if a %}{% assign body_n = body_n | plus: 1 %}<a href="{{ a.url | relative_url }}">{{ a.title }}</a>{% endif %}{% endfor %}{% for i in pend_bodies %}<span class="dt-soon">{{ i.name | escape }}<small>In development</small></span>{% endfor %}{% endcapture %}
+<div class="panel detail-box"><h3>The detail</h3><dl>
+  <div><dt>Full policy paper</dt><dd>{% if page.paper %}{% if page.paper contains "://" %}{% assign paper_url = page.paper %}{% else %}{% assign paper_url = page.paper | relative_url %}{% endif %}<a href="{{ paper_url }}">Read the full paper</a>{% else %}<span class="dt-soon">In development</span>{% endif %}</dd></div>
+  <div><dt>Draft {% if bill_n > 1 %}bills{% else %}bill{% endif %}</dt><dd>{% if bill_n > 0 %}{{ bills_html }}{% elsif page.new_law == false %}<span class="dt-soon">No new law needed</span>{% else %}<span class="dt-soon">Not published yet</span>{% endif %}</dd></div>
+  {% if body_n > 0 %}<div><dt>Public {% if body_n > 1 %}bodies{% else %}body{% endif %}</dt><dd>{{ bodies_html }}</dd></div>{% endif %}
+</dl></div>

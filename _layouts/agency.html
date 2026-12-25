@@ -1,0 +1,28 @@
+---
+layout: default
+nav: policies
+---
+{% comment %} One page per agency or investment programme. Written by purple_admin into _agencies/. {% endcomment %}
+<div class="page-head"><div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/policies/' | relative_url }}">Policies</a> / {{ page.title }}</nav>
+  {% if page.kind %}<div class="ph-labels"><span class="tag">{{ page.kind }}</span></div>{% endif %}
+  <h1>{{ page.title }}</h1>
+</div></div>
+<div class="wrap doc">
+  <article class="body">
+    {{ content }}
+    {% include say-form.html %}
+  </article>
+  <aside class="side">
+    {% for bid in page.bills %}{% assign b = site.bills | where: "key", bid | first %}{% if b %}
+    <div class="panel bill"><h3>{{ b.title }}</h3><p class="small">The draft law that sets this up.</p><a class="btn" href="{{ b.url | relative_url }}">Read the bill</a></div>
+    {% endif %}{% endfor %}
+    {% assign pend_bills = page.pending | where: "kind", "bill" %}{% for i in pend_bills %}
+    <div class="panel"><h3>{{ i.name | escape }}</h3><p class="small">The draft law that sets this up. In development.</p></div>
+    {% endfor %}
+    {% if page.policies and page.policies.size > 0 %}<div class="panel"><h3>Policies it delivers</h3><ul>
+      {% for pid in page.policies %}{% assign p = site.policies | where: "key", pid | first %}{% if p %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>{% endif %}{% endfor %}
+    </ul></div>{% endif %}
+    <div class="panel toc"><h3>On this page</h3><ul id="toc"></ul></div>
+  </aside>
+</div>

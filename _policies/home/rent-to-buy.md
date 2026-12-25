@@ -14,6 +14,11 @@ image: /assets/img/rent-to-buy.jpg
 image_alt: "A street of Victorian terraced houses with cars parked along both sides"
 image_position: "center 55%"
 # video: YOUTUBE_ID             # uncomment and paste the video ID
+still_to_come:
+  text: "Still to come. We are still working on these parts:"
+  items:
+    - { name: "Rent-to-Buy Bill", kind: bill }
+    - { name: "Rent-to-Buy Agency", kind: agency }
 ---
 
 ## The problem
@@ -143,6 +148,25 @@ We have not yet put figures on this policy. These are the costs it carries.
 - **Running the scheme.** The registration portal, local enforcement teams, hardship panels, the housing tribunal and the Maintenance Agency. Shares lost through penalties pay for part of the enforcement.
 
 The Debt Jubilee is costed in its own policy. We will publish figures for each of these costs once they have been modelled.
+
+## Economic impact
+
+- **Household spending:** rent stops being a pure cost and becomes saving. Each payment builds wealth in the home.
+- **Housing market:** prices for homes in the scheme stop following the market. Investors lose the reason to buy homes just to collect rent, which reduces demand from buy-to-let. Prices are likely to rise more slowly, especially in areas with many rented homes.
+- **Mortgage market:** the fair rate for owner-occupied entrants keeps Rent-to-Buy and mortgages at a similar cost, so Rent-to-Buy does not replace mortgage lending.
+- **Investment:** money that went into buy-to-let has to go somewhere else. Jubilee payments to landlords and the SWF transfer option keep much of it invested in the UK through the fund.
+- **Prices:** because landlords receive Jubilee money as pension savings, not cash, the Jubilee does not hand landlords a large sum to spend at once.
+- **Lenders:** buy-to-let lending ends for new rent-only loans. Existing loans are repaid through the chain, or at once where tenants' Jubilee money clears them.
+- **Labour market:** the 30% cap means low-paid workers in high-cost areas can stay in their homes, so employers there can still recruit.
+- **Public finances:** running costs and lower returns on the shares the SWF holds. The design avoids an open-ended annual subsidy.
+
+## Social impact
+
+- **Security:** tenants build a stake from their first payment and cannot be priced out of their own home.
+- **A route for everyone:** people who cannot get a mortgage can still buy a home that comes up for sale.
+- **Mobility:** people can move for work without losing what they have built up.
+- **Communities:** long-term residents become owners, which gives them a reason to invest in where they live.
+- **Housing quality:** the Maintenance Agency gives every tenant a route to repairs and the power to act on unsafe homes.
 
 ## Who it affects
 
