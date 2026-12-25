@@ -10,7 +10,6 @@ nav: policies
 </div></div>
 <div class="wrap doc">
   <article class="body">
-    {% include still-to-come.html %}
     {{ content }}
     {% include say-form.html %}
   </article>
@@ -18,6 +17,9 @@ nav: policies
     {% for bid in page.bills %}{% assign b = site.bills | where: "key", bid | first %}{% if b %}
     <div class="panel bill"><h3>{{ b.title }}</h3><p class="small">The draft law that sets this up.</p><a class="btn" href="{{ b.url | relative_url }}">Read the bill</a></div>
     {% endif %}{% endfor %}
+    {% assign pend_bills = page.pending | where: "kind", "bill" %}{% for i in pend_bills %}
+    <div class="panel"><h3>{{ i.name | escape }}</h3><p class="small">The draft law that sets this up. In development.</p></div>
+    {% endfor %}
     {% if page.policies and page.policies.size > 0 %}<div class="panel"><h3>Policies it delivers</h3><ul>
       {% for pid in page.policies %}{% assign p = site.policies | where: "key", pid | first %}{% if p %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>{% endif %}{% endfor %}
     </ul></div>{% endif %}

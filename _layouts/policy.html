@@ -15,12 +15,14 @@ nav: policies
 </div></div>
 <div class="wrap doc">
   <article class="body">
-    {% include still-to-come.html %}
+    {% comment %} Sections that only say "To follow" are left out, and one line says that the rest is being developed. {% endcomment %}
+    {% assign to_follow = '<p><em>To follow.</em></p>' %}{% assign waiting = false %}{% assign written = false %}
+    {% capture page_html %}{% assign bits = content | split: '<h2 ' %}{% for bit in bits %}{% if forloop.first %}{% if content contains '<h2 ' and content.size > 0 %}{% assign lead = bit | strip %}{% if lead != "" %}{% assign written = true %}{% endif %}{{ bit }}{% else %}{% assign written = true %}{{ bit }}{% endif %}{% else %}{% assign rest_of = bit | split: '</h2>' | last | strip %}{% if rest_of == to_follow or rest_of == "" %}{% assign waiting = true %}{% else %}{% assign written = true %}<h2 {{ bit }}{% endif %}{% endif %}{% endfor %}{% endcapture %}
     {% if page.video %}{% include video.html id=page.video title=page.title intro=page.video_intro link=page.video_link %}{% endif %}
     {% assign cost_h = '<h2 id="what-it-costs">What it costs</h2>' %}
-    {% if content contains cost_h %}
-      {% assign before_cost = content | split: cost_h | first %}
-      {% assign after_cost = content | remove_first: before_cost | remove_first: cost_h %}
+    {% if page_html contains cost_h %}
+      {% assign before_cost = page_html | split: cost_h | first %}
+      {% assign after_cost = page_html | remove_first: before_cost | remove_first: cost_h %}
       {% assign cost_parts = after_cost | split: '<h2 ' %}
       {% assign cost_body = cost_parts | first %}
       {% assign rest = after_cost | remove_first: cost_body %}
@@ -35,26 +37,13 @@ nav: policies
       {% unless page.key == "how-we-pay-for-it" %}{% assign pay = site.policies | where: "key", "how-we-pay-for-it" | first %}<p class="afford-line"><b>Can Britain afford this?</b> Yes. The real limit is people and materials, not money. <a href="{{ pay.url | relative_url }}">How we pay for it</a></p>{% endunless %}
       {{ rest }}
     {% else %}
-    {{ content }}
+    {{ page_html }}
     {% endif %}
+    {% assign all_text = content | strip %}{% if all_text == "" or written == false %}<p class="developing">This policy is being developed. The details will be published here.</p>{% elsif waiting %}<p class="developing">The rest of this policy is being developed and will be published here.</p>{% endif %}
     {% include say-form.html %}
   </article>
   <aside class="side">
-    {% if page.bills and page.bills.size > 0 %}
-      {% for bid in page.bills %}{% assign b = site.bills | where: "key", bid | first %}{% if b %}
-      <div class="panel bill"><h3>{{ b.title }}</h3><p class="small">The draft law that puts this policy into effect.</p><a class="btn" href="{{ b.url | relative_url }}">Read the bill</a></div>
-      {% endif %}{% endfor %}
-    {% else %}
-      <div class="panel"><h3>Draft legislation</h3><p class="small">No bill published for this policy yet.</p></div>
-    {% endif %}
-    {% for aid in page.agencies %}{% assign a = site.agencies | where: "key", aid | first %}{% if a %}
-      <div class="panel"><h3>{{ a.title }}</h3><p class="small">The public body that delivers this policy.</p><a class="btn" href="{{ a.url | relative_url }}">Read about it</a></div>
-    {% endif %}{% endfor %}
-    {% if page.paper %}{% if page.paper contains "://" %}{% assign paper_url = page.paper %}{% else %}{% assign paper_url = page.paper | relative_url %}{% endif %}
-      <div class="panel"><h3>Full policy paper</h3><p class="small">The evidence, costing workings and sources behind this policy.</p><a class="btn" href="{{ paper_url }}">Read the full paper</a></div>
-    {% else %}
-      <div class="panel"><h3>Full policy paper</h3><p class="small">The full paper, with the evidence, costing workings and sources, is being prepared and will be published here.</p></div>
-    {% endif %}
+    {% include the-detail.html %}
     {% if related.size > 0 %}
     <div class="panel"><h3>Related writing</h3><ul>
       {% for w in related %}<li><a href="{{ w.url | default: '/news/' | relative_url }}"{% if w.url contains 'http' %} target="_blank" rel="noopener"{% endif %}><span class="wtype">{{ w.type }}</span>{{ w.title }}</a></li>{% endfor %}

@@ -1,4 +1,0 @@
-{% comment %}
-  "Still to come" notice. purple_admin writes still_to_come (text and items) into a page's front matter
-  when a linked bill or agency isn't finished or isn't published, and removes it once they are.
-{% endcomment %}{% if page.still_to_come %}<div class="soon-note"><p>{{ page.still_to_come.text | escape }}</p><ul>{% for i in page.still_to_come.items %}<li>{{ i.name | escape }}</li>{% endfor %}</ul></div>{% endif %}
