@@ -31,7 +31,7 @@ nav: plan
     <div class="panel"><h3>See it in practice</h3><ul>
       <li><a href="{{ '/first-year/budget/' | relative_url }}">Our first Budget</a></li>
       <li><a href="{{ '/plan/' | relative_url }}">The Plan</a></li>
-      <li><a href="{{ '/policies/money/' | relative_url }}">Your Money &amp; Security policies</a></li>
+      {% assign area = site.themes | where: "key", "money" | first %}{% if area %}<li><a href="{{ area.url | relative_url }}">{{ area.name }} policies</a></li>{% endif %}
     </ul></div>
   </aside>
 </div>

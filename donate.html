@@ -17,7 +17,7 @@ permalink: /donate/
     <p>Our plan to clean up politics ends all donations to parties except from individual voters, capped at £50 every six months.</p>
     <p>That isn’t the law yet. Until it is, Purple needs donations to exist, like every other party, and we take them under the same rules as everyone else.</p>
     <p>What we can do now is be open about them. We publish every donor who gives more than £1,000 in a year, with the amount. No donation, however large, buys access to anyone in Purple.</p>
-    <a class="plink" href="{{ '/policies/democracy/' | relative_url }}">Read our plan to clean up politics</a>
+    <a class="plink" href="{% assign area = site.themes | where: "key", "democracy" | first %}{{ area.url | default: '/policies/' | relative_url }}">Read our plan to clean up politics</a>
   </div>
 </div></section>
 

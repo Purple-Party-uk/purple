@@ -14,7 +14,7 @@ Static site built with Jekyll. GitHub Pages builds it for you: no software to in
 | To change… | Edit |
 |---|---|
 | Links for manifesto PDF, donations, join form, comment form, imprint | `_config.yml` |
-| The 12 policy areas | `_themes/*.md` ("What we stand for" statement goes in the body, below the `---`) |
+| The policy areas | `_themes/*.md` (written by purple_admin; "Our vision" is the body, below the `---`, and is left off the page if empty) |
 | A policy | `_policies/<area>/<policy>.md` (summary at the top, full text below the `---`) |
 | A bill (Parts, clauses, schedules) | `_bills/*.md` (explanatory notes go below the `---`) |
 | Agencies | `_agencies/*.md` (written by purple_admin) |
@@ -39,7 +39,7 @@ Put images in `assets/img/`. On a policy, uncomment `image:` / `video:` at the t
 
 ## Before launch
 - Upload `assets/purple-manifesto.pdf` and `assets/purple-constitution.pdf`.
-- Replace everything shown in pale lilac `[brackets]`, including the "What we stand for" statement on each of the 12 area pages.
+- Replace everything shown in pale lilac `[brackets]`.
 - Privacy notice: legal review.
 - Imprint in `_config.yml`: real name and address.
 - Set `comment_form_endpoint`, `join_form_url` and `donate_url`. Until then those buttons show a "coming soon" message.

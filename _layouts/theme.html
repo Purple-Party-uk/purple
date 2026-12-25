@@ -10,16 +10,14 @@ nav: policies
   <p class="lede">{{ page.prob }} {{ page.ans }}</p>
 </div></div>
 {% assign stance = content | strip %}
-<section class="block stance"><div class="wrap">
+{% comment %} An area with no vision text written yet leaves this part out. {% endcomment %}
+{% if stance != "" %}<section class="block stance"><div class="wrap">
   <h2>Our vision for {{ page.name }}</h2>
   <div class="stance-body">
-  {% if stance != "" %}{{ content }}{% else %}
-    <p><span class="phtxt">[What we stand for in this area, 150–250 words: the problem readers recognise, the principle Purple applies to it, and what would change. Write it in the body of this area's file in _themes/.]</span></p>
-  {% endif %}
+  {{ content }}
   </div>
-  {% unless page.image %}<div class="stance-photo">{% include image.html caption="A header photo for this area. Set image: in this area's file in _themes/" ratio="21/9" %}</div>{% endunless %}
 </div></section>
-<section class="sec when-strip"><div class="wrap">
+{% endif %}<section class="sec when-strip"><div class="wrap">
   <h2 class="list-head">When it happens</h2>
   {% assign strip_cols = "year1:Year 1,years2-5:By Year 5,later:Longer term" | split: "," %}
   <div class="strip3">

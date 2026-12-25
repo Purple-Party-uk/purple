@@ -3,12 +3,13 @@ layout: default
 nav: policies
 ---
 {% assign t = site.themes | where: "key", page.theme | first %}
-{% assign others = site.policies | where: "theme", page.theme | sort: "order" %}
+{% comment %} t is empty if the policy has no area, or its area has been taken down. {% endcomment %}
+{% if t %}{% assign others = site.policies | where: "theme", page.theme | sort: "order" %}{% endif %}
 {% assign related = site.data.writing | where_exp: "w", "w.policies contains page.key" %}
 {% if page.image %}{% if page.image contains "://" %}{% assign head_img = page.image %}{% else %}{% assign head_img = page.image | relative_url %}{% endif %}{% endif %}
 <div class="page-head{% if page.image %} has-image{% endif %}">{% if page.image %}<div class="ph-media" style="background-image:url('{{ head_img }}');{% if page.image_position %}background-position:{{ page.image_position }};{% endif %}" role="img" aria-label="{{ page.image_alt | escape }}"></div>{% if page.image_credit %}<p class="ph-credit">{{ page.image_credit }}</p>{% endif %}{% endif %}<div class="wrap">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/policies/' | relative_url }}">Policies</a> / <a href="{{ t.url | relative_url }}">{{ t.name }}</a> / {{ page.title }}</nav>
-  <div class="ph-labels"><span class="tag">{{ t.name }}</span>{% include costing-badge.html doc=page %}{% include when-tag.html doc=page %}</div>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/policies/' | relative_url }}">Policies</a> / {% if t %}<a href="{{ t.url | relative_url }}">{{ t.name }}</a> / {% endif %}{{ page.title }}</nav>
+  <div class="ph-labels">{% if t %}<span class="tag">{{ t.name }}</span>{% endif %}{% include costing-badge.html doc=page %}{% include when-tag.html doc=page %}</div>
   <h1>{{ page.title }}</h1>
   <p class="lede">{{ page.summary }}</p>
   {% if page.nations %}<p class="covers">Where it applies: {{ page.nations }}</p>{% endif %}
@@ -50,9 +51,9 @@ nav: policies
     </ul></div>
     {% endif %}
     <div class="panel toc"><h3>On this page</h3><ul id="toc"></ul></div>
-    <div class="panel"><h3>More in {{ t.name }}</h3><ul>
+    <div class="panel"><h3>More {% if t %}in {{ t.name }}{% else %}policies{% endif %}</h3><ul>
       {% for o in others %}{% unless o.key == page.key %}<li><a href="{{ o.url | relative_url }}">{{ o.title }}</a></li>{% endunless %}{% endfor %}
-      <li><a href="{{ t.url | relative_url }}">All {{ t.name }} policies</a></li>
+      {% if t %}<li><a href="{{ t.url | relative_url }}">All {{ t.name }} policies</a></li>{% else %}<li><a href="{{ '/policies/' | relative_url }}">All our policies</a></li>{% endif %}
     </ul></div>
   </aside>
 </div>
