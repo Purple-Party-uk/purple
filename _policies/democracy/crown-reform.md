@@ -3,7 +3,7 @@ key: crown-reform
 theme: democracy
 order: 1
 title: "Crown reform"
-summary: "Put Crown property in public hands, pay the monarch a taxed salary, bring the monarchy under the same laws as everyone else, and let Parliament decide at each succession whether the monarchy continues."
+summary: "Put Crown property in public hands, pay the monarch a taxed salary, bring the monarchy under the same laws as everyone else, and let elected MPs decide at each succession whether the monarchy continues."
 bills: ['crown-bill']
 # paper: /assets/papers/crown-reform.pdf   # full policy paper; uncomment once uploaded
 flagship: true
@@ -15,19 +15,20 @@ image_credit: 'Photo: © House of Lords / Roger Harris, <a href="https://creativ
 nations: "The whole of the UK"
 paper: "/papers/democracy/crown-reform/"
 when: "years2-5"
-pending:
-  - { name: "Royal Household", kind: agency }
+costing: "estimate"
+video: "pbixAzhDLrU"
+video_intro: "Understanding the role of the Crown"
 ---
 
 ## The problem
 
 The monarchy is paid for by the public, but much of it runs outside the rules that apply to everyone else.
 
-The Sovereign Grant gives the Royal Household £132 million of public money in 2026-27, partly to pay for repairs to Buckingham Palace. It falls to £99.9 million in 2027-28. On top of that, the King keeps the profits of the Duchy of Lancaster and the Prince of Wales keeps the profits of the Duchy of Cornwall. Together these came to almost £47 million in 2025-26. Both estates are held because of the Crown. Nobody bought them with their own money. Yet their income is treated as private.
+The Sovereign Grant gives the Royal Household £137.9 million of public money in 2026-27, partly to pay for repairs to Buckingham Palace. It falls to £99.9 million in 2027-28. On top of that, the King keeps the profits of the Duchy of Lancaster and the Prince of Wales keeps the profits of the Duchy of Cornwall. Together these came to almost £47 million in 2025-26. Both estates are held because of the Crown. Nobody bought them with their own money. Yet their income is treated as private.
 
 The monarch pays income tax under a voluntary agreement, not because the law requires it. Property passing from one monarch to the next pays no inheritance tax. The Royal Household is outside the Freedom of Information Act, and many other Acts of Parliament do not bind the Crown unless they say so.
 
-Parliament also has to ask the monarch's permission, known as King's Consent, before it can debate a bill that touches the Crown's interests. [The Guardian has reported](https://www.theguardian.com/uk-news/series/queens-consent) that this process was used to seek changes to legislation before the public ever saw it.
+Parliament also has to ask the monarch's permission, known as King's Consent, before it can pass a bill that touches the Crown's interests. [The Guardian has reported](https://www.theguardian.com/uk-news/series/queens-consent) that this process was used to seek changes to legislation before the public ever saw it.
 
 Underneath all of this sits a simpler problem. When a monarch dies, the next in line takes over automatically. At no point is anyone asked whether the arrangement should continue.
 
@@ -39,18 +40,19 @@ We would make the monarchy a public office: paid a salary, taxed like everyone e
 - The Sovereign Grant ends. The monarch is paid a salary of £750,000 a year and the heir £150,000, both rising with inflation and both taxed.
 - The monarch and the Royal Family pay every tax that everyone else pays, with no special exemptions.
 - The monarch can be taken to court like anyone else.
-- The Royal Household becomes a public body with civil service staff. The Treasury sets its budget and Parliament approves it.
+- The Royal Household becomes a government department with civil service staff and its own board. No minister runs it. The Treasury sets its budget and Parliament approves it.
 - Royal letters and papers are open to Freedom of Information requests. They follow the same rules as other public bodies' papers, except that the weekly audience with the Prime Minister stays private.
 - Letters and meetings between the monarch and ministers about legislation and policy are published within 14 days.
-- Royal Assent, King's Consent and the Privy Council are abolished. Ministers and Parliament take over their functions.
+- Royal Assent, King's Consent and the Privy Council are abolished. Ministers and Parliament take over their functions. The Privy Council's court carries on as an independent court.
+- Royal Charters, such as those held by many universities, cannot be cancelled or changed against the holder's wishes unless Parliament agrees. Any change to the BBC's Charter needs Parliament's approval.
 - Members of the Royal Family no longer need the monarch's permission to marry.
 - The monarch can be of any race and any religion, or none.
 - Nobody convicted as an adult of an offence that can lead to prison can be monarch.
 - Only the monarch, the heir, their spouses, their children under 18, and working royals and their spouses keep royal titles.
 - The monarch is no longer head of the Church of England. The Church runs its own affairs.
-- When a monarch dies, both Houses of Parliament vote on whether the monarchy should continue.
+- When a monarch dies, the House of Commons votes on whether the monarchy should end. Ending it takes more than half of all MPs.
 
-This is not a plan to abolish the monarchy. It is a plan to make it earn its place. If Parliament votes to keep it, the heir becomes monarch on these terms. If Parliament votes to end it, there is an orderly route to whatever comes next.
+This is not a plan to abolish the monarchy. It is a plan to make it earn its place. If MPs do not vote to end it, the heir becomes monarch on these terms. If they do, there is an orderly route to whatever comes next.
 
 We know this is a radical policy. We think the case for it is simple: an institution funded by the public should be accountable to the public.
 
@@ -64,22 +66,28 @@ We know this is a radical policy. We think the case for it is simple: an institu
 
 **The law.** The monarch can be sued and prosecuted like any other person, for anything done after the Act comes into force. This policy covers the monarchy only. It does not change the legal position of the government.
 
-**Parliament.** A bill passed by both Houses becomes law once both Speakers certify it. Where the Commons overrules the Lords under the Parliament Acts, the Commons Speaker certifies it alone. The Crown Reform Act itself is the last bill to receive Royal Assent. Orders in Council are made by ministers and laid before Parliament. The monarch can respond to public consultations like anyone else, but gets no early sight of draft bills and no private route to change them. The weekly audience with the Prime Minister stays private.
+**Parliament.** A bill passed by both Houses becomes law once both Speakers certify it. Where the Commons overrules the Lords under the Parliament Acts, the Commons Speaker certifies it alone. The Crown Reform Act itself is the last bill to receive Royal Assent. Orders in Council are made by ministers and laid before Parliament. Both Houses must approve before a Royal Charter is cancelled, or changed against the holder's wishes. The BBC's Charter cannot be granted, renewed or changed without that approval. The monarch can respond to public consultations like anyone else, but gets no early sight of draft bills and no private route to change them. The weekly audience with the Prime Minister stays private.
 
-**Who can be monarch.** The law now says the monarch must be a Protestant and must not be a Catholic. We would end both rules. A new monarch could affirm instead of swearing a religious oath, and would not have to promise to maintain a particular church. Race has never been a legal bar, and the law would now say so. Anyone convicted as an adult of an offence that can lead to prison would lose their place in line. Their children would keep theirs. If a serving monarch were convicted, Parliament would vote on the monarchy's future, as it would on a death.
+**The Privy Council's court.** The Judicial Committee is the final court of appeal for the overseas territories, the Crown dependencies and some Commonwealth countries. It carries on as a separate court, with the same judges and the same cases. No minister has any say in its decisions.
+
+**Who can be monarch.** The law now says the monarch must be a Protestant and must not be a Catholic. We would end both rules. A new monarch could affirm instead of swearing a religious oath, and would not have to promise to maintain a particular church. Race has never been a legal bar, and the law would now say so. Anyone convicted as an adult of an offence that can lead to prison would lose their place in line. Their children would keep theirs. If a serving monarch were convicted, the House of Commons would vote on the monarchy's future, as it would on a death.
 
 **Royal titles.** Royal titles would go with the job. The monarch, the heir, their spouses and their children under 18 would keep them. So would members of the Royal Family employed on official duties, and their spouses, for as long as they serve. Everyone else would lose theirs after 12 months. That covers "Royal Highness", "Prince" and "Princess", and the dukedoms and other peerages created for royals. Losing a title would not change anyone's place in line to the throne.
 
 **The Church of England.** The monarch would stop being Supreme Governor of the Church of England. The Archbishops of Canterbury and York would take over the monarch's role until the Church's General Synod decides otherwise. The Church would choose its own bishops, with no part for the monarch or the Prime Minister. Parliament would still approve Church laws.
 
-**Succession.** Within 28 days of a monarch's death, each House votes on the motion "That the monarchy should continue." The heir does not take the throne until the votes are counted. If both Houses vote yes, the heir becomes monarch. If either House votes no, the monarchy ends. A joint sitting of both Houses then elects an Interim President within seven days by secret ballot. The government must publish proposals for a permanent settlement within six months, consider whether to hold a referendum, and bring forward legislation within a year.
+**Succession.** Within 28 days of a monarch's death, the House of Commons votes on the motion "That the monarchy should end." It passes only if more than half of all MPs vote for it, which is 326 out of 650. The House of Lords can give its view but does not decide. If the motion fails, or no vote is held in time, the heir becomes monarch.
+
+Until then, the heir stands in. They carry out the monarch's formal duties on ministers' advice, but are not yet King or Queen and cannot dissolve Parliament.
+
+If MPs vote to end the monarchy, a joint sitting of both Houses elects an Interim President within seven days by secret ballot. All royal titles end within 12 months. The government must publish proposals for a permanent settlement within six months, consider whether to hold a referendum, and bring forward legislation within a year.
 
 ## What it costs
 
-The public would save around **£57 million a year**.
+The public would save between **£32 million and £67 million a year**. We expect about £57 million, if the new Royal Household costs less to run than today's.
 
-| | Per year |
-|---|---:|
+|  | Per year |
+|---|---|
 | Sovereign Grant ends | saves £99.9 million |
 | Duchy profits go to the Treasury, less the tax already paid on them | raises £26.1 million |
 | Tax on the monarch's and heir's salaries | raises £0.4 million |
@@ -88,7 +96,7 @@ The public would save around **£57 million a year**.
 | Upkeep of the royal palaces | costs £28.2 million |
 | **Net saving to the public** | **around £57 million** |
 
-The Royal Household budget is the main uncertainty. We expect it to be between £30 million and £50 million, so the saving would be between £47 million and £67 million.
+The Royal Household budget is the main uncertainty. We expect £40 million, which means doing less than today. If it costs only £30 million, the saving rises to £67 million. If costs stay as they are, the saving is between £32 million and £49 million.
 
 Setting up the new Royal Household and completing the property transfers would cost an estimated £5–10 million once.
 
@@ -110,6 +118,6 @@ Setting up the new Royal Household and completing the property transfers would c
 
 **Taxpayers** pay less and can see exactly what they are paying for.
 
-**Parliament**, and through it the public, decides at each succession whether the monarchy continues.
+**MPs**, elected by the public, decide at each succession whether the monarchy continues.
 
 The full text of the Crown Reform Bill is below. Read it, and tell us where you think it is wrong.
