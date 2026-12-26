@@ -5,7 +5,8 @@ nav: policies
 {% comment %} The full policy paper behind a policy page. Written by purple_admin into _papers/, at the same path as the policy in _policies/. {% endcomment %}
 {% assign p = site.policies | where: "key", page.policy | first %}
 {% assign t = site.themes | where: "key", page.theme | first %}
-<div class="page-head paper-head"><div class="wrap">
+{% if page.image %}{% if page.image contains "://" %}{% assign head_img = page.image %}{% else %}{% assign head_img = page.image | relative_url %}{% endif %}{% endif %}
+<div class="page-head paper-head{% if page.image %} has-image{% endif %}">{% if page.image %}<div class="ph-media" style="background-image:url('{{ head_img }}');{% if page.image_position %}background-position:{{ page.image_position }};{% endif %}" role="img" aria-label="{{ page.image_alt | escape }}"></div>{% if page.image_credit %}<p class="ph-credit">{{ page.image_credit }}</p>{% endif %}{% endif %}<div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/policies/' | relative_url }}">Policies</a> / {% if t %}<a href="{{ t.url | relative_url }}">{{ t.name }}</a> / {% endif %}{% if p %}<a href="{{ p.url | relative_url }}">{{ p.title }}</a> / {% endif %}Full policy paper</nav>
   <div class="ph-labels"><span class="tag">Full policy paper</span></div>
   <h1>{{ page.policy_title }}</h1>
