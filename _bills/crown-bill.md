@@ -154,9 +154,9 @@ parts:
           - (b) the Royal Household is treated as the employer, and must deduct and pay the amounts due, including any employer's contributions.
       - title: "Royal Household as executive non-departmental public body"
         text: |
-          (1) There shall be a body corporate known as "the Royal Household" which shall be an executive non-departmental public body and shall perform its functions on behalf of the Crown.
+          (1) There shall be a body corporate known as "the Royal Household" which shall be a non-ministerial department and shall perform its functions on behalf of the Crown.
 
-          (2) The Royal Household shall be sponsored by the Deputy Prime Minister.
+          (2) The Deputy Prime Minister sponsors the Royal Household and answers to Parliament for it. The Deputy Prime Minister may not direct the Royal Household in carrying out its functions, except under section 22(3)(c).
 
           (3) The functions of the Royal Household are—
 
@@ -186,7 +186,7 @@ parts:
 
           - (a) a Chair appointed by the Deputy Prime Minister following the procedure in the Public Appointments Order in Council 2019;
           - (b) between 4 and 8 other members similarly appointed;
-          - (c) the chief executive, who shall be a civil servant and shall be designated as accounting officer by the principal accounting officer of the department that sponsors the Royal Household.
+          - (c) the chief executive, who shall be a civil servant and shall be designated as accounting officer by the Treasury.
 
           (8) Staff of the Royal Household, including any member of the Royal Family employed under section 10, are civil servants. They shall be recruited in accordance with Part 1 of the Constitutional Reform and Governance Act 2010 and are subject to the Civil Service Code.
 
@@ -260,7 +260,7 @@ parts:
           (6) This section comes into force immediately upon this Act receiving Royal Assent, which shall be the final occasion on which Royal Assent is given.
       - title: "Abolition of King's Consent"
         text: |
-          (1) The requirement to obtain King's Consent (or Queen's Consent) before Parliament may debate a Bill is abolished.
+          (1) The requirement to obtain King's Consent (or Queen's Consent) before Parliament may pass a Bill is abolished.
 
           (2) No Bill or motion before Parliament requires the consent of the Monarch before it may be—
 
@@ -274,7 +274,7 @@ parts:
         text: |
           (1) The Privy Council is abolished.
 
-          (2) All functions previously performed by or with the advice of the Privy Council shall be performed by the relevant Secretary of State or other Minister of the Crown.
+          (2) All functions previously performed by or with the advice of the Privy Council, other than the functions of its Judicial Committee, shall be performed by the relevant Secretary of State or other Minister of the Crown.
 
           (3) Schedule 3 makes provision for the approval of Orders in Council and related matters.
 
@@ -290,7 +290,9 @@ parts:
 
           (6) Appointments previously requiring Privy Council approval shall be made by the relevant Secretary of State.
 
-          (7) Royal Charters shall be granted by the relevant Secretary of State (usually the Secretary of State for Business and Trade) following such consultation as appears appropriate.
+          (7) Royal Charters shall be granted, amended and revoked in accordance with Part 2 of Schedule 3.
+
+          (8) The Judicial Committee of the Privy Council continues as a separate and independent court in accordance with Part 5 of Schedule 3.
       - title: "Access to legislation"
         text: |
           (1) The Monarch has the same rights as any other person to—
@@ -338,6 +340,7 @@ parts:
           - (a) national security;
           - (b) the prevention or detection of crime;
           - (c) the personal safety of any individual;
+          - (d) relations between the United Kingdom and any other state or international organisation;
 
           provided that the Royal Household publishes a redacted version indicating that material has been withheld and the grounds for doing so.
       - title: "Removal of statutory exemptions"
@@ -381,19 +384,36 @@ parts:
     clauses:
       - title: "Parliamentary vote on continuation of monarchy"
         text: |
-          (1) Within 28 days of the death of the Monarch, each House of Parliament must vote on the following question—
+          (1) Within 28 days of the death of the Monarch, the House of Commons must vote on the following motion—
 
-          "That the monarchy should continue."
+          "That the monarchy should end."
 
-          (2) The votes shall take place on the same day but shall be separate votes in each House.
+          (2) The motion is passed only if the number of members who vote in favour of it is more than half the number of seats in the House of Commons, including vacant seats.
 
-          (3) If either House votes against the continuation of the monarchy by simple majority of members present and voting, the monarchy is abolished with effect from the date of the vote.
+          (3) If the motion is passed, the monarchy is abolished with effect from the date of the vote.
 
-          (4) If both Houses vote in favour of the continuation of the monarchy, succession proceeds in accordance with section 20.
+          (4) If the motion is not passed, or if no vote has taken place by the end of the 28 days, the monarchy continues and succession proceeds in accordance with section 20.
 
-          (5) During the period between the death of the Monarch and the vote under subsection (1), the Heir Apparent does not accede to the throne.
+          (5) The House of Lords may debate the question and pass a resolution giving its view before the House of Commons votes. The resolution does not affect the result.
 
-          (6) The Speaker of the House of Commons and the Lord Speaker must certify the result of the votes under this section and publish the certification immediately.
+          (6) The Speaker of the House of Commons must certify the result of the vote, or that no vote has taken place, and publish the certificate immediately.
+
+          (7) From the death of the Monarch, the Heir Apparent exercises the functions of the Monarch without becoming Monarch. This ends when—
+
+          - (a) the Heir Apparent accedes to the throne under section 20; or
+          - (b) an Interim President is elected under section 18.
+
+          (8) While exercising functions under subsection (7), the Heir Apparent—
+
+          - (a) must act on the advice of Ministers to the same extent as the Monarch would;
+          - (b) may not dissolve or prorogue Parliament;
+          - (c) is not entitled to the Monarch's salary or to the title of King or Queen.
+
+          (9) If the Heir Apparent is under 18, or is unable to act, the functions are exercised by the person who would be Regent under the Regency Acts 1937 to 1953 if the Heir Apparent were the Monarch. Subsection (8) applies to that person.
+
+          (10) If Parliament is dissolved when the Monarch dies, the 28 days begin with the day on which the new Parliament first meets.
+
+          (11) Anything done under subsection (7) or (9) is as valid as if the Monarch had done it.
       - title: "Interim President"
         text: |
           (1) If the monarchy is abolished under section 17(3), a joint sitting of both Houses of Parliament must, within 7 days, elect an Interim President.
@@ -442,7 +462,7 @@ parts:
           (8) The Interim President may not simultaneously hold ministerial office.
       - title: "Consequences of abolition vote"
         text: |
-          (1) If the monarchy is abolished under section 17(3), the following shall occur with immediate effect—
+          (1) If the monarchy is abolished under section 17(3), the following shall occur with immediate effect, subject to section 17(7)—
 
           - (a) the former Monarch (if the vote concerns succession after death) and all members of the Royal Family lose all entitlements under this Act;
           - (b) salaries under section 8 cease;
@@ -450,7 +470,7 @@ parts:
           - (d) security provision provided at public expense ceases, subject to subsection (3);
           - (e) employment by the Royal Household under section 10 terminates.
 
-          (2) The person who was the Heir Apparent immediately before the abolition vote must vacate Buckingham Palace immediately.
+          (2) Any member of the former Royal Family who lives at Buckingham Palace must leave within 28 days of the election of the Interim President.
 
           (3) Transitional arrangements apply as follows—
 
@@ -458,11 +478,11 @@ parts:
           - (b) security protection continues for 6 months for persons who were entitled to it immediately before abolition;
           - (c) the Royal Household continues to exist for 6 months to wind up its affairs and shall then be dissolved.
 
-          (4) Members of the former Royal Family may continue to use courtesy titles (such as King, Queen, Prince, Princess, Duke, or other titles) but such titles—
+          (4) If the monarchy is abolished under section 17(3)—
 
-          - (a) carry no legal status;
-          - (b) confer no privileges, exemptions, or entitlements;
-          - (c) do not affect their status as private citizens subject to all laws.
+          - (a) the title of King or Queen, held as Monarch, ends on the date of the vote;
+          - (b) every title or style held as the spouse or surviving spouse of a Monarch ends 12 months after the date of the vote;
+          - (c) from the end of those 12 months, Schedule 6 applies as if no person were within item 1 of that Schedule, and item 7 of that Schedule does not apply.
 
           (5) Private property of members of the former Royal Family, including Balmoral Castle and Sandringham House, remains their property.
 
@@ -479,7 +499,7 @@ parts:
           - (c) if deciding not to hold a referendum, publish reasons for that decision.
       - title: "Continuation of monarchy"
         text: |
-          (1) If both Houses vote in favour of the continuation of the monarchy under section 17, the Heir Apparent accedes to the throne immediately upon certification of the votes.
+          (1) If the monarchy continues under section 17(4), the Heir Apparent accedes to the throne immediately upon publication of the certificate under section 17(6).
 
           (2) Upon accession, the new Monarch becomes entitled to—
 
@@ -515,7 +535,7 @@ parts:
         text: |
           (1) The transfers under section 1 shall be completed within 6 months of commencement or as soon as reasonably practicable thereafter.
 
-          (2) The Royal Household established under section 9 shall be fully operational as an executive non-departmental public body within 6 months of commencement.
+          (2) The Royal Household established under section 9 shall be fully operational as a non-ministerial department within 6 months of commencement.
 
           (3) During the transitional period specified in subsections (1) and (2)—
 
@@ -796,17 +816,25 @@ schedules:
          - (b) where no Minister is specified, the Secretary of State whose responsibilities most closely correspond to the subject matter of the Order; or
          - (c) where no Secretary of State's responsibilities correspond, the Minister for the Cabinet Office.
       3. Orders in Council shall be published and laid before Parliament in accordance with the procedure specified in the enabling legislation or, where none is specified, in accordance with the Statutory Instruments Act 1946.
-      4. References in any enactment to "His Majesty in Council," "Her Majesty in Council," or similar formulations shall be read as references to the relevant Minister.
+      4. References in any enactment to "His Majesty in Council," "Her Majesty in Council," or similar formulations shall be read as references to the relevant Minister. This does not apply to appeals and other matters within Part 5.
 
       **Part 2 — Royal Charters**
 
       1. Applications for the grant, amendment, or revocation of Royal Charters shall be made to the Secretary of State for Business and Trade.
-      2. The Secretary of State may grant, amend, or revoke a Royal Charter where satisfied that—
-         - (a) the body seeking the charter meets appropriate standards of governance and public benefit;
-         - (b) grant of the charter is in the public interest;
+      2. The Secretary of State may grant a Royal Charter, or amend one with the written consent of the body that holds it, where satisfied that—
+         - (a) the body meets appropriate standards of governance and public benefit;
+         - (b) the grant or amendment is in the public interest;
          - (c) appropriate consultation has been undertaken.
-      3. The Privy Council Office functions relating to Royal Charters transfer to the Department for Business and Trade.
-      4. References in any Royal Charter or enactment to approval by "His Majesty in Council" or similar formulations shall be read as references to the Secretary of State for Business and Trade.
+      3. A Royal Charter may be amended without the written consent of the body that holds it, or revoked, only by an order of the Secretary of State.
+      4. An order under item 3 may not be made unless a draft has been laid before Parliament and approved by a resolution of each House.
+      5. Before laying a draft order, the Secretary of State must consult the body and publish the reasons for the proposal.
+      6. For the purposes of this Part—
+         - (a) replacing a Charter with one on different terms counts as amending it;
+         - (b) allowing a Charter to expire without replacing it counts as revoking it, unless the body has consented in writing.
+      7. A Charter that is due to expire continues in force until it is replaced, or its ending is approved under item 4 or consented to in writing.
+      8. In the case of the British Broadcasting Corporation, a Charter may be granted, renewed, amended or revoked only by an order approved under item 4, whether or not the Corporation consents.
+      9. The Privy Council Office functions relating to Royal Charters transfer to the Department for Business and Trade.
+      10. References in any Royal Charter or enactment to approval by "His Majesty in Council" or similar formulations shall be read as references to the Secretary of State for Business and Trade, subject to items 3 to 8.
 
       **Part 3 — Prerogative decisions**
 
@@ -821,6 +849,26 @@ schedules:
 
       1. Any Order in Council, Royal Charter, or prerogative decision made before the commencement of this Act remains valid and effective.
       2. Any application or process commenced before commencement may be continued and determined under the procedures established by this Schedule.
+
+      **Part 5 — The Judicial Committee**
+
+      1. The Judicial Committee of the Privy Council continues to exist as a court of law, under the name "the Judicial Committee", despite the abolition of the Privy Council.
+      2. The Judicial Committee is independent. No Minister may exercise any of its functions or direct it in any matter.
+      3. The members of the Judicial Committee are—
+         - (a) every person who was a member immediately before commencement;
+         - (b) every judge of the Supreme Court;
+         - (c) any other person who holds or has held high judicial office and is appointed by the Lord Chancellor on the recommendation of the President of the Supreme Court;
+         - (d) any person who is a member under another enactment.
+      4. A member does not need to be a Privy Counsellor. A person ceases to be a member within item 3(a) to (c) after the day on which they reach the age of 75.
+      5. "High judicial office" has the same meaning as in Part 3 of the Constitutional Reform Act 2005.
+      6. Every right of appeal to the Sovereign in Council or to the Judicial Committee that existed immediately before commencement continues as a right of appeal to the Judicial Committee.
+      7. The Judicial Committee decides each appeal itself. Its judgment is final and takes effect without a report to the Monarch or an Order in Council.
+      8. Where the law of another country or territory requires an appeal to be decided by an Order in Council, the President of the Supreme Court must make an order in the terms of the judgment, and has no power to change or refuse it.
+      9. The Lord Chancellor may refer a question of law to the Judicial Committee for its opinion, in place of the Monarch's power under section 4 of the Judicial Committee Act 1833.
+      10. The President of the Supreme Court may make rules of procedure for the Judicial Committee and must lay them before Parliament. Rules in force immediately before commencement continue until replaced.
+      11. The staff, funding and premises of the Judicial Committee continue under the arrangements in force immediately before commencement.
+      12. Nothing in this Part changes the law of any other country, or prevents a country or territory from ending appeals to the Judicial Committee.
+      13. This Part has effect despite anything in the Judicial Committee Acts 1833 to 1915.
   - title: "Consequential amendments"
     text: |
       *Section 26*
@@ -1085,8 +1133,8 @@ schedules:
          - (a) anything done before the transfer date, or any appointment then held;
          - (b) the ownership of any property;
          - (c) the powers of Parliament over Measures of the General Synod;
-         - (d) the functions of the Privy Council, which pass to Ministers under section 13;
-         - (e) the Church of Scotland.
+         - (d) the functions of the Privy Council, which pass to Ministers under section 13 or, in the case of appeals, stay with the Judicial Committee;
+         - (e)  the Church of Scotland.
 
       **Timing of linked changes**
 
@@ -1146,11 +1194,11 @@ Introduction
 {:start="12"}
 12. Clause 6 makes the Monarch and Royal Family liable to all forms of taxation on the same basis as any other person. The Monarch is not currently liable to income tax, capital gains tax or inheritance tax because the tax Acts do not apply to the Crown. The clause therefore states that those Acts apply to the Monarch. Reliefs open to all taxpayers, such as the inheritance tax exemption for spouses and civil partners, are not affected. The provision is not retrospective.
 
-13. Clause 7 repeals the Sovereign Grant Act 2011. The Sovereign Grant, set at £132 million for 2026-27 and £99.9 million for 2027-28, ceases. The Reserve Fund built up from past grants passes to the Treasury. Schedule 4 makes sure that the Crown's hereditary revenues continue to be paid into the Consolidated Fund.
+13. Clause 7 repeals the Sovereign Grant Act 2011. The Sovereign Grant, set at £137.9million for 2026-27 and £99.9 million for 2027-28, ceases. The Reserve Fund built up from past grants passes to the Treasury. Schedule 4 makes sure that the Crown's hereditary revenues continue to be paid into the Consolidated Fund.
 
 14. Clause 8 provides for fixed salaries of £750,000 for the Monarch and £150,000 for the Heir Apparent, increased annually in line with the Consumer Prices Index. These salaries are taxed in the same way as other public salaries. The Royal Household acts as the employer.
 
-15. Clause 9 establishes the Royal Household as an executive non-departmental public body sponsored by the Deputy Prime Minister. The Treasury sets its annual budget, which Parliament approves. It is subject to full parliamentary and audit oversight and its staff are civil servants. Existing staff become civil servants when they transfer. Any member of the Royal Family employed by the Royal Household is also a civil servant and is recruited under the same rules.
+15. Clause 9 establishes the Royal Household as a non-ministerial department, staffed by civil servants and run by its own board. The Deputy Prime Minister sponsors it and answers to Parliament for it, but cannot direct its work. The Treasury sets its annual budget, which Parliament approves. It is subject to full parliamentary and audit oversight. Existing staff become civil servants when they transfer. Any member of the Royal Family employed by the Royal Household is also a civil servant and is recruited under the same rules.
 
 16. Clause 10 allows other members of the Royal Family to be employed by the Royal Household for official government work only, but only where this is in the public interest and approved by the Royal Household board. The clause includes safeguards against nepotism by requiring consideration of whether non-royal candidates could perform the duties, whether the royal status provides unique benefits, and cost-effectiveness. The Royal Household must publish quarterly justifications for such employment. Employees are paid on Civil Service scales. Private charitable work is not funded.
 
@@ -1159,26 +1207,26 @@ Introduction
 {:start="17"}
 17. Clause 11 abolishes Royal Assent. Bills become Acts once certified as having passed through Parliament. Both Speakers sign the certificate for Bills passed by both Houses. The Speaker of the House of Commons signs alone for Bills that become law under the Parliament Acts. This represents a fundamental change to the legislative process.
 
-18. Clause 12 abolishes King's Consent, which currently requires the Monarch's consent before Parliament may debate bills affecting royal interests.
+18. Clause 12 abolishes King's Consent, which currently requires the Monarch's consent before Parliament may pass bills affecting royal interests.
 
-19. Clause 13 abolishes the Privy Council. Its functions transfer to ministers. Orders in Council are approved by the relevant Secretary of State without monarchical involvement.
+19. Clause 13 abolishes the Privy Council. Its functions transfer to ministers, with two safeguards in Schedule 3. First, Royal Charters can be revoked, or changed against the wishes of the body that holds them, only with the approval of both Houses. Any grant, renewal or change of the BBC's Charter needs that approval. Second, the Judicial Committee continues as an independent court. It remains the final court of appeal for the overseas territories, the Crown dependencies and those Commonwealth countries that use it. It decides cases itself instead of advising the Monarch.
 
 20. Clause 14 confirms the Monarch has the same access to legislation as any member of the public and no special rights to view draft bills or request changes outside the consultation process.
 
-21. Clause 15 requires publication of communications between the Monarch and Ministers on legislation and policy within 14 days. Each publication must state that the Monarch's views carry no legal weight. The weekly audience with the Prime Minister remains private. It is the only communication with the Monarch that keeps a freedom of information exemption of its own.
+21. Clause 15 requires publication of communications between the Monarch and Ministers on legislation and policy within 14 days. Each publication must state that the Monarch's views carry no legal weight. Material may be withheld to protect national security, crime prevention, personal safety or relations with other states, but a redacted version must be published. The weekly audience with the Prime Minister remains private. It is the only communication with the Monarch that keeps a freedom of information exemption of its own.
 
 22. Clause 16 removes exemptions and immunities applying to the Monarch, the Royal Family, the Royal Household, Crown Estate property and royal private property. Schedule 2 lists key affected legislation but the provision is general. The clause does not affect the immunities of Ministers, government departments, the armed forces or the intelligence services. It does not make the Crown Estate liable to tax. The Monarch can be sued and prosecuted like any other individual for acts after commencement.
 
 ## Part 4 — Succession and Parliamentary Abolition
 
 {:start="23"}
-23. Clause 17 provides that within 28 days of the Monarch's death, both Houses must vote on whether the monarchy should continue. The extended period allows for proper debate whilst maintaining prompt decision-making. A vote against continuation by either House abolishes the monarchy.
+23. Clause 17 provides that the House of Commons must vote within 28 days of the Monarch's death on whether the monarchy should end. The motion passes only if more than half of all MPs vote for it, which is 326 in a House of 650. If it does not pass, or no vote is held in time, the monarchy continues. The House of Lords may give its view but cannot decide. The Heir Apparent carries out the Monarch's functions in the meantime, on the advice of Ministers, without becoming Monarch and without being able to dissolve or prorogue Parliament. If the monarchy ends, the Heir Apparent continues to do so until an Interim President is elected. If a general election is under way, the 28 days start when the new Parliament meets.
 
 24. Clause 18 provides for election of an Interim President if the monarchy is abolished. The election uses a runoff system if no candidate achieves majority in the first round. Nominations require support from at least 20 members to prevent frivolous candidacies. The ballot is secret to allow members to vote according to conscience. This is a temporary role until permanent constitutional arrangements are established.
 
-25. Clause 19 sets out the consequences of abolition, including immediate cessation of all entitlements, transitional payments and security, and requirements for the Government to publish a White Paper and introduce legislation within specified timeframes. The White Paper must have due regard to public opinion and consider whether a referendum is appropriate, though this is not mandated.
+25. Clause 19 sets out the consequences of abolition. Entitlements stop, with transitional payments and security for 6 months. The title of King or Queen ends with the vote and all other royal titles end 12 months later. The Government must publish a White Paper and introduce legislation within specified timeframes. The White Paper must have due regard to public opinion and consider whether a referendum is appropriate, though this is not mandated.
 
-26. Clause 20 provides that if both Houses vote for continuation, the next person in line becomes Monarch and all provisions of the Act apply to them. Schedule 4 changes who can succeed. The Monarch may be of any race and of any religion or none. A person convicted as an adult of an offence that can lead to imprisonment cannot become or remain Monarch. If the Monarch is convicted, both Houses vote on the future of the monarchy, as they would on a death. Schedule 6 limits royal titles to the Monarch, the Heir Apparent, their spouses, their children under 18, and members of the Royal Family employed on official duties and their spouses. All other royal titles end 12 months after commencement, including dukedoms and other peerages created for members of the Royal Family. Schedule 7 ends the Monarch's role as Supreme Governor of the Church of England. The Monarch's functions pass to the Archbishops of Canterbury and York until the General Synod decides otherwise. The Church chooses its own bishops. Parliament keeps its powers over Church legislation.
+26. Clause 20 provides that if the monarchy continues, the next person in line becomes Monarch and all provisions of the Act apply to them. Schedule 4 changes who can succeed. The Monarch may be of any race and of any religion or none. A person convicted as an adult of an offence that can lead to imprisonment cannot become or remain Monarch. If the Monarch is convicted, the House of Commons votes on the future of the monarchy, as it would on a death. Schedule 6 limits royal titles to the Monarch, the Heir Apparent, their spouses, their children under 18, and members of the Royal Family employed on official duties and their spouses. All other royal titles end 12 months after commencement, including dukedoms and other peerages created for members of the Royal Family. Schedule 7 ends the Monarch's role as Supreme Governor of the Church of England. The Monarch's functions pass to the Archbishops of Canterbury and York until the General Synod decides otherwise. The Church chooses its own bishops. Parliament keeps its powers over Church legislation.
 
 ## Part 5 — Commencement and Transitional Provisions
 
@@ -1199,10 +1247,9 @@ Introduction
 {:start="31"}
 31. The Bill has significant financial implications:
    - **Revenue**: Crown Estate revenue continues to flow to the Consolidated Fund. Duchy profits are added to it. These were £46.8 million in 2025-26. The King and the Prince of Wales paid £20.7 million in tax in 2024-25, which is assumed to be lost. Tax on the new salaries raises about £0.4 million. The net gain is about £26.5 million annually.
-   - **Expenditure**: The Sovereign Grant (£99.9 million in 2027-28) is abolished. It is replaced by salaries totalling approximately £900,000, a budget for the Royal Household estimated at £30–50 million annually, and palace upkeep of about £28.2 million annually.
-   - **Net saving**: Approximately £47–67 million annually to the public purse.
-   - **One-off costs**: Establishing the Royal Household as an NDPB and completing property transfers may cost £5–10 million in transitional expenses.
-
+      - **Expenditure**: The Sovereign Grant (£99.9 million in 2027-28) is abolished. It is replaced by salaries totalling approximately £900,000, a budget for the Royal Household, and palace upkeep of about £28.2 million annually. The Royal Household budget is estimated at £40 million annually, within a range of £30 million to £65.7 million. The top of the range is what comparable costs and utilities were in 2025-26, with no income from charges to other bodies.
+   - **Net saving**: Approximately £32–67 million annually to the public purse, and £57 million if the Royal Household costs £40 million.
+   - **One-off costs**: Establishing the Royal Household as a non-ministerial department and completing property transfers may cost £5–10 million in transitional expenses.
 ## Impact on existing legislation
 
 {:start="32"}
@@ -1227,10 +1274,12 @@ Introduction
 | 16(5) | Amend existing legislation as a result of removing royal exemptions | The appropriate Minister | Affirmative: both Houses must approve |
 | 26(3) | Make further amendments to any enactment as a result of this Act, including transitional and saving provision | Secretary of State | Affirmative if it amends an Act; otherwise negative |
 | 13 and Schedule 3, Part 1 | Make Orders that were previously made in Council | The relevant Minister | As set by the Act each Order is made under |
-| 13 and Schedule 3, Part 2 | Grant, amend or revoke Royal Charters | Secretary of State for Business and Trade | None |
+| 13 and Schedule 3, Part 2 | Grant Royal Charters, or amend them with the holder's consent (except the BBC's) | Secretary of State for Business and Trade | None |
+| 13 and Schedule 3, Part 2 | Revoke Royal Charters, amend them without consent, or make any change to the BBC's | Secretary of State for Business and Trade | Affirmative: both Houses must approve |
 | 18(4)(c) | Give the Interim President further functions | Both Houses, by resolution | The resolution itself |
-| 22(3)(c) | Issue directions to set up the Royal Household as a public body | Deputy Prime Minister | None |
+| 22(3)(c) | Issue directions to set up the Royal Household as a non-ministerial department | Deputy Prime Minister | None |
 | Schedule 4 (new section 1A, Crown Estate Act 1961) | Direct the Crown Estate Commissioners | Treasury | None |
+| 13 and Schedule 3, Part 5 | Make rules of procedure for the Judicial Committee | President of the Supreme Court | Laid before Parliament |
 
 Sections 16(5) and 26(3) allow ministers to change Acts of Parliament by regulations. They are needed because royal exemptions are spread across many Acts.
 
@@ -1249,7 +1298,8 @@ Sections 16(5) and 26(3) allow ministers to change Acts of Parliament by regulat
 **Amended**
 - Bill of Rights and Act of Settlement: the rules that the Monarch must be Protestant are removed, along with a reference to the Privy Council
 - Succession to the Crown Act 2013: succession becomes subject to a vote in Parliament, the Monarch may be of any race or religion, people with serious convictions are barred, and the Monarch's consent to royal marriages is no longer needed
-- Regency Act 1937: the same rules apply to a Regent- Parliament Act 1911: certification by the Speakers replaces Royal Assent
+- Regency Act 1937: the same rules apply to a Regent
+- Parliament Act 1911: certification by the Speakers replaces Royal Assent
 - Crown Estate Act 1961: the annual report goes to the Treasury instead of the Sovereign, and houses are no longer kept at the Sovereign's disposal
 - Civil List Acts 1837 and 1952 and Forestry Act 1967: arrangements that depended on the Sovereign Grant Act 2011 are preserved or removed
 - Freedom of Information Act 2000 and Freedom of Information (Scotland) Act 2002: the exemption for royal communications ends, except for the weekly audience with the Prime Minister, and the Royal Household is listed as a public authority under the 2000 Act
@@ -1260,6 +1310,7 @@ Sections 16(5) and 26(3) allow ministers to change Acts of Parliament by regulat
 - Church of England Assembly (Powers) Act 1919: certification by the Speakers replaces Royal Assent for Church Measures
 - Submission of the Clergy Act 1533 and Synodical Government Measure 1969: Canons no longer need royal assent
 - Appointment of Bishops Act 1533: overridden, so the Church chooses its own bishops (Schedule 7)
+- - Judicial Committee Acts 1833 to 1915: overridden where needed, so the Judicial Committee continues as an independent court without the Privy Council (Schedule 3, Part 5)
 
 **Applied to the Monarch without amendment**
 - Tax and National Insurance Acts (section 6)
