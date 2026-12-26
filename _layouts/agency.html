@@ -3,17 +3,26 @@ layout: default
 nav: policies
 ---
 {% comment %} One page per agency or investment programme. Written by purple_admin into _agencies/. {% endcomment %}
-<div class="page-head"><div class="wrap">
+{% if page.image %}{% if page.image contains "://" %}{% assign head_img = page.image %}{% else %}{% assign head_img = page.image | relative_url %}{% endif %}{% endif %}
+<div class="page-head{% if page.image %} has-image{% endif %}">{% if page.image %}<div class="ph-media" style="background-image:url('{{ head_img }}');{% if page.image_position %}background-position:{{ page.image_position }};{% endif %}" role="img" aria-label="{{ page.image_alt | escape }}"></div>{% if page.image_credit %}<p class="ph-credit">{{ page.image_credit }}</p>{% endif %}{% endif %}<div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/policies/' | relative_url }}">Policies</a> / {{ page.title }}</nav>
   {% if page.kind %}<div class="ph-labels"><span class="tag">{{ page.kind }}</span></div>{% endif %}
   <h1>{{ page.title }}</h1>
 </div></div>
 <div class="wrap doc">
-  <article class="body">
+  <article class="body agency">
+    {% if page.video %}{% include video.html id=page.video title=page.title intro=page.video_intro link=page.video_link %}{% endif %}
     {{ content }}
+    {% comment %} One line while the page on how government would change lists this body. {% endcomment %}{% assign gov = site.pages | where: "layout", "government" | first %}{% if gov %}{% assign listed = false %}{% for b in gov.bodies %}{% if b.title == page.title %}{% assign listed = true %}{% endif %}{% endfor %}{% for c in gov.changes %}{% if c.kind == "New department" and c.becomes contains page.title %}{% assign listed = true %}{% endif %}{% endfor %}{% if listed %}<p class="gov-line">This is part of our changes to how government is organised. <a href="{{ gov.url | relative_url }}">{{ gov.title }}</a></p>{% endif %}{% endif %}
     {% include say-form.html %}
   </article>
   <aside class="side">
+    {% if page.starts or page.department or page.replaces.size > 0 %}<div class="panel glance"><h3>At a glance</h3><dl>
+      {% if page.kind %}<dt>What it is</dt><dd>{{ page.kind | escape }}</dd>{% endif %}
+      {% if page.starts %}<dt>Operating from</dt><dd>{{ page.starts | escape }}</dd>{% endif %}
+      {% if page.department %}<dt>Answers to</dt><dd>{{ page.department | escape }}</dd>{% endif %}
+      {% if page.replaces.size > 0 %}<dt>Replaces</dt>{% for r in page.replaces %}<dd>{{ r | escape }}</dd>{% endfor %}{% endif %}
+    </dl></div>{% endif %}
     {% for bid in page.bills %}{% assign b = site.bills | where: "key", bid | first %}{% if b %}
     <div class="panel bill"><h3>{{ b.title }}</h3><p class="small">The draft law that sets this up.</p><a class="btn" href="{{ b.url | relative_url }}">Read the bill</a></div>
     {% endif %}{% endfor %}
