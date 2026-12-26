@@ -163,6 +163,12 @@ Year 1 is the first year of a Purple government. Each session of Parliament is c
 |---|---|---|---|
 | [Crown Reform Bill]({{ '/bills/crown-bill/' | relative_url }}) | Session 1 | Session 1 | Session 2 |
 
+### The public body
+
+| Body | What it is | Set up in | Operating from |
+|---|---|---|---|
+| [Royal Household]({{ '/agencies/royal-household/' | relative_url }}) | Non-ministerial department | Year 1 | Year 2 |
+
 ## Costs and funding
 
 The policy pays for itself. It saves between **£32 million and £67 million a year**. Our central estimate is £57 million, which depends on the new Royal Household costing less to run than today's. Nothing needs to be borrowed and no tax goes up.
