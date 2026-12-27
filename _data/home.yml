@@ -1,6 +1,15 @@
 # Written by purple_admin. Change the front page there (Settings, Front page), not here: the next update replaces this file.
 # One entry for each section, in the order they show. index.html says how each kind looks.
 sections:
+  - kind: "stages"
+    id: "road"
+    kicker: "How we get there"
+    heading: "Year one, we start."
+    accent: "By year five, you’ll feel it."
+    text: "We will not do everything at once, and we will not pretend we can. The plan comes in four stages. Each stage builds on the one before."
+    button: "Read the full plan"
+    link: "/plan/"
+    tint: true
   - kind: "hero"
     id: "hero"
     kicker: "Our vision for Britain"
@@ -38,6 +47,14 @@ sections:
     heading: "Earning,"
     accent: "not taking."
     text: "You will be told the problem is your neighbour: the migrant down the road, the family on benefits, the young who won’t work or the old who won’t move. While we argue with each other, the people profiting from it carry on.\n\nWe think the country should work for the people who keep it going: people who build things, teach, care for others, fix things or run a business.\n\nThat includes a fair deal for the landlord who has kept a flat in good repair. Under [Rent-to-Buy](/policies/home/rent-to-buy/), every tenant gradually buys the home they live in, so renting for life comes to an end. The landlord is repaid the full value of the home, and that value rises each year with inflation or wages, whichever is lower.\n\nThe problem is a wealthy few who own what the rest of us can’t do without, from water companies to thousands of homes, and use that to take more and give less. The rules let them do it, and we want to change the rules.\n\nWe want a country that works for more of us. Those who have more will pay more. Those who get rich by squeezing others, rather than by making or doing something useful, will be hit hardest."
+  - kind: "cards"
+    id: "different"
+    heading: "How we’re"
+    accent: "different"
+    items:
+      - { title: "Everyone an owner", text: "We tax the largest fortunes, but we also want you to own things. Your rent buys you a share of your home through Rent-to-Buy. You get a pot in the national wealth fund in your own name. Your mortgage comes from a lender owned by its members.", label: "How Rent-to-Buy works", link: "/policies/home/rent-to-buy/" }
+      - { title: "Cleaning up politics", text: "Politics should answer to voters, not to donors, lobbyists or newspaper owners. Our plan ends all donations to parties except from individual voters, capped at £50 every six months. It bans second jobs and gifts for MPs, replaces the House of Lords, caps how much of the news any one owner controls, and punishes those who knowingly spread misinformation.", label: "Read our plan to clean up politics", link: "/policies/democracy/" }
+      - { title: "Honest about cost", text: "Every step in our plan comes with what it costs and the tax that pays for it. Where we haven’t worked something out yet, we say so.", label: "How we pay for it", link: "/how-we-pay-for-it/" }
   - kind: "statement"
     id: "slogan"
     heading: "Divided, they take."
@@ -63,23 +80,6 @@ sections:
     picture: { src: "/assets/img/home-workshop.jpg", alt: "Two workers in red hard hats fitting steel panels" }
     picture2: { src: "/assets/img/home-lab.jpg", alt: "A researcher in a white coat working at a laboratory bench" }
     picture3: { src: "/assets/img/home-classroom.jpg", alt: "A teacher writing on a blackboard in front of a classroom" }
-  - kind: "cards"
-    id: "different"
-    heading: "How we’re"
-    accent: "different"
-    items:
-      - { title: "Everyone an owner", text: "We tax the largest fortunes, but we also want you to own things. Your rent buys you a share of your home through Rent-to-Buy. You get a pot in the national wealth fund in your own name. Your mortgage comes from a lender owned by its members.", label: "How Rent-to-Buy works", link: "/policies/home/rent-to-buy/" }
-      - { title: "Cleaning up politics", text: "Politics should answer to voters, not to donors, lobbyists or newspaper owners. Our plan ends all donations to parties except from individual voters, capped at £50 every six months. It bans second jobs and gifts for MPs, replaces the House of Lords, caps how much of the news any one owner controls, and punishes those who knowingly spread misinformation.", label: "Read our plan to clean up politics", link: "/policies/democracy/" }
-      - { title: "Honest about cost", text: "Every step in our plan comes with what it costs and the tax that pays for it. Where we haven’t worked something out yet, we say so.", label: "How we pay for it", link: "/how-we-pay-for-it/" }
-  - kind: "stages"
-    id: "road"
-    kicker: "How we get there"
-    heading: "Year one, we start."
-    accent: "By year five, you’ll feel it."
-    text: "We will not do everything at once, and we will not pretend we can. The plan comes in four stages. Each stage builds on the one before."
-    button: "Read the full plan"
-    link: "/plan/"
-    tint: true
   - kind: "firstyear"
     id: "first-year"
     kicker: "Our first year"
