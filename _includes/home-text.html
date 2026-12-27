@@ -1,0 +1,2 @@
+{% comment %}Usage: {% include home-text.html text=s.text class="sec-lede" %}. Markdown paragraphs from the front page's file, with links to this site's own pages put right.{% endcomment %}
+{% capture ht_p %}<p class="{{ include.class }}">{% endcapture %}{% capture ht_a %}href="{{ site.baseurl }}/{% endcapture %}{{ include.text | markdownify | replace: '<p>', ht_p | replace: 'href="/', ht_a }}

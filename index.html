@@ -4,81 +4,55 @@ nav: home
 title: Purple
 ---
 {% comment %}
-  Homepage = the story first. Order: hero, film, why you pay more and get less, time to live (money), earning not taking, slogan band, billionaires, six goals, how we're different, how we get there, our first year, who we are, where our money comes from, join and donate.
-  Promises come from _data/promises.yml; the timeline from _data/plan.yml.
+  The front page. Its words, pictures and order come from _data/home.yml, which purple_admin writes (Settings, Front page).
+  Each section has a kind, and this file says how each kind looks.
+  Promises come from _data/promises.yml and the stages from _data/plan.yml.
 {% endcomment %}
+{% for s in site.data.home.sections %}
+{% capture href %}{% if s.link %}{% include home-link.html to=s.link %}{% endif %}{% endcapture %}{% assign href = href | strip %}
+{% case s.kind %}
+
+{% when 'hero' %}
+{% capture href2 %}{% if s.link2 %}{% include home-link.html to=s.link2 %}{% endif %}{% endcapture %}
 <section class="hero2">
-  <div class="hero-media blend" aria-hidden="true" style="background-image:linear-gradient(100deg,rgba(74,31,74,.86) 0%,rgba(46,36,116,.7) 55%,rgba(28,39,102,.5) 100%),url('{{ '/assets/img/hero.jpg' | relative_url }}');background-size:cover;background-position:center 60%"></div>
+  <div class="hero-media blend" aria-hidden="true" style="background-image:linear-gradient(100deg,rgba(74,31,74,.86) 0%,rgba(46,36,116,.7) 55%,rgba(28,39,102,.5) 100%){% if s.picture %},url('{{ s.picture.src | relative_url }}'){% endif %};background-size:cover;background-position:center 60%"></div>
   <div class="wrap hero2-inner">
-    <p class="kicker on-dark reveal">Our vision for Britain</p>
-    <h1 class="reveal">The country got richer. You didn’t. <em>Let’s change that.</em></h1>
-    <p class="hero2-sub reveal">Most of us work because we have to, and working people always have. Nobody handed us the vote, the weekend, holiday pay or the NHS. People organised and fought for them, and that is still how things get better.</p>
-    <div class="ctas reveal"><a class="btn" href="{{ '/plan/' | relative_url }}">See how we get there</a><a class="btn light" href="{{ '/join/' | relative_url }}">Join Purple</a></div>
+    {% if s.kicker %}<p class="kicker on-dark reveal">{{ s.kicker | escape }}</p>{% endif %}
+    <h1 class="reveal">{{ s.heading | escape }}{% if s.accent %} <em>{{ s.accent | escape }}</em>{% endif %}</h1>
+    {% if s.text %}{% include home-text.html text=s.text class="hero2-sub reveal" %}{% endif %}
+    {% if s.button or s.button2 %}<div class="ctas reveal">{% if s.button %}<a class="btn" href="{{ href }}">{{ s.button | escape }}</a>{% endif %}{% if s.button2 %}<a class="btn light" href="{{ href2 | strip }}">{{ s.button2 | escape }}</a>{% endif %}</div>{% endif %}
   </div>
 </section>
 
+{% when 'film' %}
 <section class="sec home-film"><div class="wrap"><div class="film reveal">
-  {% if site.home_video and site.home_video != "" %}{% include video.html id=site.home_video title="Purple in 30 seconds" %}{% else %}<figure class="media"><div class="ph"><span class="play" aria-hidden="true">&#9654;</span>Video to come: Purple in 30 seconds. Set home_video in _config.yml</div></figure>{% endif %}
+  {% if s.video %}{% assign film_title = s.heading | default: 'Video' | escape %}{% include video.html id=s.video title=film_title %}{% else %}<figure class="media"><div class="ph"><span class="play" aria-hidden="true">&#9654;</span>Video to come{% if s.heading %}: {{ s.heading | escape }}{% endif %}</div></figure>{% endif %}
 </div></div></section>
 
-<section class="sec" id="squeeze"><div class="wrap sec-media flip">
-  {% include image.html src="/assets/img/rent-to-buy.jpg" alt="A street of terraced houses with cars parked along it" %}
+{% when 'text' %}
+<section class="sec{% if s.tint %} tint{% endif %}" id="{{ s.id }}"><div class="wrap{% if s.picture %} sec-media{% if s.side == 'left' %} flip{% endif %}{% endif %}">
+  {% if s.picture and s.side == 'left' %}{% include home-picture.html p=s.picture %}{% endif %}
+  {% if s.picture %}<div>{% endif %}
   <div class="sec-head reveal">
-    <h2>Why you pay more <span>and get less</span></h2>
-    <p class="sec-lede">Most people don’t mind a business making a profit. What they object to is paying more every year for something that keeps getting worse.</p>
-    <p class="sec-lede">Take renting. There are decent landlords, but too many put the rent up every year and leave repairs undone. Meanwhile your rent pays off the mortgage on a house you will never own.</p>
-    <p class="sec-lede">The same happens with the things we all depend on. For years, water companies paid out to their shareholders instead of fixing pipes and sewers. In April 2025 household water bills went up by <a href="https://www.water.org.uk/annual-average-bill-changes-2025-2026">an average of 26%</a>, yet in 2025 sewage still poured into our rivers and seas for <a href="https://www.gov.uk/government/news/fewer-and-shorter-storm-overflow-spills-in-2025-new-monitoring-data-shows">almost 1.9 million hours</a>.</p>
+    {% if s.kicker %}<p class="kicker">{{ s.kicker | escape }}</p>{% endif %}
+    <h2>{{ s.heading | escape }}{% if s.accent %} <span>{{ s.accent | escape }}</span>{% endif %}</h2>
+    {% if s.text %}{% include home-text.html text=s.text class="sec-lede" %}{% endif %}
   </div>
+  {% if s.note %}<p class="note pay-note">{{ s.note | escape }}</p>{% endif %}
+  {% if s.button %}<a class="btn violet" href="{{ href }}">{{ s.button | escape }}</a>{% endif %}
+  {% if s.picture %}</div>{% endif %}
+  {% if s.picture and s.side != 'left' %}{% include home-picture.html p=s.picture %}{% endif %}
 </div></section>
 
-<section class="sec tint" id="pay"><div class="wrap">
-  <div class="sec-head reveal">
-    <p class="kicker">What changes for you</p>
-    <h2>Time <span>to live.</span></h2>
-    <p class="sec-lede">Nobody should be one bad month away from losing everything, or have to take any job at any price to keep a roof over their head. As output per hour rises, the working week gets shorter.</p>
-    <p class="sec-lede">Most of the tax burden moves off work. The first £20,000 you earn is tax-free, and National Insurance goes.</p>
-    <p class="sec-lede"><b>No VAT on everyday spending.</b> Clothes, phone bills, petrol and repairs come with 20% less tax at the till. The law will make sure shops pass the cut on. VAT stays only on luxuries, gambling, tobacco and alcohol.</p>
-    <p class="sec-lede"><b>For businesses:</b> if you don’t sell luxuries, gambling, tobacco or alcohol, you stop collecting VAT. No more registration, and no more quarterly returns.</p>
-    <p class="sec-lede">A government is not a household. It creates the pounds it spends, and tax takes pounds back out, so that spending doesn’t push up prices. The real limit is what Britain can make and do, not money.</p>
-  </div>
-  <p class="note pay-note">For every step in the plan, we will publish what it costs and how we keep prices steady while we do it. Our costings are best estimates, and we show our working so you can check them.</p>
-  <a class="btn violet" href="{{ '/how-we-pay-for-it/' | relative_url }}">How we pay for it</a>
-</div></section>
+{% when 'statement' %}
+<section class="statement photo"{% if s.picture %} style="background-image:url('{{ s.picture.src | relative_url }}')"{% endif %}><div class="wrap reveal"><p>{{ s.heading | escape }}{% if s.accent %} <span>{{ s.accent | escape }}</span>{% endif %}</p></div></section>
 
-<section class="sec" id="earning"><div class="wrap">
+{% when 'promises' %}
+{% if site.data.promises.size > 0 %}<section class="sec{% if s.tint %} tint{% endif %}" id="promises"><div class="wrap">
   <div class="sec-head reveal">
-    <p class="kicker">Who the country works for</p>
-    <h2>Earning, <span>not taking.</span></h2>
-    <p class="sec-lede">You will be told the problem is your neighbour: the migrant down the road, the family on benefits, the young who won’t work or the old who won’t move. While we argue with each other, the people profiting from it carry on.</p>
-    <p class="sec-lede">We think the country should work for the people who keep it going: people who build things, teach, care for others, fix things or run a business.</p>
-    <p class="sec-lede">That includes a fair deal for the landlord who has kept a flat in good repair. Under <a href="{{ '/policies/home/rent-to-buy/' | relative_url }}">Rent-to-Buy</a>, every tenant gradually buys the home they live in, so renting for life comes to an end. The landlord is repaid the full value of the home, and that value rises each year with inflation or wages, whichever is lower.</p>
-    <p class="sec-lede">The problem is a wealthy few who own what the rest of us can’t do without, from water companies to thousands of homes, and use that to take more and give less. The rules let them do it, and we want to change the rules.</p>
-    <p class="sec-lede">We want a country that works for more of us. Those who have more will pay more. Those who get rich by squeezing others, rather than by making or doing something useful, will be hit hardest.</p>
-  </div>
-</div></section>
-
-<section class="statement photo" style="background-image:url('{{ '/assets/img/income-tax.jpg' | relative_url }}')"><div class="wrap reveal"><p>Divided, they take. <span>Together, we own.</span></p></div></section>
-
-<section class="sec tint" id="billionaires"><div class="wrap sec-media">
-  <div>
-  <div class="sec-head reveal">
-    <h2>Why billionaires <span>shouldn’t exist</span></h2>
-    <p class="sec-lede">We want people to do well. A good career, a business you built, a home you own and something to leave your children are worth working for.</p>
-    <p class="sec-lede">But past a certain point, more money cannot make your life any better. You can only live in so many houses, eat so many meals and wear so many clothes. A billion pounds is far beyond that point. Spent at £1,000 a day, it would last more than 2,700 years.</p>
-    <p class="sec-lede">What a fortune that size does buy is power: over politics, over the news and over the people who work for you. Elon Musk bought Twitter, renamed it X, and has used it to <a href="https://www.npr.org/2025/01/07/g-s1-41296/starmer-attacks-elon-musk">call for a new election and for the Prime Minister to be jailed</a>.</p>
-    <p class="sec-lede">It happens here too. In September 2026 two crypto billionaires <a href="https://www.irishnews.com/news/uk/crypto-billionaires-want-nothing-in-exchange-for-72m-donations-says-reform-CXFHVDMDHFIFPKRXHF3XJBWLZU/">gave Reform UK £36 million each</a>. Together that is about three-quarters of what every party spent at the 2024 general election. Lord Sainsbury has given <a href="https://bylinetimes.com/2024/08/21/labour-donors-general-election/">more than £30 million</a> to Labour, the Liberal Democrats and other political causes over a decade. Whichever party gets the money, no ordinary voter can match it.</p>
-    <p class="sec-lede">Nobody earns a billion pounds through their own work. We are still working out the best policies to end fortunes on that scale, and we will publish them when we have.</p>
-  </div>
-  <a class="btn violet" href="{{ '/policies/money/wealth/' | relative_url }}">Where we’ve got to</a>
-  </div>
-  {% include image.html src="/assets/img/wealth.jpg" alt="Office towers of the City of London" %}
-</div></section>
-
-{% if site.data.promises.size > 0 %}<section class="sec" id="promises"><div class="wrap">
-  <div class="sec-head reveal">
-    <p class="kicker">What we build together</p>
-    <h2>{% capture pn %}{% include count-word.html n=site.data.promises.size %}{% endcapture %}{{ pn | strip }} promise{% if site.data.promises.size != 1 %}s{% endif %}. <span>Yes, we have a plan.</span></h2>
-    <p class="sec-lede">On our own, most of us will never own much more than what we earn this month. Together we can own our homes, our water and our energy, and a fund that pays our pensions. Here is what that looks like.</p>
+    {% if s.kicker %}<p class="kicker">{{ s.kicker | escape }}</p>{% endif %}
+    <h2>{% capture pn %}{% include count-word.html n=site.data.promises.size %}{% endcapture %}{{ pn | strip }} promise{% if site.data.promises.size != 1 %}s{% endif %}.{% if s.accent %} <span>{{ s.accent | escape }}</span>{% endif %}</h2>
+    {% if s.text %}{% include home-text.html text=s.text class="sec-lede" %}{% endif %}
   </div>
   <ol class="promises">
   {% for p in site.data.promises %}{% assign stg = nil %}{% if p.stage %}{% assign stg = site.data.plan.stages | where: "id", p.stage | first %}{% endif %}
@@ -92,85 +66,82 @@ title: Purple
   </ol>
 </div></section>{% endif %}
 
+{% when 'photos' %}
 <section class="photo-strip"><div class="wrap strip-grid">
-  {% include image.html src="/assets/img/home-workshop.jpg" alt="Two workers in red hard hats fitting steel panels" %}
-  {% include image.html src="/assets/img/home-lab.jpg" alt="A researcher in a white coat working at a laboratory bench" %}
-  {% include image.html src="/assets/img/home-classroom.jpg" alt="A teacher writing on a blackboard in front of a classroom" %}
+  {% if s.picture %}{% include home-picture.html p=s.picture %}{% endif %}
+  {% if s.picture2 %}{% include home-picture.html p=s.picture2 %}{% endif %}
+  {% if s.picture3 %}{% include home-picture.html p=s.picture3 %}{% endif %}
 </div></section>
 
-
-
-<section class="sec" id="different"><div class="wrap">
+{% when 'cards' %}
+<section class="sec{% if s.tint %} tint{% endif %}" id="{{ s.id }}"><div class="wrap">
   <div class="sec-head reveal">
-    <h2>How we’re <span>different</span></h2>
+    {% if s.kicker %}<p class="kicker">{{ s.kicker | escape }}</p>{% endif %}
+    <h2>{{ s.heading | escape }}{% if s.accent %} <span>{{ s.accent | escape }}</span>{% endif %}</h2>
+    {% if s.text %}{% include home-text.html text=s.text class="sec-lede" %}{% endif %}
   </div>
   <div class="fy-grid">
-    <a class="fy reveal" href="{{ '/policies/home/rent-to-buy/' | relative_url }}"><span class="fy-k">01</span><h3>Everyone an owner</h3><p>We tax the largest fortunes, but we also want you to own things. Your rent buys you a share of your home through Rent-to-Buy. You get a pot in the national wealth fund in your own name. Your mortgage comes from a lender owned by its members.</p><span class="fy-go">How Rent-to-Buy works</span></a>
-    <a class="fy reveal" href="{% assign area = site.themes | where: "key", "democracy" | first %}{{ area.url | default: '/policies/' | relative_url }}"><span class="fy-k">02</span><h3>Cleaning up politics</h3><p>Politics should answer to voters, not to donors, lobbyists or newspaper owners. Our plan ends all donations to parties except from individual voters, capped at £50 every six months. It bans second jobs and gifts for MPs, replaces the House of Lords, caps how much of the news any one owner controls, and punishes those who knowingly spread misinformation.</p><span class="fy-go">Read our plan to clean up politics</span></a>
-    <a class="fy reveal" href="{{ '/how-we-pay-for-it/' | relative_url }}"><span class="fy-k">03</span><h3>Honest about cost</h3><p>Every step in our plan comes with what it costs and the tax that pays for it. Where we haven’t worked something out yet, we say so.</p><span class="fy-go">How we pay for it</span></a>
+  {% for c in s.items %}{% capture chref %}{% if c.link %}{% include home-link.html to=c.link %}{% endif %}{% endcapture %}
+    <{% if c.link %}a href="{{ chref | strip }}"{% else %}div{% endif %} class="fy reveal"><span class="fy-k">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span><h3>{{ c.title | escape }}</h3><p>{{ c.text | escape }}</p>{% if c.label %}<span class="fy-go">{{ c.label | escape }}</span>{% endif %}</{% if c.link %}a{% else %}div{% endif %}>
+  {% endfor %}
   </div>
 </div></section>
 
-
-<section class="sec tint" id="road"><div class="wrap">
+{% when 'stages' %}
+<section class="sec{% if s.tint %} tint{% endif %}" id="road"><div class="wrap">
   <div class="sec-head split reveal">
-    <div><p class="kicker">How we get there</p>
-    <h2>Year one, we start. <span>By year five, you’ll feel it.</span></h2></div>
-    <p class="sec-lede">We will not do everything at once, and we will not pretend we can. The plan comes in four stages. Each stage builds on the one before.</p>
+    <div>{% if s.kicker %}<p class="kicker">{{ s.kicker | escape }}</p>{% endif %}
+    <h2>{{ s.heading | escape }}{% if s.accent %} <span>{{ s.accent | escape }}</span>{% endif %}</h2></div>
+    {% if s.text %}<div>{% include home-text.html text=s.text class="sec-lede" %}</div>{% endif %}
   </div>
   <ol class="road road-brief">
-  {% for s in site.data.plan.stages %}
+  {% for g in site.data.plan.stages %}
     <li class="stage reveal">
-      <a href="{{ '/plan/' | relative_url }}#{{ s.id }}">
-        <span class="stage-label">{{ s.label }}</span>
-        {% if s.span != "" %}<span class="stage-span">{{ s.span }}</span>{% endif %}
-        {% if s.short != "" %}<span class="stage-short">{{ s.short }}</span>{% endif %}
+      <a href="{{ '/plan/' | relative_url }}#{{ g.id }}">
+        <span class="stage-label">{{ g.label }}</span>
+        {% if g.span != "" %}<span class="stage-span">{{ g.span }}</span>{% endif %}
+        {% if g.short != "" %}<span class="stage-short">{{ g.short }}</span>{% endif %}
       </a>
     </li>
   {% endfor %}
   </ol>
-  <a class="btn violet" href="{{ '/plan/' | relative_url }}">Read the full plan</a>
+  {% if s.button %}<a class="btn violet" href="{{ href }}">{{ s.button | escape }}</a>{% endif %}
 </div></section>
 
+{% when 'firstyear' %}
 {% assign fy_bills = site.bills | where_exp: "b", "b.first_year != false" %}
 {% include fy-ready.html %}
-<section class="sec" id="first-year"><div class="wrap">
+{% assign fy_text = s.text %}{% if speech_ready and budget_ready and s.text_ready %}{% assign fy_text = s.text_ready %}{% endif %}
+<section class="sec{% if s.tint %} tint{% endif %}" id="first-year"><div class="wrap">
   <div class="sec-head reveal">
-    <p class="kicker">Our first year</p>
-    <h2>Our first year. <span>What we’d pass, and how we pay for it.</span></h2>
-    <p class="sec-lede">{% if speech_ready and budget_ready %}Year one is already written: the King’s Speech, the first Budget, and the bills to deliver them. You can read them now.{% else %}We are writing year one in full: the King’s Speech, the first Budget, and the bills to deliver them. Each part is published here when it is ready.{% endif %}</p>
+    {% if s.kicker %}<p class="kicker">{{ s.kicker | escape }}</p>{% endif %}
+    <h2>{{ s.heading | escape }}{% if s.accent %} <span>{{ s.accent | escape }}</span>{% endif %}</h2>
+    {% if fy_text %}{% include home-text.html text=fy_text class="sec-lede" %}{% endif %}
   </div>
   <div class="fy-grid">
-    <a class="fy reveal" href="{{ '/first-year/kings-speech/' | relative_url }}"><span class="fy-k">01</span><h3>The King’s Speech</h3><p>The programme for our first session of Parliament.</p><span class="fy-go">{% if speech_ready %}Read the speech{% else %}Being prepared{% endif %}</span></a>
-    <a class="fy reveal" href="{{ '/first-year/budget/' | relative_url }}"><span class="fy-k">02</span><h3>The first Budget</h3><p>What each measure costs and raises, and how we pay for it.</p><span class="fy-go">{% if budget_ready %}See the Budget{% else %}Being prepared{% endif %}</span></a>
-    <a class="fy reveal" href="{{ '/first-year/bills/' | relative_url }}"><span class="fy-k">03</span><h3>The Bills</h3><p>{% include fy-count.html %} Read the laws, not just the promises.</p><span class="fy-go">Browse the Bills</span></a>
+    <a class="fy reveal" href="{{ '/first-year/kings-speech/' | relative_url }}"><span class="fy-k">01</span><h3>{{ s.items[0].title | escape }}</h3><p>{{ s.items[0].text | escape }}</p><span class="fy-go">{% if speech_ready %}Read the speech{% else %}Being prepared{% endif %}</span></a>
+    <a class="fy reveal" href="{{ '/first-year/budget/' | relative_url }}"><span class="fy-k">02</span><h3>{{ s.items[1].title | escape }}</h3><p>{{ s.items[1].text | escape }}</p><span class="fy-go">{% if budget_ready %}See the Budget{% else %}Being prepared{% endif %}</span></a>
+    <a class="fy reveal" href="{{ '/first-year/bills/' | relative_url }}"><span class="fy-k">03</span><h3>{{ s.items[2].title | escape }}</h3><p>{% include fy-count.html %} {{ s.items[2].text | escape }}</p><span class="fy-go">Browse the Bills</span></a>
   </div>
 </div></section>
 
-{% assign L = site.data.people.leader %}
-<section class="sec tint" id="who"><div class="wrap leader home-leader">
-  <div class="leader-photo">{% if L.photo and L.photo != "" %}{% include image.html src=L.photo alt=L.name %}{% else %}{% include image.html caption="Portrait of the leader" ratio="4/5" %}{% endif %}</div>
+{% when 'leader' %}
+{% include leader-is.html %}
+<section class="sec{% if s.tint %} tint{% endif %}" id="who"><div class="wrap leader home-leader">
+  <div class="leader-photo">{% if L_photo and L_photo != "" %}{% include image.html src=L_photo alt=L_alt credit=L_credit %}{% else %}{% include image.html caption="Portrait of the leader" ratio="4/5" %}{% endif %}</div>
   <div class="leader-text">
-    <p class="kicker">Who we are</p>
-    <blockquote class="leader-quote big">{{ L.quote }}</blockquote>
-    <p class="leader-sign"><b>{{ L.name }}</b>, {{ L.role }}</p>
-    <p class="sec-lede">Purple is a new party, run by people with jobs and lives outside politics. Every interest is declared.</p>
-    <a class="btn violet" href="{{ '/about/' | relative_url }}">Meet the team</a>
+    {% if s.kicker %}<p class="kicker">{{ s.kicker | escape }}</p>{% endif %}
+    <blockquote class="leader-quote big">{{ L_quote | escape }}</blockquote>
+    <p class="leader-sign"><b>{{ L_name | escape }}</b>, {{ L_role | escape }}</p>
+    {% if s.text %}{% include home-text.html text=s.text class="sec-lede" %}{% endif %}
+    {% if s.button %}<a class="btn violet" href="{{ href }}">{{ s.button | escape }}</a>{% endif %}
   </div>
 </div></section>
 
-<section class="sec" id="money"><div class="wrap">
-  <div class="sec-head reveal">
-    <p class="kicker">Where our money comes from</p>
-    <h2>Open about every pound</h2>
-    <p class="sec-lede">For forty years, the tax system and the rules of the market have rewarded people who take more than they make. We want to change those rules.</p>
-    <p class="sec-lede">Until the law changes, Purple needs donations to exist, like every other party. What we can do now is be open about them. We publish every donor who gives more than £1,000, and no donation, however large, buys access to anyone in Purple.</p>
-    <p class="sec-lede">If what you’ve read here makes sense to you, join us.</p>
-  </div>
-  <a class="btn violet" href="{{ '/donate/' | relative_url }}">See who funds us</a>
-</div></section>
-
+{% when 'involve' %}
 <section class="involve"><div class="wrap involve-grid">
-  <a class="inv join reveal" href="{{ '/join/' | relative_url }}"><span class="inv-k">Join</span><h2>Help decide what we stand for.</h2><span class="inv-go">Register your interest</span></a>
-  <a class="inv give reveal" href="{{ '/donate/' | relative_url }}"><span class="inv-k">Donate</span><h2>Every pound counted. Every large donor named.</h2><span class="inv-go">Give from £5</span></a>
+  {% for c in s.items limit: 2 %}{% capture chref %}{% include home-link.html to=c.link %}{% endcapture %}<a class="inv {% if forloop.first %}join{% else %}give{% endif %} reveal" href="{{ chref | strip }}"><span class="inv-k">{{ c.kicker | escape }}</span><h2>{{ c.title | escape }}</h2><span class="inv-go">{{ c.label | escape }}</span></a>
+  {% endfor %}
 </div></section>
+{% endcase %}
+{% endfor %}

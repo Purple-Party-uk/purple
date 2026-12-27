@@ -1,0 +1,112 @@
+# Written by purple_admin. Change the front page there (Settings, Front page), not here: the next update replaces this file.
+# One entry for each section, in the order they show. index.html says how each kind looks.
+sections:
+  - kind: "hero"
+    id: "hero"
+    kicker: "Our vision for Britain"
+    heading: "The country got richer. You didn’t."
+    accent: "Let’s change that."
+    text: "Most of us work because we have to, and working people always have. Nobody handed us the vote, the weekend, holiday pay or the NHS. People organised and fought for them, and that is still how things get better."
+    button: "See how we get there"
+    link: "/plan/"
+    button2: "Join Purple"
+    link2: "/join/"
+    picture: { src: "/assets/img/hero.jpg" }
+  - kind: "film"
+    id: "film"
+    heading: "Purple in 30 seconds"
+  - kind: "text"
+    id: "squeeze"
+    heading: "Why you pay more"
+    accent: "and get less"
+    text: "Most people don’t mind a business making a profit. What they object to is paying more every year for something that keeps getting worse.\n\nTake renting. There are decent landlords, but too many put the rent up every year and leave repairs undone. Meanwhile your rent pays off the mortgage on a house you will never own.\n\nThe same happens with the things we all depend on. For years, water companies paid out to their shareholders instead of fixing pipes and sewers. In April 2025 household water bills went up by [an average of 26%](https://www.water.org.uk/annual-average-bill-changes-2025-2026), yet in 2025 sewage still poured into our rivers and seas for [almost 1.9 million hours](https://www.gov.uk/government/news/fewer-and-shorter-storm-overflow-spills-in-2025-new-monitoring-data-shows)."
+    picture: { src: "/assets/img/rent-to-buy.jpg", alt: "A street of terraced houses with cars parked along it" }
+    side: "left"
+  - kind: "text"
+    id: "pay"
+    kicker: "What changes for you"
+    heading: "Time"
+    accent: "to live."
+    text: "Nobody should be one bad month away from losing everything, or have to take any job at any price to keep a roof over their head. As output per hour rises, the working week gets shorter.\n\nMost of the tax burden moves off work. The first £20,000 you earn is tax-free, and National Insurance goes.\n\n**No VAT on everyday spending.** Clothes, phone bills, petrol and repairs come with 20% less tax at the till. The law will make sure shops pass the cut on. VAT stays only on luxuries, gambling, tobacco and alcohol.\n\n**For businesses:** if you don’t sell luxuries, gambling, tobacco or alcohol, you stop collecting VAT. No more registration, and no more quarterly returns.\n\nA government is not a household. It creates the pounds it spends, and tax takes pounds back out, so that spending doesn’t push up prices. The real limit is what Britain can make and do, not money."
+    note: "For every step in the plan, we will publish what it costs and how we keep prices steady while we do it. Our costings are best estimates, and we show our working so you can check them."
+    button: "How we pay for it"
+    link: "/how-we-pay-for-it/"
+    tint: true
+  - kind: "text"
+    id: "earning"
+    kicker: "Who the country works for"
+    heading: "Earning,"
+    accent: "not taking."
+    text: "You will be told the problem is your neighbour: the migrant down the road, the family on benefits, the young who won’t work or the old who won’t move. While we argue with each other, the people profiting from it carry on.\n\nWe think the country should work for the people who keep it going: people who build things, teach, care for others, fix things or run a business.\n\nThat includes a fair deal for the landlord who has kept a flat in good repair. Under [Rent-to-Buy](/policies/home/rent-to-buy/), every tenant gradually buys the home they live in, so renting for life comes to an end. The landlord is repaid the full value of the home, and that value rises each year with inflation or wages, whichever is lower.\n\nThe problem is a wealthy few who own what the rest of us can’t do without, from water companies to thousands of homes, and use that to take more and give less. The rules let them do it, and we want to change the rules.\n\nWe want a country that works for more of us. Those who have more will pay more. Those who get rich by squeezing others, rather than by making or doing something useful, will be hit hardest."
+  - kind: "statement"
+    id: "slogan"
+    heading: "Divided, they take."
+    accent: "Together, we own."
+    picture: { src: "/assets/img/income-tax.jpg" }
+  - kind: "text"
+    id: "billionaires"
+    heading: "Why billionaires"
+    accent: "shouldn’t exist"
+    text: "We want people to do well. A good career, a business you built, a home you own and something to leave your children are worth working for.\n\nBut past a certain point, more money cannot make your life any better. You can only live in so many houses, eat so many meals and wear so many clothes. A billion pounds is far beyond that point. Spent at £1,000 a day, it would last more than 2,700 years.\n\nWhat a fortune that size does buy is power: over politics, over the news and over the people who work for you. Elon Musk bought Twitter, renamed it X, and has used it to [call for a new election and for the Prime Minister to be jailed](https://www.npr.org/2025/01/07/g-s1-41296/starmer-attacks-elon-musk).\n\nIt happens here too. In September 2026 two crypto billionaires [gave Reform UK £36 million each](https://www.irishnews.com/news/uk/crypto-billionaires-want-nothing-in-exchange-for-72m-donations-says-reform-CXFHVDMDHFIFPKRXHF3XJBWLZU/). Together that is about three-quarters of what every party spent at the 2024 general election. Lord Sainsbury has given [more than £30 million](https://bylinetimes.com/2024/08/21/labour-donors-general-election/) to Labour, the Liberal Democrats and other political causes over a decade. Whichever party gets the money, no ordinary voter can match it.\n\nNobody earns a billion pounds through their own work. We are still working out the best policies to end fortunes on that scale, and we will publish them when we have."
+    button: "Where we’ve got to"
+    link: "/policies/money/wealth/"
+    picture: { src: "/assets/img/wealth.jpg", alt: "Office towers of the City of London" }
+    side: "right"
+    tint: true
+  - kind: "promises"
+    id: "promises"
+    kicker: "What we build together"
+    accent: "Yes, we have a plan."
+    text: "On our own, most of us will never own much more than what we earn this month. Together we can own our homes, our water and our energy, and a fund that pays our pensions. Here is what that looks like."
+  - kind: "photos"
+    id: "photos"
+    picture: { src: "/assets/img/home-workshop.jpg", alt: "Two workers in red hard hats fitting steel panels" }
+    picture2: { src: "/assets/img/home-lab.jpg", alt: "A researcher in a white coat working at a laboratory bench" }
+    picture3: { src: "/assets/img/home-classroom.jpg", alt: "A teacher writing on a blackboard in front of a classroom" }
+  - kind: "cards"
+    id: "different"
+    heading: "How we’re"
+    accent: "different"
+    items:
+      - { title: "Everyone an owner", text: "We tax the largest fortunes, but we also want you to own things. Your rent buys you a share of your home through Rent-to-Buy. You get a pot in the national wealth fund in your own name. Your mortgage comes from a lender owned by its members.", label: "How Rent-to-Buy works", link: "/policies/home/rent-to-buy/" }
+      - { title: "Cleaning up politics", text: "Politics should answer to voters, not to donors, lobbyists or newspaper owners. Our plan ends all donations to parties except from individual voters, capped at £50 every six months. It bans second jobs and gifts for MPs, replaces the House of Lords, caps how much of the news any one owner controls, and punishes those who knowingly spread misinformation.", label: "Read our plan to clean up politics", link: "/policies/democracy/" }
+      - { title: "Honest about cost", text: "Every step in our plan comes with what it costs and the tax that pays for it. Where we haven’t worked something out yet, we say so.", label: "How we pay for it", link: "/how-we-pay-for-it/" }
+  - kind: "stages"
+    id: "road"
+    kicker: "How we get there"
+    heading: "Year one, we start."
+    accent: "By year five, you’ll feel it."
+    text: "We will not do everything at once, and we will not pretend we can. The plan comes in four stages. Each stage builds on the one before."
+    button: "Read the full plan"
+    link: "/plan/"
+    tint: true
+  - kind: "firstyear"
+    id: "first-year"
+    kicker: "Our first year"
+    heading: "Our first year."
+    accent: "What we’d pass, and how we pay for it."
+    text: "We are writing year one in full: the King’s Speech, the first Budget, and the bills to deliver them. Each part is published here when it is ready."
+    text_ready: "Year one is already written: the King’s Speech, the first Budget, and the bills to deliver them. You can read them now."
+    items:
+      - { title: "The King’s Speech", text: "The programme for our first session of Parliament." }
+      - { title: "The first Budget", text: "What each measure costs and raises, and how we pay for it." }
+      - { title: "The Bills", text: "Read the laws, not just the promises." }
+  - kind: "leader"
+    id: "who"
+    kicker: "Who we are"
+    text: "Purple is a new party, run by people with jobs and lives outside politics. Every interest is declared."
+    button: "Meet the team"
+    link: "/about/"
+    tint: true
+  - kind: "text"
+    id: "money"
+    kicker: "Where our money comes from"
+    heading: "Open about every pound"
+    text: "For forty years, the tax system and the rules of the market have rewarded people who take more than they make. We want to change those rules.\n\nUntil the law changes, Purple needs donations to exist, like every other party. What we can do now is be open about them. We publish every donor who gives more than £1,000, and no donation, however large, buys access to anyone in Purple.\n\nIf what you’ve read here makes sense to you, join us."
+    button: "See who funds us"
+    link: "/donate/"
+  - kind: "involve"
+    id: "involve"
+    items:
+      - { kicker: "Join", title: "Help decide what we stand for.", label: "Register your interest", link: "/join/" }
+      - { kicker: "Donate", title: "Every pound counted. Every large donor named.", label: "Give from £5", link: "/donate/" }

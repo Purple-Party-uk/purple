@@ -959,6 +959,7 @@ body.dark-top:not(.scrolled) .menu .donate.active{background:var(--violet);color
 .pay-steps li{font-size:17px;line-height:1.55;color:var(--muted);padding:16px 0;border-bottom:1px solid var(--line);}
 .pay-steps b{color:var(--ink);}
 .sec-head .sec-lede + .sec-lede{margin-top:16px;}
+.sec-head ul,.sec-head ol,.leader-text ul{margin:16px 0 0;padding-left:1.2em;font-size:19px;line-height:1.55;color:var(--muted);}.sec-head li{margin-bottom:6px;}.sec-head ul + .sec-lede,.sec-head ol + .sec-lede{margin-top:16px;}
 .pay-note{margin:0 0 28px;}
 .pay-policies{list-style:none;margin:0;padding:0;border-top:1px solid var(--line);}
 .pay-policies li{padding:14px 0;border-bottom:1px solid var(--line);}

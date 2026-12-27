@@ -1,0 +1,2 @@
+{% comment %}Usage: {% include home-picture.html p=s.picture %}{% endcomment %}
+{% assign hp_alt = include.p.alt | escape %}{% include image.html src=include.p.src alt=hp_alt credit=include.p.credit %}

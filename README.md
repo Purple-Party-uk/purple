@@ -22,7 +22,8 @@ Static site built with Jekyll. GitHub Pages builds it for you: no software to in
 | Pictures added in purple_admin | `assets/img/uploads/` |
 | Speeches & Writing list | `_data/writing.yml` |
 | Donation figures and donors over £1,000 | `_data/donations.yml` (set `example: false` once real) |
-| Home, About, Donate, Join, Privacy pages | `index.html`, `about.html`, `donate.html`, `join.html`, `privacy.html` |
+| Home page | purple_admin, Settings, Front page. It writes `_data/home.yml`; `index.html` says how each kind of section looks |
+| About, Donate, Join, Privacy pages | `about.html`, `donate.html`, `join.html`, `privacy.html` |
 | Colours, fonts, layout | `assets/css/style.css` |
 
 ### Add a policy
@@ -35,7 +36,7 @@ Upload the paper to `assets/papers/<policy-key>.pdf` and uncomment the `paper:` 
 Copy `_bills/tax-bill.md`, give it a new `key`, list the policies it delivers, and fill in `parts`. Clauses can be just a title, or a title plus `text:` once drafted.
 
 ### Photos and video
-Put images in `assets/img/`. On a policy, uncomment `image:` / `video:` at the top of its file. For the home page photo, see the comment in `index.html`.
+Put images in `assets/img/`. On a policy, uncomment `image:` / `video:` at the top of its file.
 
 ## Before launch
 - Upload `assets/purple-manifesto.pdf` and `assets/purple-constitution.pdf`.

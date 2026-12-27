@@ -1,0 +1,3 @@
+{% comment %}Sets L, the leader, for the front page and the About page. The photo, name, role and quote are written in purple_admin (the front page's "Who we are" section). Whatever is empty there comes from _data/people.yml.{% endcomment %}
+{% assign L = site.data.people.leader %}{% assign hs = site.data.home.sections | where: "kind", "leader" | first %}
+{% assign L_name = hs.who | default: L.name %}{% assign L_role = hs.role | default: L.role %}{% assign L_quote = hs.quote | default: L.quote %}{% assign L_photo = hs.picture.src | default: L.photo %}{% assign L_credit = hs.picture.credit %}{% assign L_alt = hs.picture.alt | default: L_name | escape %}

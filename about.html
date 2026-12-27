@@ -7,14 +7,14 @@ permalink: /about/
 lede: "Britain rewards owning over making. Purple exists to reverse that, with every policy published in full and open to challenge."
 ---
 {% capture PH %}<span class="phtxt">{% endcapture %}{% capture PE %}</span>{% endcapture %}
-{% assign L = site.data.people.leader %}
+{% include leader-is.html %}
 <section class="sec" id="leadership"><div class="wrap leader">
-  <div class="leader-photo">{% if L.photo and L.photo != "" %}{% include image.html src=L.photo alt=L.name %}{% else %}{% include image.html caption="Portrait of the leader" ratio="4/5" %}{% endif %}</div>
+  <div class="leader-photo">{% if L_photo and L_photo != "" %}{% include image.html src=L_photo alt=L_alt credit=L_credit %}{% else %}{% include image.html caption="Portrait of the leader" ratio="4/5" %}{% endif %}</div>
   <div class="leader-text">
     <p class="kicker">Our leader</p>
-    <h2>{{ L.name }}</h2>
-    <p class="leader-role">{{ L.role }}</p>
-    <blockquote class="leader-quote">{{ L.quote }}</blockquote>
+    <h2>{{ L_name | escape }}</h2>
+    <p class="leader-role">{{ L_role | escape }}</p>
+    <blockquote class="leader-quote">{{ L_quote | escape }}</blockquote>
     <div class="leader-statement">{{ L.statement | markdownify }}</div>
     <p class="leader-bio">{{ L.bio }}</p>
     <p class="interests"><b>Declared interests:</b> {{ L.interests }}</p>
