@@ -1059,3 +1059,39 @@ body.dark-top:not(.scrolled) .menu .donate.active{background:var(--violet);color
 .ptable.gov .why{max-width:420px;}
 .ptable.gov td br + strong{line-height:1.7;}
 @media (max-width:760px){.ptable.gov{min-width:680px;}}
+
+/* The Plan: one line of stages, with our aims and the published policies side by side */
+.phases{position:relative;}
+.phase{position:relative;display:grid;grid-template-columns:210px 1fr;gap:44px;padding:0 0 52px 34px;scroll-margin-top:170px;}
+.phase::before{content:"";position:absolute;left:0;top:9px;width:16px;height:16px;border-radius:50%;background:var(--paper);border:3px solid var(--violet);z-index:1;}
+.phase:first-child::before{background:var(--violet);}
+.phase::after{content:"";position:absolute;left:7px;top:9px;bottom:-9px;width:2px;background:var(--line);}
+.phase:nth-last-child(2)::after{display:none;}
+.phase-head h2{font-size:34px;font-weight:800;letter-spacing:-0.035em;}
+.phase-head p{margin:6px 0 0;font-size:15px;color:var(--muted);}
+.phase-head .phase-short{display:inline-block;margin-top:14px;padding:4px 12px;border-radius:999px;background:var(--lilac);color:var(--ink);font-size:13.5px;font-weight:600;}
+.phase-cols{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start;}
+.phase-cols.one{grid-template-columns:1fr;}
+.phase-cols h3{margin:8px 0 14px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);}
+.aims{list-style:none;margin:0;padding:0;border-top:1px solid var(--line);}
+.aims li{padding:11px 0;border-bottom:1px solid var(--line);font-size:17.5px;font-weight:600;line-height:1.35;}
+.one .aims{display:grid;grid-template-columns:1fr 1fr;column-gap:36px;}
+.plan-links{list-style:none;margin:0;padding:0;border-top:1px solid var(--line);}
+.plan-links li{padding:11px 0;border-bottom:1px solid var(--line);}
+.plan-links a{color:var(--violet);font-size:17.5px;font-weight:600;line-height:1.35;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;}
+.plan-links a:hover{text-decoration-thickness:2px;}
+.plan-links span{display:block;margin-top:2px;font-size:14px;color:var(--muted);}
+.phase .detail{margin-top:24px;}
+.phases-note{margin:0 0 0 34px;color:var(--muted);font-size:15.5px;}
+@media (max-width:900px){.phase{grid-template-columns:1fr;gap:14px;padding-bottom:40px;}.phase-cols{gap:24px;}}
+@media (max-width:640px){.phase-cols,.one .aims{grid-template-columns:1fr;}}
+
+/* Front page: the four stages in brief. The aims are on the Plan page. */
+.road-brief{grid-template-rows:none;margin-bottom:36px;}
+.road-brief .stage{display:block;}
+.road-brief .stage > a{display:block;height:auto;padding-right:16px;border-radius:4px;outline-offset:6px;}
+.road-brief .stage-label,.road-brief .stage-span,.road-brief .stage-short{display:block;}
+.road-brief .stage-span{margin:4px 0 10px;}
+.road-brief .stage-short{min-height:0;margin:0;}
+@media (max-width:640px){.road-brief{grid-template-columns:1fr 1fr;row-gap:28px;}.road-brief .stage-label{font-size:24px;}}
+.phase-cols:not(.one) .aims li:last-child,.plan-links li:last-child{border-bottom:0;}

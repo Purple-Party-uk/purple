@@ -116,18 +116,16 @@ title: Purple
   <div class="sec-head split reveal">
     <div><p class="kicker">How we get there</p>
     <h2>Year one, we start. <span>By year five, you’ll feel it.</span></h2></div>
-    <p class="sec-lede">We will not do everything at once, and we will not pretend we can. The plan comes in four stages. Each stage builds on the one before, and we show what each one costs and how we pay for it.</p>
+    <p class="sec-lede">We will not do everything at once, and we will not pretend we can. The plan comes in four stages. Each stage builds on the one before.</p>
   </div>
-  <ol class="road">
+  <ol class="road road-brief">
   {% for s in site.data.plan.stages %}
     <li class="stage reveal">
       <a href="{{ '/plan/' | relative_url }}#{{ s.id }}">
         <span class="stage-label">{{ s.label }}</span>
         {% if s.span != "" %}<span class="stage-span">{{ s.span }}</span>{% endif %}
         {% if s.short != "" %}<span class="stage-short">{{ s.short }}</span>{% endif %}
-        <ul>{% for st in s.steps %}<li>{{ st }}</li>{% endfor %}</ul>
       </a>
-      {% if s.id == "year1" %}<p class="fy-links small"><a href="{{ '/first-year/kings-speech/' | relative_url }}">King’s Speech</a><a href="{{ '/first-year/budget/' | relative_url }}">Budget</a><a href="{{ '/first-year/bills/' | relative_url }}">Bills</a></p>{% endif %}
     </li>
   {% endfor %}
   </ol>
