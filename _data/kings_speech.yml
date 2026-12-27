@@ -1,0 +1,8 @@
+# Written by purple_admin. Change the speech there, not here: the next update replaces this file.
+# The page links each published bill it names by itself. With no paragraphs, it says that the speech is being prepared.
+paragraphs:
+  - text: "Crown Reform Bill: Takes Crown property into public ownership and lets Parliament vote on the monarchy."
+  - text: "Free Tuition and Student Loans Bill: This Bill makes university and college tuition free for home students in England, cancels student loans made in England, and lets Scotland, Wales and Northern Ireland choose to do the same."
+  - text: "Drug Law Reform Bill: Regulates drugs by the harm they do and ends penalties for personal possession."
+  - text: "Sex Work (Decriminalisation and Worker Protection) Bill: Decriminalises sex work between adults and makes exploiting sex workers a crime."
+  - text: "Land Rights, Trespass and Vehicle Removal Bill: Powers to remove trespassers from private land and cars blocking driveways."
