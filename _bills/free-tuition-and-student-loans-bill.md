@@ -1107,6 +1107,7 @@ schedules:
       13. A provider that fails to send a return on time, or to co-operate with an audit, may be required to pay a penalty of up to 1% of its income for the year.
       14. Before acting under paragraphs 10 to 13 the OfS must give the provider notice, reasons and at least 28 days to respond. The provider may appeal to the First-tier Tribunal.
 policies: ["free-tuition"]
+status: "complete"
 ---
 
 ## Introduction
