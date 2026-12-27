@@ -2,7 +2,6 @@
 key: "free-tuition-and-student-loans-bill"
 title: "Free Tuition and Student Loans Bill"
 summary: "This Bill makes university and college tuition free for home students in England, cancels student loans made in England, and lets Scotland, Wales and Northern Ireland choose to do the same."
-theme: "education"
 costs_money: true
 long_title: "A Bill to make tuition free for home students at universities and colleges in England; to provide for how universities are paid for teaching them; to provide a number of free places for international students, and for those students to work and settle in the United Kingdom; to prevent public money being paid to for-profit providers of higher education; to set temporary limits on the number of funded places; to replace loans for living costs with grants; to cancel student loans; to bring student loans that were sold back into public ownership; to enable Scotland, Wales and Northern Ireland to take part; and for connected purposes."
 parts:
@@ -1107,6 +1106,7 @@ schedules:
       12. The OfS may treat the matter as a serious breach for the purposes of section 12(5) (removal from the list of funded providers).
       13. A provider that fails to send a return on time, or to co-operate with an audit, may be required to pay a penalty of up to 1% of its income for the year.
       14. Before acting under paragraphs 10 to 13 the OfS must give the provider notice, reasons and at least 28 days to respond. The provider may appeal to the First-tier Tribunal.
+policies: ["free-tuition"]
 ---
 
 ## Introduction
