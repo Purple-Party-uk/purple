@@ -5,10 +5,10 @@ title: Our policies
 lede: "Each area is written in plain English. Where a policy needs a new law, we have drafted the bill too."
 lede2: "Every policy comes with our best estimate of what it costs. We don’t have the Treasury’s models, so some of those estimates will be wrong. If you can show us where, tell us. We’ll correct it and say so publicly."
 ---
-<section class="block"><div class="wrap">
+{% capture flags %}{% include flagships.html %}{% endcapture %}{% if flags contains 'class="flag"' %}<section class="block"><div class="wrap">
   <div class="block-head"><div><h2>Headline policies</h2></div></div>
-  {% include flagships.html %}
-</div></section>
+  <div class="flagships">{{ flags }}</div>
+</div></section>{% endif %}
 <section class="block alt"><div class="wrap">
   <div class="block-head"><div><h2>Find a policy</h2><p>Search by topic, for example "pensions" or "tax".</p></div>
     <div class="search"><input id="q" type="search" placeholder="Search policies" aria-label="Search policies" data-index="{{ '/assets/search.json' | relative_url }}"></div></div>

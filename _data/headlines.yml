@@ -1,0 +1,9 @@
+# Written by purple_admin. Change the headline policies there (Settings, Headline policies), not here: the next update replaces this file.
+# policy is the address of its page. title and text are only here when they differ from that page's own. _includes/flagships.html draws them.
+headlines:
+  - { policy: "money/income-tax" }
+  - { policy: "home/rent-to-buy" }
+  - { policy: "money/debt-jubilee" }
+  - { policy: "money/income-protection" }
+  - { policy: "democracy/crown-reform" }
+  - { policy: "democracy/media-reform" }

@@ -65,11 +65,12 @@ section.block.alt{background:var(--wash);}
 .block-head p{color:var(--muted);margin:8px 0 0;max-width:560px;}
 
 /* Flagships */
-.flagships{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;}
+.flagships{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px;}
 .flag{display:flex;flex-direction:column;background:var(--violet);color:#fff;text-decoration:none;padding:26px;border-radius:18px;min-height:200px;transition:background .15s;}
 .flag:nth-child(2n){background:var(--teal);}
 .flag:nth-child(3n){background:var(--violet-deep);}
-.flag:hover{filter:brightness(1.08);}
+a.flag:hover{filter:brightness(1.08);}
+.flag .go.soon{font-weight:400;opacity:.85;}
 .flag .area{font-size:13.5px;opacity:.8;}
 .flag h3{font-size:22px;margin:12px 0 10px;}
 .flag p{font-size:15.5px;opacity:.9;margin:0;}

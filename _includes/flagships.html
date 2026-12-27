@@ -1,6 +1,7 @@
-{% assign flags = site.policies | where: "flagship", true | sort: "flag_order" %}
-<div class="flagships">
-{% for p in flags %}{% assign t = site.themes | where: "key", p.theme | first %}
-  <a class="flag" href="{{ p.url | relative_url }}">{% if t %}<span class="area">{{ t.name }}</span>{% endif %}<h3>{{ p.title }}</h3><p>{{ p.summary }}</p>{% include when-tag.html doc=p %}<span class="go">Read the policy</span></a>
-{% endfor %}
-</div>
+{% comment %} Up to six headline policies, chosen in purple_admin (Settings, Headline policies), which writes _data/headlines.yml.
+  policy is the address of a policy's page. Without a title or text of its own, a headline uses that page's title and summary.
+  If that page isn't on the site, a headline with its own title shows without a link, and one without a title is left out. {% endcomment %}
+{% for h in site.data.headlines.headlines limit: 6 %}{% assign p = nil %}{% if h.policy %}{% capture hu %}/policies/{{ h.policy }}/{% endcapture %}{% assign p = site.policies | where: "url", hu | first %}{% endif %}
+{% if p or h.title %}{% assign t = nil %}{% if p %}{% assign t = site.themes | where: "key", p.theme | first %}{% endif %}
+  <{% if p %}a href="{{ p.url | relative_url }}"{% else %}div{% endif %} class="flag">{% if t %}<span class="area">{{ t.name }}</span>{% endif %}<h3>{% if h.title %}{{ h.title | escape }}{% else %}{{ p.title }}{% endif %}</h3>{% if h.text %}<p>{{ h.text | escape }}</p>{% elsif p %}<p>{{ p.summary }}</p>{% endif %}{% if p %}{% include when-tag.html doc=p %}<span class="go">Read the policy</span>{% else %}<span class="go soon">Details to follow</span>{% endif %}</{% if p %}a{% else %}div{% endif %}>
+{% endif %}{% endfor %}
