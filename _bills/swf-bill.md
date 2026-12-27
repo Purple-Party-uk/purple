@@ -849,6 +849,7 @@ schedules:
       **General note**
 
       This Schedule is not exhaustive. Section 46(2) provides a power for the Secretary of State to make further consequential amendments by regulations.
+first_year: false
 ---
 
 ## Introduction
