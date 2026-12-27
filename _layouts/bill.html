@@ -7,7 +7,7 @@ nav: first-year
   <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/first-year/' | relative_url }}">Our first year</a> / <a href="{{ '/first-year/bills/' | relative_url }}">Bills</a> / {{ page.title }}</nav>
   {% include status-of.html doc=page %}<div class="ph-labels"><span class="tag">Bill</span>{% include badge.html key=st_key label=st_label %}</div>
   <h1>{{ page.title }}</h1>
-  {% if page.policies and page.policies.size > 0 %}<div class="delivers"><span>Delivers</span>{% for pid in page.policies %}{% assign p = site.policies | where: "key", pid | first %}{% if p %}<a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% endif %}{% endfor %}</div>{% endif %}
+  {% include bill-policies.html b=page %}{% if bp.size > 0 %}<div class="delivers"><span>Delivers</span>{% for p in bp %}<a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% endfor %}</div>{% endif %}
   <p class="longtitle">{{ page.long_title }}</p>
 </div></div>
 <div class="wrap billdoc">

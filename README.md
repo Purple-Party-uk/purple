@@ -52,13 +52,13 @@ Nav: The Plan · Policies · First Year · Join. The homepage is the vision.
 |---|---|
 | Homepage promises and their tests | purple_admin, Timeline, The public Plan (it writes `_data/promises.yml`) |
 | The Plan: stages, front-page timeline and what we introduce when | purple_admin, Timeline, The public Plan (it writes `_data/plan.yml`) |
-| Status labels (Vision · Costed brief · Draft bill) | `_data/status.yml` |
+| Status labels (Vision · Costed brief · Draft bill · Complete bill) | `_data/status.yml` |
 | Cost tiers (Low / Medium / High) | `_data/cost_tiers.yml` |
 | First Budget scorecard | `_data/budget.yml` |
 | King's Speech text | purple_admin, Timeline, King's Speech for session 1 (it writes `_data/kings_speech.yml`) |
 | How many first-year bills are planned | purple_admin, Timeline (it writes `_data/first_year.yml`) |
 
-Status is worked out automatically: "Draft bill" once any clause has text, "Costed brief" once the policy has `costing:`, otherwise "Vision". Set `status:` in a policy or bill to override.
+Status is worked out automatically: "Draft bill" once any clause has text, "Costed brief" once the policy has `costing:`, otherwise "Vision". purple_admin writes `status: complete` on a bill marked Complete, which shows as "Complete bill". Set `status:` in a policy or bill to override.
 
 Timing labels come from a fixed set tied to the Plan stages in `_data/plan.yml`. In a policy's front matter:
 

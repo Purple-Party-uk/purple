@@ -8,4 +8,7 @@
   test: "The policy is written up with our best estimate of what it costs."
 - key: bill
   label: "Draft bill"
-  test: "The text of the law is drafted and published."
+  test: "Some or all of the text of the law is published. We are still working on it."
+- key: complete
+  label: "Complete bill"
+  test: "The full text of the law is written and published."

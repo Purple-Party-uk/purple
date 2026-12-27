@@ -1,0 +1,4 @@
+{% comment %}
+  Sets bp to the live policies that bill include.b delivers. A link counts whichever of the two pages names it,
+  so it shows even if the bill was published before its policy.
+{% endcomment %}{% assign bp = "" | split: "" %}{% for pid in include.b.policies %}{% assign p = site.policies | where: "key", pid | first %}{% if p %}{% assign bp = bp | push: p %}{% endif %}{% endfor %}{% for p in site.policies %}{% if p.bills contains include.b.key %}{% unless include.b.policies contains p.key %}{% assign bp = bp | push: p %}{% endunless %}{% endif %}{% endfor %}

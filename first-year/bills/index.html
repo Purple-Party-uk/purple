@@ -20,14 +20,14 @@ lede: "The laws we would pass in our first year. Each one links to the policy it
   <p class="bill-count" id="bcount" aria-live="polite">{{ fy_bills.size }} bill{% if fy_bills.size != 1 %}s{% endif %}</p>
   <div class="table-scroll"><table class="ptable" id="btable">
     <thead><tr><th scope="col">Bill</th><th scope="col">What it does</th><th scope="col">Area</th><th scope="col">Status</th><th scope="col">Costs money</th><th scope="col">Policy</th></tr></thead>
-    <tbody>{% for b in fy_bills %}{% include status-of.html doc=b %}{% assign btheme = "" %}{% assign th = nil %}{% if b.theme %}{% assign btheme = b.theme %}{% assign th = site.themes | where: "key", btheme | first %}{% endif %}{% if th == nil and b.policies.size > 0 %}{% assign fp = site.policies | where: "key", b.policies[0] | first %}{% if fp.theme %}{% assign btheme = fp.theme %}{% assign th = site.themes | where: "key", btheme | first %}{% endif %}{% endif %}{% if b.costs_money == true %}{% assign bc = "yes" %}{% elsif b.costs_money == false %}{% assign bc = "no" %}{% elsif b.costs_money %}{% assign bc = b.costs_money %}{% else %}{% assign bc = "tbc" %}{% endif %}
+    <tbody>{% for b in fy_bills %}{% include status-of.html doc=b %}{% include bill-policies.html b=b %}{% assign btheme = "" %}{% assign th = nil %}{% if b.theme %}{% assign btheme = b.theme %}{% assign th = site.themes | where: "key", btheme | first %}{% endif %}{% if th == nil and bp.size > 0 %}{% assign fp = bp | first %}{% if fp.theme %}{% assign btheme = fp.theme %}{% assign th = site.themes | where: "key", btheme | first %}{% endif %}{% endif %}{% if b.costs_money == true %}{% assign bc = "yes" %}{% elsif b.costs_money == false %}{% assign bc = "no" %}{% elsif b.costs_money %}{% assign bc = b.costs_money %}{% else %}{% assign bc = "tbc" %}{% endif %}
       <tr data-theme="{{ btheme }}" data-status="{{ st_key }}" data-cost="{{ bc }}" data-text="{{ b.title | append: ' ' | append: b.summary | downcase | escape }}">
         <td><a href="{{ b.url | relative_url }}"><strong>{{ b.title }}</strong></a></td>
         <td>{{ b.summary }}</td>
         <td>{% if th %}{{ th.name }}{% endif %}</td>
         <td>{% include badge.html key=st_key label=st_label %}</td>
         <td>{% if bc == "yes" %}Yes{% elsif bc == "no" %}No{% else %}<span class="muted">Not yet known</span>{% endif %}</td>
-        <td>{% for pid in b.policies %}{% assign p = site.policies | where: "key", pid | first %}{% if p %}<a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% unless forloop.last %}<br>{% endunless %}{% endif %}{% endfor %}</td>
+        <td>{% for p in bp %}<a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% unless forloop.last %}<br>{% endunless %}{% endfor %}</td>
       </tr>
     {% endfor %}</tbody>
   </table></div>
