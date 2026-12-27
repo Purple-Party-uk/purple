@@ -1142,6 +1142,7 @@ schedules:
       9. The repeal of the Act of Supremacy 1558 and of section 1 of the Submission of the Clergy Act 1533, and the amendments to the Synodical Government Measure 1969, take effect on the transfer date.
 agencies: ["royal-household"]
 costs_money: true
+status: "complete"
 ---
 
 Introduction
