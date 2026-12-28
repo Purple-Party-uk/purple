@@ -2,6 +2,8 @@
 key: "national-home-mutual"
 title: "National Home Mutual"
 kind: "New agency"
+starts: "Year 4"
+policies: ["mortgages"]
 ---
 
 ## Purpose
@@ -43,6 +45,15 @@ The National Home Mutual is owned by every adult in the UK, not by the governmen
 - compete with building societies or approach their customers
 - lend for buy-to-let
 - be sold, or turned into a company owned by shareholders, whatever its members vote
+
+## What it costs
+
+In £ million, at 2026-27 prices.
+
+| | Year 3 | Year 4 | Year 5 | Year 6 | Year 7 | Year 8 | Year 9 | Year 10 | Year 11 | Year 12 | Total |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| One-off costs |  | 400 |  |  |  |  |  |  |  |  | 400 |
+{: .years}
 
 ## Governance
 
