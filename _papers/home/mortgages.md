@@ -58,7 +58,7 @@ Building societies working with the National Home Mutual must offer both. Other 
 - **Fixed for the full term,** up to 30 years. The payment never changes.
 - **Fixed for five years,** then set again at the going rate. The loan is still repaid over up to 30 years. It is funded by five-year bonds, so it should cost about 5.5% to 6.2% at December 2026 rates. That is a little above the average ordinary five-year fix. The borrower can leave early on the same terms as with a full-term fix, but still carries the risk of a higher rate every five years.
 
-**If new five-year bonds do not sell.** When a five-year fix ends, the lender has to sell new bonds. If the sale fails, or the rate jumps by more than five points, the old bonds run for another year. The borrower keeps their home and their loan while the market settles.
+**If new five-year bonds do not sell.** When a five-year fix ends, the lender has to sell new bonds. If the sale fails, or the rate jumps by more than five points, the old bonds run for another year. The borrower keeps their home and their loan while the market settles. Their rate for that year can go up, but by no more than five points.
 
 ### Who offers open mortgages
 
@@ -73,7 +73,7 @@ There are two ways to get one.
 
 **Why the difference.** Small and medium building societies know their areas and are owned by their members, but most are too small to sell bonds on their own. Big banks are not. Pooling the bonds puts small societies on a level footing with them. The £100bn line is about size, not names. Today it should let in every building society except Nationwide.
 
-**The same rules for both.** The fee limits, the right to leave, the 80% rule for main bonds and the safety rules apply to everyone. A bank must use a separate company, kept apart from the rest of the bank, so these loans cannot be funded by the bank creating money. All lenders need a licence under a new Mortgage Credit Act.
+**The same rules for both.** The fee limits, the right to leave, the 80% rule for main bonds and the safety rules apply to everyone. A bank must use a separate company, kept apart from the rest of the bank, so these loans cannot be funded by the bank creating money. All lenders need a licence under a new Open Mortgages Act.
 
 ### What building societies do
 
@@ -193,7 +193,7 @@ When investors are nervous, they want a higher rate for top-slice bonds. This is
 
 - **New borrowers pay the higher rate** on the part above 80%. The mutual does not subsidise it.
 - **People already on a full-term fix pay nothing extra.** Their rate is set for the life of the loan.
-- **People on a five-year fix** move to the going rate when it ends. If the new bonds do not sell, or the rate jumps by more than five points, their old bonds run for another year.
+- **People on a five-year fix** move to the going rate when it ends. If the new bonds do not sell, or the rate jumps by more than five points, their old bonds run for another year. Their rate for that year can go up by no more than five points.
 - **If top-slice bonds stop selling, new lending above 80% pauses** until they sell again. Buyers then need a 20% deposit. Lending up to 80% carries on.
 
 The fee limits below do not prevent this. They cap what the lender charges, not the rate investors ask for.
@@ -287,6 +287,8 @@ Rent-to-Buy is the fallback for people who cannot afford a mortgage. It has its 
 
 Most are cleared by the Debt Jubilee. Mortgages above each person's £100,000 stay with the current lender on their current terms. Borrowers can move them into the new system at any time with no early-repayment charge, under the Debt Jubilee's Clean Settlement Rule.
 
+Someone can also switch before the Jubilee has dealt with their mortgage. They leave the old mortgage under its existing terms, including any early repayment charge. They keep their Jubilee money for that debt, up to the old balance.
+
 ### Islamic finance
 
 Home purchase plans that follow Islamic finance rules can be funded by matched bonds on the same terms as other mortgages.
@@ -324,6 +326,10 @@ Year 1 is the first year of a Purple government. Each session of Parliament is c
 - Interest on open mortgages goes to bondholders, including pension funds and the SWF, not to lenders' shareholders.
 - The mutual's surplus goes into lower fees and members' pots.
 - Fewer households hit at once when rates rise, if enough people choose a full-term fix.
+
+### Not public debt
+
+The mutual's bonds are not public debt. The mutual owes the money, not the government. Borrowers' mortgages stand behind the bonds, and the government does not guarantee them. The Act will say so, and will keep them out of the government's debt targets. The government's only commitment to cover its losses is the top-up, which is capped at £1 billion.
 
 ### What it would cost a borrower today
 
