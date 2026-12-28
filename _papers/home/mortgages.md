@@ -260,10 +260,13 @@ Lenders can no longer charge:
 | Arranging or booking the mortgage | often £1,000 to £2,000 or more, plus £100 to £200 to book |
 | Transferring the money | £25 to £50 |
 | Paying off or closing the mortgage | up to £300 |
+| The lender's own legal work | included in the borrower's legal bill, unless the lender offers free legal work |
+
+**The lender pays for its own legal work.** This is the work that protects the lender's loan: checking who owns the home, registering the mortgage and removing the old one. On a remortgage, that is most of the legal work. One 2026 survey of 100 firms put the average legal fee for a remortgage at £783. Many lenders already cover it, but they do not have to. Someone buying a home still pays for the legal work done for them. The lender cannot claim its costs back if the borrower leaves early.
 
 **Everyone can pay off 20% a year for free.** On an ordinary mortgage, a borrower can pay off up to 20% of what they owe each year with no charge of any kind. Many lenders now stop at 10%. During a fixed deal, a lender can still make an early repayment charge on anything above 20%. On an open mortgage there is no limit: the borrower can pay off all of it at any time.
 
-**Rates may rise a little.** Lenders will put some of the lost fees into their interest rates. A £1,500 fee on a £200,000 loan is worth about 0.4 points on a two-year deal, or about 0.15 points on a five-year deal. So borrowers will not save the whole fee. What they gain is a clear price and easier switching.
+**Rates may rise a little.** Lenders will put some of the lost fees and the legal costs into their interest rates. A £1,500 fee on a £200,000 loan is worth about 0.4 points on a two-year deal, or about 0.15 points on a five-year deal. So borrowers will not save the whole fee. What they gain is a clear price and easier switching.
 
 **One price to compare.** With no fees on the side, the interest rate is the price. Borrowers can compare two mortgages by comparing two numbers.
 
@@ -460,6 +463,7 @@ Housing and property law are different in each nation. Scotland and Northern Ire
 
 ## Sources
 
+- Property Investor Today, February 2026 (survey of legal fees at 100 firms, by Property Solvers): https://www.propertyinvestortoday.co.uk/breaking-news/2026/02/massive-rise-in-fees-can-eat-into-investor-returns/
 - Danmarks Nationalbank, speech on the Danish mortgage credit system, April 2006: https://www.nationalbanken.dk/media/l4hfozsf/jt-realkredit-tale-wash-april06.pdf
 - International Monetary Fund, *Denmark: Systemic Issues in Mortgage Loans and Covered Bond Finance*, Country Report 14/349, 2014 (no defaults): https://www.imf.org/external/pubs/ft/scr/2014/cr14349.pdf
 - *Inattention and Inertia in Household Finance: Evidence from the Danish Mortgage Market*, working paper (late payments in the 1930s): https://gflec.org/wp-content/uploads/2015/03/a738b9_1cbd2b9df03d4c01a18f09726e8877a4.pdf

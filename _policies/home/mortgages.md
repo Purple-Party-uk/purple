@@ -30,7 +30,7 @@ Leaving a deal early usually means paying a charge. Taking out a new one often c
 - **Create a new kind of mortgage.** You can fix the rate for up to 30 years, or for five. You can leave at any time.
 - **Put local building societies first.** Small and medium societies offer the loans. Big banks can offer them too, but at their own risk.
 - **Set up the National Home Mutual.** Every adult can own one £100 share in it. It stands behind the building societies and can never be sold.
-- **End most mortgage fees.** Lenders could no longer charge for arranging, transferring or closing any new mortgage.
+- **End most mortgage fees.** Lenders could no longer charge for arranging, transferring or closing any new mortgage. They would also pay for their own legal work.
 - **Let everyone pay off more.** On ordinary mortgages, you could pay off 20% of what you owe each year for free. On an open mortgage there is no limit.
 
 Nobody has to take an open mortgage. Ordinary mortgages carry on.
