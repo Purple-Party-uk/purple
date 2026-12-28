@@ -3,13 +3,13 @@ policy: "mortgages"
 title: "Open Mortgages and the National Home Mutual: full policy paper"
 policy_title: "Open Mortgages and the National Home Mutual"
 theme: "money"
-summary: "An open mortgage can be fixed for up to 30 years, so the payment never suddenly jumps, and you can leave whenever you like. You would get one from your local building society, backed by a new National Home Mutual owned by every adult. We would also end most of the fees lenders charge on every new mortgage."
+summary: "An open mortgage can be fixed for up to 30 years, so the payment never suddenly jumps, and you can leave whenever you like. You would get one from your local building society, backed by a new National Home Mutual that every adult can own a share of. We would also end most of the fees lenders charge on every new mortgage."
 nations: "The whole of the UK"
 ---
 
 ## Summary
 
-An open mortgage can be fixed for up to 30 years, so the payment never suddenly jumps, and you can leave whenever you like. You would get one from your local building society, backed by a new National Home Mutual owned by every adult. We would also end most of the fees lenders charge on every new mortgage.
+An open mortgage can be fixed for up to 30 years, so the payment never suddenly jumps, and you can leave whenever you like. You would get one from your local building society, backed by a new National Home Mutual that every adult can own a share of. We would also end most of the fees lenders charge on every new mortgage.
 
 ## The problem and the evidence
 
@@ -17,7 +17,7 @@ A UK mortgage is usually fixed for two or five years. When the deal ends, the bo
 
 The idea comes from Denmark. Since 1797, homes there have been funded by bonds that investors buy. Borrowers can fix their rate for up to 30 years and leave whenever they like. If rates rise, they can clear the loan for less than they owe. The IMF found in 2014 that no Danish mortgage bond had ever defaulted, even in the 1930s depression. Payments to investors have been late in a very few cases, most recently in the 1930s.
 
-We will bring this kind of mortgage to the UK. It is called an **open mortgage**, because the borrower can leave at any time. People will get one from a local building society. Behind the societies stands a new body, the National Home Mutual, owned by every adult. Any surplus goes first into keeping it safe and lowering its fees. Anything left is paid into members' pension pots, not as cash, and is likely to be small. Nobody has to take one. Ordinary mortgages carry on, but lenders lose most of the fees they charge now.
+We will bring this kind of mortgage to the UK. It is called an **open mortgage**, because the borrower can leave at any time. People will get one from a local building society. Behind the societies stands a new body, the National Home Mutual, which every adult can own a share of. Any surplus goes first into keeping it safe and lowering its fees. Anything left is paid into members' pension pots, not as cash, and is likely to be small. Nobody has to take one. Ordinary mortgages carry on, but lenders lose most of the fees they charge now.
 
 **This is protection, not a cheaper mortgage.** At December 2026 rates, a loan fixed for the full term would cost more each month than a five-year fix (see "What it would cost a borrower today"). Some people will want that protection and some will not.
 
@@ -90,11 +90,12 @@ The National Home Mutual ("the mutual") works behind the building societies. It 
 - **No branches and no poaching.** It does not compete with the societies or approach their customers.
 - **It fills the gaps.** Where no society covers an area or a type of loan, such as self-build, the mutual lends directly. Nobody is left out because of where they live.
 - **One pool of bonds.** Pooling every society's loans makes the bonds easier to buy and sell, which should keep rates down.
-- **Owners.** Every adult legally resident in the UK is a member. Membership cannot be sold or transferred.
+- **Owners.** Every adult legally resident in the UK can be a member by owning one £100 share. Shares cannot be sold or transferred.
+- **How people pay for a share.** For anyone with a Debt Jubilee allocation, £100 comes out of it first, leaving £99,900. For 12 to 17-year-olds, it is taken when they turn 18. Everyone else pays £10 a month for 10 months, out of their first pay or benefits as an adult. They become a member with the first £10. They can opt out before the last payment and get their money back. Nothing is taken from benefits that cover the extra costs of a disability.
 - **Funding.** It sells matched bonds and cannot create money.
 - **Checks.** Everyone passes the same affordability check, whichever society they use.
 - **The price.** The yearly fee starts at about 0.7% of the loan and should fall to about 0.5% as the cushion builds. It pays for both the society and the mutual. On a £200,000 loan, that is about £117 a month at first, falling towards £83, and less as the loan is paid down. A fee lower than 0.5% is not realistic, because two organisations have to be paid.
-- **Starting capital.** The mutual needs money of its own to absorb losses beyond those the societies cover. £50 of each adult's Debt Jubilee allocation becomes their membership share. That raises about £2.75bn. Under UK rules, the mutual would need a cushion of roughly 4.3% to 5.4% of its loans, depending on how much people borrow against their homes. So £2.75bn supports about £50bn to £65bn of lending, around 3% of all UK mortgages. The mutual should stay below that limit, so it has room to absorb a recession (see "Could it survive a bad recession?"). Any grant from the government is held as permanent capital, with no votes and no dividends.
+- **Starting capital.** The mutual needs money of its own to absorb losses beyond those the societies cover. £100 shares from the Debt Jubilee raise about £5.5bn. Shares bought later add at most about £80m a year, because about 800,000 people turn 18 each year. Under UK rules, the mutual would need a cushion of roughly 4.3% to 5.4% of its loans, depending on how much people borrow against their homes. So £5.5bn could support £100bn to £130bn of lending. The mutual must stay well below that, so it has room to absorb a recession. Its lending on homes starts with a limit of £85bn, which the regulator can change (see "Could it survive a bad recession?"). Any grant from the government is held as permanent capital, with no votes and no dividends.
 - **What happens to its surplus.** First, it builds capital up to a level the regulator sets. Second, it lowers the fee it charges borrowers. Anything left after that is paid as a dividend into members' Sovereign Wealth Fund (SWF) pension pots, not as cash.
 - **Who runs it.** Members elect some board seats directly. A members' council of about 100 members, chosen at random like a jury and serving a fixed term, appoints the rest. The council holds the whole board to account and approves the fee and the dividend. The regulator checks that board members are competent. Ministers have no role in appointments.
 - **It can never be sold.** The Act bans it from converting into a company or being sold, whatever members vote. In the 1990s, building societies such as the Halifax and Northern Rock turned into banks owned by shareholders. Members took one-off windfalls, and much of the sector was lost.
@@ -121,7 +122,7 @@ Since January 2026, UK rules have allowed bonds to be sold to the public in smal
 - **At most 50% of each bond series.** Other buyers must take at least half, so the market, not the state, sets the rate.
 - **At most 15% of the SWF's assets in housing**, counting mortgage bonds and any other housing it holds. If the total goes above 15%, the SWF reports to Parliament and buys fewer mortgage bonds until it falls back. This protects the SWF's main job, which is investing in British production.
 
-Both caps are the most the SWF may hold. They are not targets, and we are not planning for the SWF to reach them. On our figures the pension fund reaches £200bn by year 3, so 15% is £30bn. Half of all the bonds the mutual could issue would be about £25bn to £33bn, which would use nearly all of that. So we expect other investors to buy most of the mortgage bonds.
+Both caps are the most the SWF may hold. They are not targets, and we are not planning for the SWF to reach them. On our figures the pension fund reaches £200bn by year 3, so 15% is £30bn. Half of all the bonds the mutual could issue at its £85bn limit would be about £42bn, which is more than that. So we expect other investors to buy most of the mortgage bonds.
 
 ### How the bonds are kept safe
 
@@ -147,15 +148,19 @@ Here is a rough version, for £50bn of building society loans. It assumes that 4
 | Payments to bondholders during breaks | about £0.4bn |
 | **Total** | **about £0.8bn to £1bn** |
 | Covered by building societies | up to £0.5bn |
-| Left for the mutual's £2.75bn cushion | about £0.4bn to £0.5bn |
+| Left for the mutual's £5.5bn cushion | about £0.4bn to £0.5bn |
 
-The cushion would fall to about £2.3bn. That is enough if the mutual's legal minimum is near the bottom of its range (4.3% of loans, or £2.15bn). It is not enough if the minimum is near the top (5.4%, or £2.7bn). So the mutual survives, but it must not lend right up to its limit. These figures are our own estimates and need a full model.
+The cushion would fall to about £5bn. That is well above the legal minimum for £50bn of loans, which is between £2.15bn and £2.7bn.
 
-**If the cushion falls below the legal minimum, the top-up is automatic:**
+The same test sets the limit on lending. With £85bn of loans, the mutual would lose up to about £0.85bn and have about £4.65bn left. The legal minimum for that much lending could be as high as about £4.6bn, so £85bn is close to the most it can safely lend. These figures are our own estimates and need a full model.
 
-1. The regulator confirms the shortfall.
-2. The mutual slows new lending. Existing borrowers are not affected.
-3. The government pays in enough to get back to the minimum, up to £1bn in total. The Act sets that limit. Ministers cannot delay or refuse the money. Going above £1bn needs a new vote in Parliament.
+**There is no automatic bailout.** If the cushion falls below the legal minimum:
+
+1. The regulator publishes the shortfall.
+2. The mutual stops new lending until the cushion recovers. Existing borrowers are not affected.
+3. The mutual has 28 days to produce a plan to rebuild the cushion.
+
+Using public money would need a vote in Parliament. If losses used up the whole cushion, the holders of top-slice bonds would lose money next, and the main bondholders last.
 
 A grant to let the mutual lend more is different. That is an ordinary Budget decision.
 
@@ -309,15 +314,14 @@ Year 1 is the first year of a Purple government. Each session of Parliament is c
 
 ### Public costs
 
-**It takes about £3bn to start.** Most of that is the mutual's capital, which is an investment it keeps. The mortgages themselves are funded by bond buyers, not by the state.
+**It takes about £6bn to start.** Most of that is the mutual's capital, which is an investment it keeps. The mortgages themselves are funded by bond buyers, not by the state.
 
 | Item | Cost | Notes |
 |---|---|---|
 | Setting up the mutual: systems, staff and premises | £300m to £500m, estimate | One-off. Includes the shared system building societies use to arrange loans. For comparison, Atom Bank, a new UK bank with mortgages as a main product, had raised nearly £500m by 2021 to cover its start-up, losses and capital. |
-| Second stage: cushion for business premises loans | Roughly £80m to £130m for every £1bn lent, estimate | Not part of the £3bn. Comes from the mutual's surplus or a one-off grant. |
+| Second stage: cushion for business premises loans | Roughly £80m to £130m for every £1bn lent, estimate | Not part of the £6bn. Comes from the mutual's surplus or a one-off grant. |
 | Regulator and licensing | About £25m to £30m a year, estimate | Paid by licensed lenders. For comparison, the Payment Systems Regulator's budget for 2026/27 is £26m. The Regulated Covered Bonds Regulations 2008 are a starting point: lenders must be registered with the regulator and keep enough good mortgages behind their bonds. |
-| The mutual's starting capital | about £2.75bn | Taken from Jubilee allocations, so no new public cost. It reduces the Jubilee Bonds credited to pots by £50 a head. |
-| Automatic top-up after heavy losses | Nil unless used. Roughly £0.5bn to £0.6bn in the recession test, if the mutual were lending to its £65bn limit, estimate | Never more than £1bn in total without a new vote in Parliament. |
+| The mutual's starting capital | about £5.5bn | Taken from Jubilee allocations, so no new public cost. It reduces the Jubilee money left for debts and pots by £100 a head. |
 | Grant to let the mutual lend more | About £0.5bn for every extra £10bn of lending | Optional. Decided in a Budget. |
 | Bank of England backstop | Nil unless used | The Bank stands ready to lend to licensed lenders against their bonds in a crisis, as it does for banks now. |
 | SWF returns | Cost to pots, not the public finances | Mortgage bonds earn less than shares but are much safer. The 15% cap limits the effect. If 15% of the fund earned two points less than the rest, the whole fund would earn 0.3 points less. |
@@ -327,9 +331,9 @@ Year 1 is the first year of a Purple government. Each session of Parliament is c
 - The mutual's surplus goes into lower fees and members' pots.
 - Fewer households hit at once when rates rise, if enough people choose a full-term fix.
 
-### Not public debt
+### Would the bonds count as national debt?
 
-The mutual's bonds are not public debt. The mutual owes the money, not the government. Borrowers' mortgages stand behind the bonds, and the government does not guarantee them. The Act will say so, and will keep them out of the government's debt targets. The government's only commitment to cover its losses is the top-up, which is capped at £1 billion.
+The mutual owes the money on its bonds, not the government. Borrowers' mortgages stand behind them, and the government does not guarantee them. The Office for National Statistics decides whether they count towards the national debt. If they do, we will ask it and the Office for Budget Responsibility to show them separately, so that people can see the debt with and without them. The government has made no commitment to cover its losses.
 
 ### What it would cost a borrower today
 
@@ -363,7 +367,7 @@ The 25-year estimate starts from government bond rates and adds three things: up
 - **Banks:** can still create money for mortgages, but face a new competitor.
 - **Money supply:** grows a little more slowly, depending on take-up. The Fiscal Council and the Bank of England should track it.
 - **Financial stability:** for open mortgages, lenders hold the credit risk, bondholders hold the interest-rate risk, and the SWF's share is capped, so no single institution holds all of it.
-- **Public finances:** the mutual's capital and set-up costs, and possible top-ups to the mutual.
+- **Public finances:** the mutual's set-up costs. There is no commitment to cover its losses.
 - **GDP and jobs:** we expect a small effect. It has not been modelled.
 
 #### Money and prices
@@ -379,7 +383,7 @@ Where the SWF buys mortgage bonds, the state is funding some housing indirectly,
 - **Security for homeowners:** the buy-back option protects borrowers when rates rise, and no exit fee means nobody with an open mortgage is trapped in a bad deal.
 - **Fairness:** everyone pays the same fee for the same open mortgage. Ending fixed arrangement fees helps people with small mortgages most, because a £1,500 fee costs the same on a £75,000 loan as on a £500,000 one.
 - **Local services:** building societies have a reason to keep branches and staff in the places they serve.
-- **Ownership:** every adult owns part of the National Home Mutual and shares in its surplus.
+- **Ownership:** every adult can own a share of the National Home Mutual and share in its surplus.
 - **Housing as a home, not an investment:** open mortgages on homes go only to people who will live in them.
 
 ### Equality impact
@@ -389,12 +393,12 @@ Where the SWF buys mortgage bonds, the state is funding some housing indirectly,
 - **Race:** a 2025 study by the Financial Conduct Authority found no difference in UK mortgage prices by ethnicity or sex, once the type of loan and the risk were taken into account. So equal pricing is a safeguard, not a fix for a known problem. Being refused a loan is a separate question, which the study's pricing results do not answer.
 - **Disability:** disabled people are more likely to have lower or irregular incomes. Equal pricing and the hardship rule help. Lenders' right to refuse loans still needs monitoring for discrimination.
 - **Religion:** home purchase plans that follow Islamic finance rules are funded on the same terms.
-- **Socioeconomic:** low earners have least room for a sudden rise in payments, but are also least able to pay extra for protection. The five-year loan and a falling fee matter most to them.
+- **Socioeconomic:** low earners have least room for a sudden rise in payments, but are also least able to pay extra for protection. The five-year loan and a falling fee matter most to them. Paying £10 a month towards a share is hardest for people on benefits. They can opt out, but then they do not own a share until they pay for one.
 - **Sexual orientation and gender reassignment:** we have not identified a specific effect. The fee depends on the loan, not the borrower.
 
 ## Devolution
 
-Financial services are decided at Westminster for Scotland and Northern Ireland, and we would apply this policy across the whole UK. Every adult legally resident in the UK would be a member of the National Home Mutual.
+Financial services are decided at Westminster for Scotland and Northern Ireland, and we would apply this policy across the whole UK. Every adult legally resident in the UK could be a member of the National Home Mutual.
 
 Housing and property law are different in each nation. Scotland and Northern Ireland have their own rules on how a mortgage is secured on a home and how a sale is completed. The rules on taking over a seller's mortgage, and on releasing money in stages for a self-build, would need versions that fit each legal system. We would work those out with the devolved governments.
 
@@ -406,7 +410,9 @@ Housing and property law are different in each nation. Scotland and Northern Ire
 
 **"People with small deposits will lose out."** They pay a higher rate on the part above 80%. If investors stop buying the riskier bonds, new lending above 80% pauses, and that is most likely in a downturn. We chose this over asking the public to carry the risk.
 
-**"Taxpayers will end up bailing it out."** Building societies cover the first losses, then the mutual's cushion. Our rough test suggests the mutual would survive a severe recession, as long as it keeps lending below its limit. If it does need help, the amount is capped at £1 billion without a new vote in Parliament. That is a real risk to the public, and we say so.
+**"Taxpayers will end up bailing it out."** There is no automatic bailout. Building societies cover the first losses, then the mutual's £5.5 billion cushion. Our rough test suggests the mutual would survive a severe recession, as long as it keeps lending below its limit. Using public money would need a vote in Parliament.
+
+**"You're taking money from people on benefits."** It is £10 a month for 10 months, to buy a share that they own. People are told before the first payment that they can opt out, and they get their money back if they do. Nothing is taken from disability cost payments.
 
 **"Ordinary people could lose money on the bonds."** They could, if they sell after rates have risen. The app must say so, with an example, before anyone buys. People can buy only the safer bonds, which cover the first 80% of a home's value.
 
@@ -422,6 +428,7 @@ Housing and property law are different in each nation. Scotland and Northern Ire
 
 - **Making every mortgage an open mortgage.** This would stop banks creating money for house purchases, but it would push many buyers into dearer loans.
 - **A national lender with its own branches.** It would have competed with the local building societies we want to protect.
+- **An automatic government top-up.** We considered up to £1 billion if the mutual's cushion ran low. A bigger cushion from the start leaves less risk with taxpayers.
 - **Public subsidy for loans above 80%.** It would keep them cheaper in a downturn, but move the risk on to the public.
 - **Letting the public fund deposits or the riskier part of a loan.** Small investors could lose too much.
 - **Making banks lend a set share for self-build.** We found no evidence of enough demand to justify it.

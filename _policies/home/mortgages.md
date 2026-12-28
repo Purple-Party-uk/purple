@@ -3,7 +3,7 @@ key: mortgages
 theme: "money"
 order: 2
 title: "Open Mortgages and the National Home Mutual"
-summary: "An open mortgage can be fixed for up to 30 years, so the payment never suddenly jumps, and you can leave whenever you like. You would get one from your local building society, backed by a new National Home Mutual owned by every adult. We would also end most of the fees lenders charge on every new mortgage."
+summary: "An open mortgage can be fixed for up to 30 years, so the payment never suddenly jumps, and you can leave whenever you like. You would get one from your local building society, backed by a new National Home Mutual that every adult can own a share of. We would also end most of the fees lenders charge on every new mortgage."
 bills: []
 # paper: /assets/papers/mortgages.pdf   # full policy paper; uncomment once uploaded
 flagship: false
@@ -29,7 +29,7 @@ Leaving a deal early usually means paying a charge. Taking out a new one often c
 
 - **Create a new kind of mortgage.** You can fix the rate for up to 30 years, or for five. You can leave at any time.
 - **Put local building societies first.** Small and medium societies offer the loans. Big banks can offer them too, but at their own risk.
-- **Set up the National Home Mutual.** It is owned by every adult and stands behind the building societies. It can never be sold.
+- **Set up the National Home Mutual.** Every adult can own one £100 share in it. It stands behind the building societies and can never be sold.
 - **End most mortgage fees.** Lenders could no longer charge for arranging, transferring or closing any new mortgage.
 - **Let everyone pay off more.** On ordinary mortgages, you could pay off 20% of what you owe each year for free. On an open mortgage there is no limit.
 
@@ -48,9 +48,9 @@ Nobody has to take an open mortgage. Ordinary mortgages carry on.
 
 ## What it costs
 
-Setting up the National Home Mutual costs the public an estimated £300 million to £500 million, once. Its other starting money, about £2.75 billion, comes from £50 of each adult's Debt Jubilee allocation. Investors fund the mortgages, not the government.
+Setting up the National Home Mutual costs the public an estimated £300 million to £500 million, once. Its other starting money, about £5.5 billion, comes from £100 of each adult's Debt Jubilee allocation. Adults without an allocation pay £10 a month for 10 months, out of their first pay or benefits, and can opt out. Investors fund the mortgages, not the government.
 
-If a very bad recession drained the mutual's safety cushion, the government would top it up. That could never be more than £1 billion in total without a new vote in Parliament.
+The mutual has to be able to survive a severe recession on its own money. There is no automatic bailout. Using public money would need a vote in Parliament.
 
 For borrowers, a full-term fix is protection, not a cheaper mortgage. At December 2026 rates we estimate 6% to 7% for 25 years. The average five-year fix is 5.4% to 5.9%.
 
