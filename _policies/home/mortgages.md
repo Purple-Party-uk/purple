@@ -4,7 +4,7 @@ theme: "money"
 order: 2
 title: "Open Mortgages and the National Home Mutual"
 summary: "An open mortgage can be fixed for up to 30 years, so the payment never suddenly jumps, and you can leave whenever you like. You would get one from your local building society, backed by a new National Home Mutual that every adult can own a share of. We would also end most of the fees lenders charge on every new mortgage."
-bills: []
+bills: ["open-mortgages-bill"]
 # paper: /assets/papers/mortgages.pdf   # full policy paper; uncomment once uploaded
 flagship: false
 costing: "estimate"

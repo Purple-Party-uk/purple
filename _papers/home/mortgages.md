@@ -304,6 +304,12 @@ Year 1 is the first year of a Purple government. Each session of Parliament is c
 
 **The policy** starts in Year 3.
 
+### The bill
+
+| Bill | Introduced | Becomes law | Comes into force |
+|---|---|---|---|
+| [Open Mortgages Bill]({{ '/bills/open-mortgages-bill/' | relative_url }}) | Session 2 | Session 3 | Session 4 |
+
 ### The public body
 
 | Body | What it is | Set up in | Operating from |
