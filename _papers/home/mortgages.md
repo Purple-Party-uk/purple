@@ -298,6 +298,17 @@ Someone can also switch before the Jubilee has dealt with their mortgage. They l
 
 Home purchase plans that follow Islamic finance rules can be funded by matched bonds on the same terms as other mortgages.
 
+### Amounts that rise with inflation
+
+These amounts rise every April in line with the Consumer Prices Index, so the law does not need changing each time:
+
+- the £3,000 limit on the yearly fee, for new loans and when a five-year fix ends
+- the £25,000 line for home improvements
+- the £100bn size limit for building societies
+- the £100 price of a share, for people who have not started paying. It moves in steps of £10.
+
+The £100 taken from a Debt Jubilee allocation does not rise. Nor does the £25 minimum for buying bonds, so that it stays easy to start. The mutual's £85bn lending limit is set by the regulator, because it depends on the size of the safety cushion.
+
 ## Delivery
 
 Year 1 is the first year of a Purple government. Each session of Parliament is counted as one year.
