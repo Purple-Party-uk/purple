@@ -92,7 +92,7 @@ parts:
 
           (5) The lender may not charge for repayment under either route, except for the actual cost of buying or selling the bonds.
 
-          (6) If a borrower asks, the lender must say, free of charge and within two working days—
+          (6) If a borrower asks, the lender must say, free of charge and within a reasonable time—
 
           - (a) what the borrower would pay under each route;
           - (b) which is cheaper; and
@@ -659,7 +659,7 @@ parts:
 
           (3) A home mortgage is new if the borrower accepts the lender's offer on or after the day on which this Part comes into force.
 
-          (4) Moving to a new deal with the same lender counts as a new mortgage.
+          (4) A remortgage counts as a new mortgage, whether the borrower moves to a different lender or takes a new deal with the same lender.
 
           (5) "Regulated mortgage contract" and "regulated home purchase plan" have the same meanings as in the Financial Services and Markets Act 2000 (Regulated Activities) Order 2001.
       - title: "No arrangement, transfer or closing fees"
@@ -681,7 +681,17 @@ parts:
           - (c) the reasonable cost of dealing with missed payments; or
           - (d) passing on, at cost, a charge for a valuation by an independent valuer. This does not apply to an open mortgage.
 
-          (5) This section does not limit what a borrower may agree to pay a solicitor, surveyor or broker who is independent of the lender.
+          (5) This section does not limit what a borrower may agree to pay a solicitor, surveyor or broker who is independent of the lender, for work done for the borrower.
+
+          (6) The lender must pay for the legal work needed to protect its own interest in a new home mortgage, and may not charge the borrower for it at any time. That work includes—
+
+          - (a) checking, for the lender, that the borrower owns or is buying the home;
+          - (b) preparing and registering the mortgage, including any fee for registering it; and
+          - (c) if the new mortgage replaces an earlier one on the same home, paying off the earlier mortgage and having it removed from the register.
+
+          (7) If the same solicitor acts for the lender and the borrower, the bill must show the work done for each separately. The borrower pays only for the work done for the borrower.
+
+          (8) In this section "solicitor" includes any other person who is allowed by law to do the work.
       - title: "Paying off 20% a year for free"
         text: |
           (1) In each year of a new home mortgage, the borrower may pay off up to 20% of what is owed without any charge.
@@ -1110,11 +1120,12 @@ schedules:
 
       > 1A. These Regulations do not apply to a bond issued under a licence within the meaning of the Open Mortgages Act [year].
 policies: ["mortgages"]
+status: "complete"
 ---
 
 ## Introduction
 
-1. These Explanatory Notes relate to the Open Mortgages Bill. They have been prepared by Purple to help the reader and do not form part of the Bill.
+1. These Explanatory Notes relate to the Open Mortgages Bill. They end arrangement, transfer and closing fees, make lenders pay for their own legal work, and let borrowers pay off 20% a year for free.
 
 ## Policy background
 
