@@ -69,6 +69,10 @@ The mutual has no branches. Building societies deal with borrowers. Its own staf
 
 Its headquarters will be in a Renewal Area, like every other new national body Purple creates, unless there is a published reason why it cannot be.
 
+## Legal basis
+
+A new Act sets up the mutual, licenses lenders that offer open mortgages, and bans the mutual from being sold or converted. It also sets the £1bn limit on the automatic top-up. The Regulated Covered Bonds Regulations 2008 are the starting point for the bond rules.
+
 ## Performance
 
 The mutual reports every year on:
