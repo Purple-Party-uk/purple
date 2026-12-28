@@ -387,7 +387,7 @@ parts:
           - (b) a credit union; or
           - (c) any other lender owned by its members that is of a kind set by Treasury regulations.
 
-          (6) Treasury regulations may raise the limit in subsection (1) to take account of inflation or growth in the mortgage market.
+          (6) Treasury regulations may raise the limit in subsection (1) to take account of growth in the mortgage market.
       - title: "What partner societies do"
         text: |
           (1) A loan arranged by a partner society is made by the mutual, which owns the loan and holds the mortgage on the home.
@@ -952,6 +952,37 @@ parts:
           (7) The start day may be later in Scotland or Northern Ireland if regulations under section 50 are not yet in force there.
 
           (8) Part 6 comes into force on a day set by regulations, subject to section 46.
+      - title: "Amounts that rise with inflation"
+        text: |
+          (1) These amounts rise on 6 April each year—
+
+          - (a) the £25,000 in section 11 (improvements to homes);
+          - (b) the £100 billion in section 24 (size of partner societies);
+          - (c) the price of a membership share in section 33(1), and the monthly payment in section 33(4) and (5);
+          - (d) the £3,000 in paragraph 4 of Schedule 2 (maximum yearly fee).
+
+          (2) They rise by the percentage by which the consumer prices index rose over the 12 months ending with the previous September. They do not fall if the index falls.
+
+          (3) The first rise is on the first 6 April that is at least 12 months after the day on which this Act is passed.
+
+          (4) The new amounts are rounded as follows, but each rise is worked out from the amount before rounding—
+
+          - (a) improvements to homes: to the nearest £100;
+          - (b) size of partner societies: to the nearest £1 billion;
+          - (c) price of a membership share: to the nearest £10, with the monthly payment being one-tenth of the price;
+          - (d) maximum yearly fee: to the nearest £10.
+
+          (5) A rise does not affect—
+
+          - (a) the £100 taken from an allocation under section 33(2) or (3), which pays for a share in full;
+          - (b) a share that a person has already begun to pay for; or
+          - (c) a loan already made, except that a new maximum yearly fee applies to a loan when its five-year fix ends.
+
+          (6) The Treasury must publish the new amounts by 31 January each year. A rise takes effect even if it does not.
+
+          (7) If regulations change an amount in subsection (1), this section applies to the new amount.
+
+          (8) In this section "the consumer prices index" means the all items consumer prices index published by the Statistics Board.
       - title: "Short title"
         text: |
           This Act may be cited as the Open Mortgages Act [year].
@@ -1078,6 +1109,7 @@ schedules:
       2. In the Regulated Covered Bonds Regulations 2008, after regulation 1 insert—
 
       > 1A. These Regulations do not apply to a bond issued under a licence within the meaning of the Open Mortgages Act [year].
+policies: ["mortgages"]
 ---
 
 ## Introduction
@@ -1148,7 +1180,7 @@ schedules:
 
 27. Clause 47 lets people move what is left of an old mortgage into an open mortgage, with no early repayment charge, once the Debt Jubilee has dealt with it. Clause 48 protects people who switch before then. Suppose someone owed £150,000 on election day, had paid that down to £140,000 and then switched. If they owe £135,000 when the Jubilee pays, £135,000 counts, up to the limit of their allocation. They leave their old mortgage under its existing terms, including any early repayment charge.
 
-28. Clause 58 brings in the fee rules six months after the Act is passed. Open mortgages start on one day for all lenders, once the mutual is ready, so that banks do not get a head start over building societies.
+28. Clause 58 brings in the fee rules six months after the Act is passed. Open mortgages start on one day for all lenders, once the mutual is ready, so that banks do not get a head start over building societies. Clause 59 raises the main cash amounts in the Bill with inflation every April, so that Parliament does not have to keep amending them.
 
 ## Financial implications
 
