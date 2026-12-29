@@ -33,6 +33,8 @@ Leaving a deal early usually means paying a charge. Taking out a new one often c
 - **End most mortgage fees.** Lenders could no longer charge for arranging, transferring or closing any new mortgage. They would also pay for their own legal work.
 - **Let everyone pay off more.** On ordinary mortgages, you could pay off 20% of what you owe each year for free. On an open mortgage there is no limit.
 
+- **Limit how much people can borrow.** No new mortgage, open or ordinary, could be more than 4.5 times the borrower's income.
+
 Nobody has to take an open mortgage. Ordinary mortgages carry on.
 
 ## How it works

@@ -249,6 +249,16 @@ The new loan pays off the old one. The money goes straight from the new bondhold
 - **The only charge for switching is the actual cost of trading the bonds.** For a £200,000 loan, the estimate is about £1,600. This is what it costs to buy and sell the bonds on the market. It is not a lender's fee, and the lender adds nothing of its own. In the example above, where rates fall from 6% to 4%, switching saves about £230 a month, so the cost is paid back in about seven months.
 - **No new affordability check** if the borrower is borrowing no more than before and the payment is not going up. Otherwise people whose income has dropped would be stuck on a high rate.
 
+### A limit on the size of every new mortgage
+
+**No new mortgage can be more than 4.5 times the borrower's yearly income.** For a couple buying together, it is 4.5 times their joint income. This applies to every lender, and to ordinary and open mortgages. This is a new rule, and stricter than today's. At present, the Bank of England lets up to 15% of new mortgages across the market be 4.5 times income or more.
+
+- **Why.** The Debt Jubilee clears most mortgages. Without a limit, people could use the money they no longer pay to outbid each other with bigger loans, and house prices would jump.
+- **It tightens by itself.** If UK house prices rise 3 percentage points faster than average wages over a year, the limit drops to 4 times income.
+- **Who is not affected.** Anyone switching lender or moving their mortgage to another home, as long as they do not borrow more.
+- **When.** It is in the Debt Jubilee law, and must be in force before the first Jubilee payment. It does not wait for open mortgages to start.
+- **The downside.** Some first-time buyers on lower incomes will not be able to borrow enough. They can use their Jubilee Bond as a deposit, or buy through Rent-to-Buy.
+
 ### No more mortgage fees
 
 These rules apply to every new mortgage, ordinary or open, from every lender. A bank creates the money for an ordinary mortgage when it lends, and then earns interest on it for years. That interest should cover the cost of running the loan.
@@ -316,7 +326,7 @@ The £100 taken from a Debt Jubilee allocation does not rise. Nor does the £25 
 
 Year 1 is the first year of a Purple government. Each session of Parliament is counted as one year.
 
-**The policy** starts in Year 3.
+**The policy** starts in Year 4.
 
 ### The bill
 
@@ -377,7 +387,7 @@ The 25-year estimate starts from government bond rates and adds three things: up
 ### Economic impact
 
 - **Household budgets:** people on a full-term fix are protected when rates rise, so fewer have to cut spending or sell at the same time. They pay more each month for it at today's rates.
-- **House prices:** little effect unless a large share of borrowers choose an open mortgage.
+- **House prices:** open mortgages have little effect unless a large share of borrowers choose one. The limit of 4.5 times income slows price rises. We have not modelled by how much.
 - **Mortgage fees:** borrowers save £1,000 or more each time they take a new deal. Lenders will recover some of it through higher rates.
 - **Competition:** small societies can offer the same mortgage as the big banks, at a similar or lower fee. Banks have to compete with them, and societies have to compete with each other and with the banks.
 - **Building societies:** gain a new source of steady income. It replaces only part of what they lose when the Debt Jubilee clears mortgages.
@@ -442,7 +452,7 @@ Housing and property law are different in each nation. Scotland and Northern Ire
 
 **"The Sovereign Wealth Fund should invest in industry, not housing."** We agree that is its main job. It can never hold more than 15% of its assets in housing, or more than half of any set of bonds.
 
-**"This won't stop house prices rising."** We don't claim it will. The effect on prices is small unless many people choose an open mortgage.
+**"This won't stop house prices rising."** Open mortgages alone won't. The effect on prices is small unless many people choose one. The limit of 4.5 times income does more, because it covers every new mortgage.
 
 ## Alternatives we rejected
 
