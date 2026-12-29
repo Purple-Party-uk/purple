@@ -4,6 +4,7 @@ title: "National Home Mutual"
 kind: "New agency"
 starts: "Year 4"
 policies: ["mortgages"]
+department: "Department for Business, Innovation, Science and Trade"
 ---
 
 ## Purpose
