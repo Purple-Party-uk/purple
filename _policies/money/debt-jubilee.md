@@ -4,7 +4,7 @@ theme: money
 order: 4
 title: "Debt Jubilee"
 summary: "Every adult living in the UK gets a clean slate: up to £100,000 to clear what they owe, with anything left over going into their pension."
-bills: ["open-mortgages-bill"]
+bills: []
 # paper: /assets/papers/debt-jubilee.pdf   # full policy paper; uncomment once uploaded
 flagship: true
 flag_order: 3
@@ -20,6 +20,7 @@ image_credit: "NIKON CORPORATION, NIKON D50"
 video: "LxJW7hl8oqM"
 pending:
   - { name: "Debt Jubilee Bill", kind: bill }
+nations: "The whole of the UK"
 ---
 
 ## The problem
@@ -174,8 +175,11 @@ There is no separate treatment for older people. Whatever is left of the £100,0
 
 **How it is paid out**
 
-- **From pension age (66), the bond is paid monthly over 25 years, in equal parts that rise with inflation.** Someone with £85,000 receives about £3,400 a year. This is on top of the rest of their SWF pot and the state pension. The amount does not go up or down with the state of the economy, so people can plan around it.
-- **The same 25 years applies at every age.** An 85-year-old is unlikely to receive all of it. What they do not receive passes on.
+- **People who are 66 or over when the bonds are credited (month 18) are paid from then on.** They get one twenty-fifth of the bond each year for 25 years, paid monthly and rising with inflation. Someone with £85,000 receives about £3,400 a year. This is on top of the rest of their SWF pot and the state pension. The amount does not go up or down with the state of the economy, so people can plan around it.
+- **People who reach 66 in the five years after that get the same,** starting when they turn 66.
+- **For everyone younger, what is left goes into their SWF pension pot and is invested.** They cannot take it out before 66. What it is worth then depends on how the fund's investments have done. From 66 it is paid over 25 years, like the bond, but the amount moves with the fund.
+- **Invested Jubilee money stays separate from the fund's shared pension pool.** That is why families can inherit it.
+- **What people do not receive passes on.** An 85-year-old is unlikely to receive all 25 years.
 - **Anyone diagnosed with a terminal illness can draw it all at once.**
 - **Anyone, at any age, can use their Jubilee Bond to pay what they owe on a Rent-to-Buy home**, including people who become Rent-to-Buy tenants after the Jubilee. It clears what they owe in one go, up to what is left in the bond, with no yearly limit. Only the payments to the landlord are spread out.
 - **Anyone, at any age, can use their Jubilee Bond towards the deposit on a matched-bond mortgage** for a home they will live in, under the Danish-Style Mortgages policy. That part of the bond is cancelled and the lender receives the deposit when the purchase completes.
@@ -183,15 +187,15 @@ There is no separate treatment for older people. Whatever is left of the £100,0
 
 **How the bond becomes real investments**
 
-- For people under pension age, the state gradually swaps the part of the bond not needed for debts for cash that the SWF invests. The aim is to finish in 25 years.
+- For people who reach 66 more than five years after the bonds are credited, the state gradually swaps the part of the bond not needed for debts for cash that the SWF invests. The aim is to finish in 25 years.
 - The Fiscal Council sets the pace each year under a published rule: slower when inflation is high, faster when it is low. Ministers do not decide. The 25 years is a target, not a guarantee.
 - The money must pay for new production, not bid up the price of existing shares and property.
 - Money that has been swapped earns whatever the SWF earns, instead of rising with inflation.
-- The SWF keeps a separate record of each person's Jubilee money. It can be passed on, but compulsory pension contributions cannot.
+- The SWF keeps a separate record of each person's Jubilee money. It can be passed on, whether or not it has been invested. Compulsory pension contributions cannot.
 
 **What happens when someone dies**
 
-- **The full unpaid amount passes on.** It goes to the SWF pots of the close family members the person has named. Close family means a spouse or partner, children, stepchildren and grandchildren, living legally in the UK. If nobody is named, it goes to the spouse or partner, then the children in equal shares.
+- **The full unpaid amount passes on, whether it is still a bond or has been invested.** It goes to the SWF pots of the close family members the person has named. Close family means a spouse or partner, children, stepchildren and grandchildren, living legally in the UK. If nobody is named, it goes to the spouse or partner, then the children in equal shares.
 - **It stays a pension.** If the heir has reached pension age, the monthly payments carry on for what is left of the 25 years. If not, the money is locked until they do, then paid over what is left of the 25 years.
 - **It passes down once.** Passing to a spouse or partner does not count. When the heir dies, whatever is left of the inherited bond is cancelled. The heir's own bond passes on as normal.
 - **It counts towards the heir's £400,000 lifetime gift and inheritance allowance.** Any tax due on the bond is taken by cancelling part of it, so the heir needs no cash. For example, someone has already received £370,000 and inherits a bond of £80,000. That puts them £50,000 over the allowance. The tax is 20% of that, £10,000, so they keep £70,000 of the bond.
@@ -320,12 +324,27 @@ Rent-to-Buy debt, £0.6–0.75 trillion, sits between the two. About £0.2 trill
 | National mutual lender, starting capital | about £5.5bn. £100 × about 55m adults. No new cost: it comes out of the allocations above. |
 | Jubilee Bonds in SWF pots | £3.8–4.0tn, including children's pots. |
 
-**Running costs each year.**
+**The cost each year.** Paying back the bonds is kept apart from running costs. The bonds are already counted in full in the £5.7 trillion, so counting the repayments as spending too would count them twice. They sit outside the 48% spending ceiling, but the Budget always shows the totals with and without them. They still add to what people can spend, so they count in full when judging inflation.
+
+| £bn, 2026-27 prices | Year 1 | Year 2 | Year 3 | Year 4 | Year 5 | Year 6 | Year 7 | Year 8 | Year 9 | Year 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Interest to lenders | 0 | 7.2 | 19.7 | 26.6 | 24.6 | 17.4 | 9.0 | 6.4 | 4.7 | 3.2 |
+| Jubilee Agency | 0 | 1.2 | 1.2 | 1.2 | 1.2 | 0 | 0 | 0 | 0 | 0 |
+| **Running costs, inside the ceiling** | **0** | **8.4** | **20.9** | **27.8** | **25.8** | **17.4** | **9.0** | **6.4** | **4.7** | **3.2** |
+| Payments to people aged 66 and over | 0 | 21.0 | 41.8 | 42.0 | 42.3 | 42.6 | 43.0 | 42.4 | 40.8 | 39.3 |
+| Payments to landlords | 0 | 0 | 14.1 | 38.7 | 41.9 | 41.7 | 41.5 | 41.3 | 41.1 | 40.9 |
+| Money paid into the SWF to invest | 0 | 52.0 | 104.0 | 104.0 | 104.0 | 104.0 | 104.0 | 104.0 | 104.0 | 104.0 |
+| **Bond repayments, outside the ceiling** | **0** | **73.0** | **159.9** | **184.7** | **188.2** | **188.3** | **188.5** | **187.7** | **185.9** | **184.2** |
+| **Everything together** | **0** | **81.4** | **180.8** | **212.5** | **214.0** | **205.7** | **197.5** | **194.1** | **190.6** | **187.4** |
+
+These are the middle of each range. They assume that money is paid into the SWF evenly over 25 years from month 18, though the Fiscal Council can slow it, that homes join Rent-to-Buy evenly over months 25 to 42, and that landlords are paid over 12 years on average. Payments to landlords include the extra 0.5%, up to about £2bn a year, which is strictly interest. The Agency's cost after Year 5, and its new computer systems, are not costed.
+
+**What is behind these figures.**
 
 - **Inflation rise on Jubilee Bonds.** The bonds rise with inflation only, so they cost nothing above inflation. Official accounts would still record the rise as debt interest: about £78bn a year on £3.9 trillion at 2% inflation. Each percentage point paid above inflation would add about £39bn a year.
-- **Monthly payments from 66.** About £38–46bn a year at first, for about 13m people aged 66 and over. The average bond at that age is £75,000 to £89,000. Few older people owe much, so the main question is how many use the bond to buy the home they rent. The fiscal model allows £34bn, which is too low. As younger people reach 66, the yearly cost rises to a peak of about £60bn after 25 years, in today's money, then falls slowly.
-- **Money swapped into the SWF.** About £115bn a year on average, if the remaining £2.8–2.9tn is swapped over 25 years. This is new money for the SWF to invest, at a pace set by inflation.
-- **Passing on the full amount.** This adds nothing to the yearly cost at first. Compared with passing on half, it adds about £180–215bn for today's pensioners, and £470–500bn once younger generations are counted, spread over about 90 years. At the peak, 25 years in, it costs about £10bn a year more than passing on half and £20bn more than passing on nothing. This assumes one in ten people has nobody to leave it to.
+- **Monthly payments from 66.** About £38–46bn a year at first, for about 13m people aged 66 and over. The average bond at that age is £75,000 to £89,000. Few older people owe much, so the main question is how many use the bond to buy the home they rent. The fiscal model allows £34bn, which is too low. It stays near that level for about seven years, then falls, because people who turn 66 later are paid from what the SWF has invested, not from the bond. After 25 years it is about £27bn a year, in today's money.
+- **Money paid into the SWF to invest.** About £104bn a year on average, if about £2.6tn is swapped over 25 years. This covers people under 61 when the bonds are credited, and children. It is new money for the SWF to invest, at a pace set by inflation. It pays off bonds, so it is counted with the bond repayments.
+- **Passing on the full amount.** This adds nothing to the yearly cost at first. Compared with passing on half, it adds about £180–215bn for today's pensioners, spread over decades. This assumes one in ten people has nobody to leave it to. For younger people it costs the state nothing extra, because the money has already been paid into the fund.
 - **Interest on Jubilee money held by lenders.** Paying in four stages cuts this cost, because lenders receive the money later. It comes to about £71bn in total if every lender had 5 years, and £181bn if every lender had 10, with Bank Rate at 4%. Building societies and the banks they own hold 29% of UK mortgages. At that share it is about £103bn, or £10bn a year averaged over the decade. The fiscal model allows £14bn. Repaying landlords' lenders, about £0.2tn, adds roughly £13–26bn over the decade. That takes the total to about £12–13bn a year, still within the allowance.
 - **The extra 0.5% on landlords' bonds.** About £2–3bn in the first year, falling as they are paid off.
 - **Inflation rise on money waiting to pay debts.** About £30bn over the four years, at 2% inflation.
@@ -354,7 +373,7 @@ Rent-to-Buy debt, £0.6–0.75 trillion, sits between the two. About £0.2 trill
 2. **Monthly payments from 66.** About £38–46bn a year at first.
 3. **Payments to landlords.** Once their lenders are repaid, about £420–530bn is owed to landlords, before tax. Released over 10 to 20 years, that is about £35–50bn a year at first. It is less if landlords choose to add the bond to their pension. Tenants whose debt is cleared also stop making payments, which adds to spending.
 4. **Mortgage deposits.** Jubilee Bonds used for deposits reach sellers as cash and could add to demand for homes. About 385,000 people a year buy a first home, with an average deposit of £64,000, so this could reach £12–32bn a year. Matched-bond funding, the 90% limit and slower growth in money from mortgages limit the effect.
-5. **SWF investment.** Swapping bonds for cash gives the SWF about £115bn a year to invest, nearly 4% of GDP. It adds to demand for builders, machines and materials. This is the part the Fiscal Council can slow.
+5. **SWF investment.** Swapping bonds for cash gives the SWF about £104bn a year to invest, over 3% of GDP. It adds to demand for builders, machines and materials. This is the part the Fiscal Council can slow.
 
 **The length of the payments is the main lever for pensioners' spending.** Money given to people who can spend it in their lifetime will be spent. It cannot be made unspendable, only slowed, steered into savings, or balanced by tax.
 

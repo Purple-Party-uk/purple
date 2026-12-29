@@ -4,6 +4,7 @@ title: "Debt Jubilee: full policy paper"
 policy_title: "Debt Jubilee"
 theme: "money"
 summary: "Every adult living in the UK gets a clean slate: up to £100,000 to clear what they owe, with anything left over going into their pension."
+nations: "The whole of the UK"
 ---
 
 ## Summary
@@ -16,12 +17,11 @@ Year 1 is the first year of a Purple government. Each session of Parliament is c
 
 **The policy** starts in Year 1.
 
-### The bills
+### The bill
 
 | Bill | Introduced | Becomes law | Comes into force |
 |---|---|---|---|
 | Debt Jubilee Bill | Not set yet | Not set yet | Not set yet |
-| [Open Mortgages Bill]({{ '/bills/open-mortgages-bill/' | relative_url }}) | Session 2 | Session 3 | Session 4 |
 
 ## Impact
 
@@ -34,7 +34,7 @@ Year 1 is the first year of a Purple government. Each session of Parliament is c
 - **Landlords:** receive the value of the share they sell in yearly payments, not all at once.
 - **Banks and building societies:** lenders swap mortgages earning interest for money at the Bank of England. Their income falls, and the sector shrinks. The tapered rate, new work and planned mergers keep it orderly. Building societies gain government banking and a role in Rent-to-Buy and matched-bond mortgages.
 - **Lenders' hedging costs:** lenders fund fixed-rate mortgages with contracts that cost money to cancel early. The Clean Settlement Rule leaves those costs with the lenders.
-- **Investment:** over £3 trillion of pension savings, moving into the SWF over about 25 years, gives it a large pool of long-term money for British production.
+- **Investment:** about £2.6 trillion of pension savings, moving into the SWF over about 25 years, gives it a large pool of long-term money for British production.
 - **Public finances:** a one-off £5.7 trillion and new running costs, set out above.
 
 #### What has to be in place first
