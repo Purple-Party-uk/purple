@@ -123,10 +123,13 @@ parts:
           (2) The lender may refuse only if—
 
           - (a) the buyer does not pass the affordability check;
-          - (b) the loan would be outside the limits in section 3; or
-          - (c) the home would not be the buyer's only or main home.
+          - (b) the loan would be outside the limits in section 3;
+          - (c) the home would not be the buyer's only or main home; or
+          - (d) the loan would be above the income limit for the buyer.
 
           (3) The seller has no further liability for a loan that the buyer has taken over.
+
+          (4) For the purposes of the income limit, a buyer who takes over a mortgage is treated as taking out a new mortgage for the amount taken over.
       - title: "Payment breaks"
         text: |
           (1) A borrower in genuine hardship may ask to pause or reduce payments.
@@ -659,7 +662,7 @@ parts:
 
           (3) A home mortgage is new if the borrower accepts the lender's offer on or after the day on which this Part comes into force.
 
-          (4) A remortgage counts as a new mortgage, whether the borrower moves to a different lender or takes a new deal with the same lender.
+          (4) Moving to a new deal with the same lender counts as a new mortgage.
 
           (5) "Regulated mortgage contract" and "regulated home purchase plan" have the same meanings as in the Financial Services and Markets Act 2000 (Regulated Activities) Order 2001.
       - title: "No arrangement, transfer or closing fees"
@@ -742,7 +745,7 @@ parts:
 
           (5) A business may let a minor part of the premises, as FCA rules allow.
 
-          (6) These provisions apply to an open business mortgage as they apply to an open mortgage: sections 1(1)(d) to (f) and (2), 3(2) to (5), 4(3), 5, 6, 7, 8 and 10. For that purpose, read references to a home as references to premises, and leave out section 7(2)(c).
+          (6) These provisions apply to an open business mortgage as they apply to an open mortgage: sections 1(1)(d) to (f) and (2), 3(2) to (5), 4(3), 5, 6, 7, 8 and 10. For that purpose, read references to a home as references to premises, and leave out section 7(2)(c) and (d) and (4).
 
           (7) FCA rules must set a maximum fee before the mutual may begin to make open business mortgages.
 
@@ -777,8 +780,8 @@ parts:
         text: |
           (1) This section applies to a home mortgage that was taken out before this Part comes into force, once the Jubilee Agency has—
 
-          - (a) made its payment towards it; or
-          - (b) decided that no payment is due.
+          - (a) made its last payment towards it; or
+          - (b) decided that no payment, or no further payment, is due.
 
           (2) The borrower may move what is left into an open mortgage at any time.
 
@@ -790,21 +793,21 @@ parts:
           (1) This section applies if a person uses an open mortgage to pay off a mortgage on their home—
 
           - (a) that they already owed on election day; and
-          - (b) towards which the Jubilee Agency has not yet made a payment.
+          - (b) towards which the Jubilee Agency has not yet made its last payment.
 
-          (2) For the purposes of the Debt Jubilee Act, the open mortgage is treated as the same debt as the old mortgage, taken out on the same day.
+          (2) For the purposes of every payment that the Jubilee Agency makes after the switch, the open mortgage is treated as the same debt as the old mortgage, taken out on the same day.
 
-          (3) The amount that counts is the lowest of—
+          (3) The amount that counts for each payment is the lowest of—
 
-          - (a) what was owed on the old mortgage on election day;
-          - (b) the amount of the open mortgage that was used to pay off the old one; and
-          - (c) what is owed on the open mortgage on the day the Jubilee Agency pays.
+          - (a) what was owed on the old mortgage on election day, less every amount by which the Jubilee Agency has already reduced that debt, before or after the switch;
+          - (b) the amount of the open mortgage that was used to pay off the old one, less every amount by which the Jubilee Agency has reduced the open mortgage; and
+          - (c) what is owed on the open mortgage on the day of the payment.
 
           (4) Any extra borrowing does not count.
 
           (5) If the person switches more than once, this section applies to each switch. The amount that counts can fall but cannot rise.
 
-          (6) The Jubilee Agency must repay the open mortgage by whichever route in section 5 uses less of the person's allocation.
+          (6) The Jubilee Agency must make each payment by whichever route in section 5 clears more of the debt for each pound of the person's allocation.
 
           (7) This section does not apply to a loan used to buy a different home.
   - title: "General"
@@ -893,6 +896,8 @@ parts:
           **"the home cushion"** has the meaning given by section 34;
 
           **"home mortgage"** has the meaning given by section 40;
+
+          **"the income limit"** means the limit that the Debt Jubilee Act sets on the size of a new mortgage, as a multiple of the borrower's income;
 
           **"the Jubilee Agency"** and **"Jubilee Bonds"** have the same meanings as in the Debt Jubilee Act;
 
@@ -1125,7 +1130,7 @@ status: "complete"
 
 ## Introduction
 
-1. These Explanatory Notes relate to the Open Mortgages Bill. They end arrangement, transfer and closing fees, make lenders pay for their own legal work, and let borrowers pay off 20% a year for free.
+1. These Explanatory Notes relate to the Open Mortgages Bill. They have been prepared by Purple to help the reader and do not form part of the Bill.
 
 ## Policy background
 
@@ -1157,7 +1162,7 @@ status: "complete"
 
 10. Clause 5 gives the borrower two ways out. They can pay what they owe, or buy back the matching bonds at today's price. If interest rates have risen, the bonds cost less than the debt. Suppose someone owes £200,000 at 4% with 25 years left, and rates rise to 6%. Their bonds would cost about £164,000, and buying them would clear the whole £200,000. The lender does the buying, and the borrower can pay with a new loan or the money from a sale. The discount depends on market prices and is not guaranteed.
 
-11. Clause 6 lets borrowers move to a new rate. There is no new affordability check if they are not borrowing more and their payment is not going up. Clause 7 lets a buyer take over the seller's mortgage. Clause 8 allows payment breaks of up to 12 months in total.
+11. Clause 6 lets borrowers move to a new rate. There is no new affordability check if they are not borrowing more and their payment is not going up. Clause 7 lets a buyer take over the seller's mortgage, if it is within the limit on borrowing compared with income. That limit is set by the Debt Jubilee Act, not this Bill, and covers every new home mortgage. Clause 8 allows payment breaks of up to 12 months in total.
 
 12. Clause 9 means that everyone taking out the same loan at the same time pays the same price. Clause 10 requires one affordability check across all lenders. Clause 11 covers self-build and home improvements, where the money is paid out in stages. Clause 12 extends the scheme to home purchase plans that comply with Islamic finance.
 
@@ -1185,11 +1190,11 @@ status: "complete"
 
 24. Clauses 34 and 35 require the mutual to hold a safety cushion, to keep its home lending within a limit, which starts at £85 billion, and to pass a recession test every year. Clause 36 stops new lending if the cushion falls below the legal minimum. There is no automatic bailout. Public money could be used only if the House of Commons approved the amount.
 
-25. Clauses 40 to 43 apply to every new home mortgage from every lender. They end arrangement, transfer and closing fees, and let borrowers pay off 20% a year for free. Moving to a new deal with the same lender counts as a new mortgage.
+25. Clauses 40 to 43 apply to every new home mortgage from every lender. They end arrangement, transfer and closing fees, make lenders pay for their own legal work, and let borrowers pay off 20% a year for free. Moving to a new deal with the same lender counts as a new mortgage.
 
 26. Clauses 44 to 46 allow a second stage: mortgages for small businesses on premises they use themselves. It has its own bonds and its own cushion, and cannot start until the regulators certify that home lending is sound.
 
-27. Clause 47 lets people move what is left of an old mortgage into an open mortgage, with no early repayment charge, once the Debt Jubilee has dealt with it. Clause 48 protects people who switch before then. Suppose someone owed £150,000 on election day, had paid that down to £140,000 and then switched. If they owe £135,000 when the Jubilee pays, £135,000 counts, up to the limit of their allocation. They leave their old mortgage under its existing terms, including any early repayment charge.
+27. Clause 47 lets people move what is left of an old mortgage into an open mortgage, with no early repayment charge, once the Debt Jubilee has made its last payment towards it. Clause 48 protects people who switch before then. The Jubilee pays in four yearly stages, and the stages still to come move with the person to the new mortgage. Suppose someone owed £150,000 on election day. Two Jubilee payments of £25,000 and their own repayments cut that to £95,000, and then they switched. If they owe £93,000 when the third payment is made, £93,000 counts. The payment clears £25,000 of it, and what is left counts for the fourth, up to the limit of their allocation. They leave their old mortgage under its existing terms, including any early repayment charge.
 
 28. Clause 58 brings in the fee rules six months after the Act is passed. Open mortgages start on one day for all lenders, once the mutual is ready, so that banks do not get a head start over building societies. Clause 59 raises the main cash amounts in the Bill with inflation every April, so that Parliament does not have to keep amending them.
 
