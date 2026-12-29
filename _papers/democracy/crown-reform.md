@@ -3,7 +3,7 @@ policy: "crown-reform"
 title: "Crown reform: full policy paper"
 policy_title: "Crown reform"
 theme: "democracy"
-summary: "Put Crown property in public hands, pay the monarch a taxed salary, bring the monarchy under the same laws as everyone else, and let elected MPs decide at each succession whether the monarchy continues."
+summary: "Put Crown property in public hands, pay the monarch a taxed salary, bring the monarchy under the same laws as everyone else, and give the public the final say on whether it ends."
 nations: "The whole of the UK"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Lords_Chamber_%28State_Opening_2023%29.jpg/1920px-Lords_Chamber_%28State_Opening_2023%29.jpg"
 image_alt: "The House of Lords chamber during the State Opening of Parliament, November 2023"
@@ -12,7 +12,7 @@ image_credit: "Photo: © House of Lords / Roger Harris, <a href=\"https://creati
 
 ## Summary
 
-Put Crown property in public hands, pay the monarch a taxed salary, bring the monarchy under the same laws as everyone else, and let elected MPs decide at each succession whether the monarchy continues.
+Put Crown property in public hands, pay the monarch a taxed salary, bring the monarchy under the same laws as everyone else, and give the public the final say on whether it ends.
 
 ## The problem and the evidence
 
@@ -74,7 +74,7 @@ The Crown Reform Bill sets these rules in law. This section gives the main ones.
 
 ### Pay and tax
 
-|  | Rule |
+| | Rule |
 |---|---|
 | Monarch's salary | £750,000 a year |
 | Heir's salary | £150,000 a year |
@@ -132,27 +132,31 @@ Tax law would apply to the monarch and the Royal Family as it does to anyone els
 
 The monarch's role in the Church ends six months after the Act starts. It passes to the Archbishops of Canterbury and York until the General Synod, the Church's elected assembly, decides otherwise. Parliament keeps its say over Church laws. Bishops keep their seats in the House of Lords under this bill.
 
-### The vote at each succession
+### The vote after each succession
 
-1. Within 28 days of a monarch's death, the House of Commons votes on the motion "That the monarchy should end."
-2. The motion passes only if more than half of all MPs vote for it. In a House of 650, that is 326. MPs who stay away count in effect as votes to keep the monarchy.
-3. The House of Lords can debate the question and give its view first. It does not decide.
-4. If the motion fails, or no vote is held in time, the monarchy continues and the heir becomes monarch at once.
-5. If it passes, the monarchy ends. Within seven days, MPs and Lords together elect an Interim President from among their number by secret ballot. If nobody wins a majority, the top two go to a second round.
-6. The Interim President is paid £250,000 a year, taxed, and cannot also be a minister.
-7. The government publishes proposals for a permanent settlement within six months. It must consider a referendum and give its reasons if it decides against one. It brings a bill to Parliament within a year.
+1. The heir becomes monarch at once, as now.
+2. Within 28 days, the House of Commons votes on the motion "That a referendum should be held on whether to replace the monarchy."
+3. The motion passes only if more than half of all MPs vote for it. In a House of 650, that is 326. MPs who stay away count in effect as votes against a referendum.
+4. The House of Lords can debate the question and give its view first. It does not decide.
+5. If the motion fails, or no vote is held in time, nothing changes until the next succession.
 
-If a general election is under way when the monarch dies, the 28 days start when the new Parliament meets.
+The vote takes place after a death, an abdication or a conviction that removes the monarch. If a general election gets in the way, the 28 days start when the new Parliament meets. If a new succession happens while the process from an earlier vote is still under way, no second vote is needed.
 
-The same vote takes place if a serving monarch is convicted of an offence that can lead to prison.
+### The referendum
 
-### Who stands in
+1. Within six months of the vote, the government publishes one specific alternative. It must say how the head of state would be chosen and removed, what powers they would have, how long they would serve and what it would cost.
+2. The government consults the public and the governments of Scotland, Wales and Northern Ireland first.
+3. Within a year of the vote, it brings a bill for that alternative to Parliament. Both Houses consider it in the usual way.
+4. If the bill becomes law, the parts that replace the monarchy stay switched off until voters decide. The [2011 referendum on the voting system](https://www.legislation.gov.uk/ukpga/2011/1/section/8) worked like this.
+5. The referendum is held within six months. The choice is between the monarchy and the alternative in the Act. Whichever gets more than half of the votes wins, and a tie keeps the monarchy.
+6. If voters keep the monarchy, the alternative is repealed. The question does not come back until the next succession.
+7. If voters choose the alternative, the monarch stays until the new head of state takes office. That must happen within a year.
 
-From the monarch's death, the heir carries out the monarch's formal duties without becoming monarch. They act on ministers' advice, as a monarch does. They cannot dissolve or suspend Parliament, so nobody can use an election to avoid the vote. If the monarchy ends, they carry on until the Interim President is elected. If the heir is under 18 or unable to act, the person who would be regent stands in.
+An election does not end the process. The new government has to carry on, unless the House of Commons votes the bill down or votes to call off the referendum.
 
-### Titles if the monarchy ends
+### If the monarchy ends
 
-The title of King or Queen ends with the vote. Every other royal title ends 12 months later.
+Salaries and official duties stop on the day the new head of state takes office, and so does the title of King or Queen. The people affected get six months' pay and six months of security. Every other royal title ends 12 months later. Balmoral, Sandringham and other private property stay with the family. The Crown Estate stays in public ownership.
 
 ## Delivery
 
@@ -179,7 +183,7 @@ The policy pays for itself. It saves between **£32 million and £67 million a y
 ### How we get there
 
 | £ million a year | Amount | Basis |
-|---|---|---|
+|---|---:|---|
 | Sovereign Grant ends | 99.9 | Set in law for 2027-28 |
 | Duchy profits | 46.8 | 2025-26: Lancaster 25.2, Cornwall 21.6 |
 | Tax already paid by the King and the Prince of Wales | -20.7 | 2024-25: 12.9 and 7.8. We assume all of it is lost |
@@ -187,7 +191,7 @@ The policy pays for itself. It saves between **£32 million and £67 million a y
 | Salaries | -0.9 | Set in the bill |
 | Royal Household budget | -40.0 | Our estimate, tested below |
 | Upkeep of the palaces | -28.2 | 2025-26 spending, without the Buckingham Palace repair programme |
-| **Net saving** | **57.3** |  |
+| **Net saving** | **57.3** | |
 
 Setting up the new Royal Household and moving the property would cost an estimated £5 million to £10 million once.
 
@@ -200,7 +204,7 @@ The Royal Household budget is the weakest number. It assumes the new body does l
 We tested what happens if those costs do not fall.
 
 | If the Royal Household and utilities cost | £ million a year | Saving, £ million a year |
-|---|---|---|
+|---|---:|---:|
 | Less than we expect | 30.0 | 67 |
 | Our central estimate | 40.0 | 57 |
 | The same as today, and the charges to other bodies continue | 48.3 | 49 |
@@ -212,6 +216,7 @@ Clean energy work on the palaces would come on top. The Royal Trustees expect it
 
 ### What is not counted
 
+- **A referendum.** One is held only if MPs vote for it. The 2016 referendum on the European Union cost [£129.1 million to run](https://www.wired-gov.net/wg/news.nsf/print/Cost+of+delivering+2016+EU+Referendum+published+17122018132000), which is a little over two years of our central saving.
 - **Security.** The cost is not published.
 - **Official costs now paid from Duchy profits.** These include the offices of other working royals. No figure is published. If those duties continue, the Royal Household would have to pay for them.
 - **Inheritance tax.** It depends on when a monarch dies and what they own.
@@ -232,7 +237,7 @@ Duchy profits go to the public instead of to the King and the Prince of Wales. R
 
 People will be able to see what the monarchy costs, what it owns and what it says to ministers. The same laws and taxes apply to the monarch as to everyone else.
 
-The monarchy matters a great deal to many people, and others want it to end. This policy does neither side's work for them. It gives elected representatives a regular say, which will be a contested moment at every succession.
+The monarchy matters a great deal to many people, and others want it to end. This policy does neither side's work for them. It gives MPs a regular vote on whether to ask the public, and it gives the public the decision. That vote will be a contested moment at every succession.
 
 ### Equality impact
 
@@ -266,23 +271,49 @@ Crown land and seabed in Scotland are already managed separately, and that conti
 
 Fourteen other countries share the monarch. By convention, they are asked to agree to changes in the rules of succession.
 
+The Judicial Committee hears final appeals from the UK's overseas territories, the Crown dependencies and some Commonwealth countries. It carries on, and those places would be consulted before the bill goes to Parliament.
+
 ## Risks and objections, with our answers
 
-The bill covers the whole United Kingdom. The Scottish Parliament, Senedd and Northern Ireland Assembly are asked for consent where it affects their powers.
+**"This is abolition by the back door."** The policy keeps the monarchy and gives it clear terms. Parliament could already abolish it by passing an Act, without asking voters. Under this policy, MPs can only call a referendum. If they do nothing, the monarchy carries on.
 
-Crown land and seabed in Scotland are already managed separately, and that continues. Their long-term future will be settled in later constitution and devolution bills. Opening royal papers held by Scottish public bodies means changing a Scottish law, so it needs the Scottish Parliament's consent.
+**"Most people want to keep the monarchy."** They do, and under this policy it ends only if most voters choose to end it. The polls ask whether people want a monarchy. They do not show that people want one that is exempt from tax law and freedom of information.
 
-Fourteen other countries share the monarch. By convention, they are asked to agree to changes in the rules of succession.
+**"MPs should not decide this without the Lords."** MPs decide only whether to ask voters. The Lords can give a view before that vote, and the bill setting out the alternative goes through both Houses in the usual way.
 
-The Judicial Committee hears final appeals from the UK's overseas territories, the Crown dependencies and some Commonwealth countries. It carries on, and those places would be consulted before the bill goes to Parliament.
+**"One party could abolish the monarchy."** It could not do so under this policy. A party with more than half the seats could call a referendum, but voters would make the decision.
+
+**"A referendum would divide the country."** Referendums can be divisive, and this policy does not require one. MPs have to vote for it, by more than half of the whole House. Voters would then have a finished proposal in front of them, so they would know what each choice means.
+
+**"Every new monarch would start under a cloud."** The vote comes within 28 days, so the doubt is short unless MPs choose a referendum. The monarch has full authority from the first day, whatever MPs decide.
+
+**"The Duchies are private property, and this is confiscation."** The Duchies come with the role. Nobody can sell them and keep the proceeds, or leave them to whoever they like. They are free of tax because they are Crown bodies. Property that the Royal Family owns privately, including Balmoral and Sandringham, is not touched.
+
+**"The monarchy pays for itself through the Crown Estate."** The Crown Estate's profits already go to the Treasury, and did so in 2024-25 to the value of [£1.1 billion](https://www.nao.org.uk/wp-content/uploads/2026/06/investigation-into-residential-property-arrangements-with-members-of-the-royal-family-summary.pdf). That continues whether or not there is a monarch. It is public income and not a gift from the Royal Family.
+
+**"It will damage tourism."** The palaces stay open and the ceremonies continue. A [2026 study](https://www.emerald.com/jbsed/article-pdf/6/3/318/11284481/jbsed-02-2025-0043en.pdf) of visitor numbers from 1995 to 2022 found that royal events made no significant difference to how many people came to the UK. It could not measure the wider pull of the royal "brand", so we do not claim the effect is zero.
+
+**"Royal Assent is a safeguard."** It has [not been refused since 1708](https://orbi.uliege.be/bitstream/2268/250942/2/9781509931019_The%20Role%20of%20Monarchy%20in%20Modern%20Democracy%2c%2003.pdf). A safeguard that nobody can use protects no one. [Luxembourg](https://ukconstitutionallaw.org/2020/10/01/robert-hazell-and-bob-morris-how-has-monarchy-survived-in-the-era-of-modern-democracy-part-one/) took away its Grand Duke's power to approve laws, and Sweden's King has a purely ceremonial role. Both are still monarchies.
+
+**"It hands more power to ministers."** Ministers already make almost all of these decisions, with the monarch or the Privy Council giving formal approval. The bill makes that plain, so the right people can be held to account. Orders must still be published and laid before Parliament. Where the risk of abuse is greatest, Parliament decides. No minister alone can cancel a Royal Charter or touch the BBC's.
+
+**"Publishing letters will stop honest advice."** The weekly audience with the Prime Minister stays private. Beyond that, a head of state who nobody elected should not lobby ministers in secret about laws and policy.
+
+**"The rule on convictions is too harsh."** It is strict. We chose a clear line that a court has already drawn, because the alternative is for someone to judge a person's character. The person's children are not punished for it. Convictions abroad count too, because a serious crime matters wherever it happened.
+
+**"Other countries share the monarch."** Fourteen do. By convention they are asked to agree to changes in the succession, and [the rest agreed in writing before the 2013 changes](https://www.legislation.gov.uk/ukpga/2013/20/notes/division/3). We would seek the same agreement. The vote itself does not change who is monarch, so the other countries would not be left without one while Britain decides. If Britain ended its monarchy, each country would decide its own future.
 
 ## Alternatives we rejected
 
 **Leaving it to voluntary agreement.** The King's tax payments and the publication of his tax bill are welcome. They depend on the goodwill of one person, who can withdraw by giving notice. Rules for a public office belong in law.
 
-**Abolishing the monarchy now.** This bill would not do that. A change of that size should follow an open decision, and our policy creates the moment for one.
+**Abolishing the monarchy now.** This bill would not do that. That decision belongs to voters, and our policy gives MPs a set moment to ask them.
 
-**Letting either House end the monarchy.** A thin vote in an unelected House should not settle a question this big. Only elected MPs decide, and it takes more than half of them.
+**Letting MPs end the monarchy themselves.** One party can win more than half the seats with well under half of the national vote. That is enough to ask the question, but it should not be enough to settle it.
+
+**Requiring two-thirds of MPs.** That would let a third of MPs stop the public being asked. The bar for calling a referendum can be lower because voters make the decision.
+
+**A referendum with no plan behind it.** Voters should know what would replace the monarchy before they choose. The alternative has to be written into law first.
 
 **Moving the Privy Council's court into the Supreme Court.** The countries and territories that use the court would have to agree to a change in their own final court of appeal. Keeping it as a separate court avoids that.
 
@@ -304,7 +335,8 @@ The Judicial Committee hears final appeals from the UK's overseas territories, t
 - **What security costs.** The government does not publish it, so we cannot say whether this policy changes it.
 - **How much official work the Duchies pay for.** The Royal Household has not published a figure. It would reduce our saving if those duties continue.
 - **What the places that use the Judicial Committee will want.** The bill keeps the court. Some of those countries and territories may need to change their own law because the Privy Council will no longer exist. They must be consulted first.
-- **How the other 14 countries that share the monarch will respond.** This includes who acts for them between a death and the vote.
+- **How the other 14 countries that share the monarch will respond.** They would be asked to agree to the changes in who can be monarch.
+- **What the alternative would be.** That is for the government of the day to propose, and for voters to accept or reject.
 - **What the tax changes will raise.** The King's private wealth is not published, so we have left inheritance tax out of our figures.
 - **Who will take on the Duchies' public duties.** One of these is dealing with property left by some people who die without heirs.
 
@@ -337,6 +369,8 @@ The Judicial Committee hears final appeals from the UK's overseas territories, t
 - [The Judicial Committee of the Privy Council](https://www.jcpc.uk/about-judicial-committee)
 - Robert Hazell and Bob Morris (editors), [The Role of Monarchy in Modern Democracy](https://orbi.uliege.be/bitstream/2268/250942/2/9781509931019_The%20Role%20of%20Monarchy%20in%20Modern%20Democracy%2c%2003.pdf), chapter 3, 2020
 - Robert Hazell and Bob Morris, [How has monarchy survived in the era of modern democracy?](https://ukconstitutionallaw.org/2020/10/01/robert-hazell-and-bob-morris-how-has-monarchy-survived-in-the-era-of-modern-democracy-part-one/), 2020
+- [Parliamentary Voting System and Constituencies Act 2011, section 8](https://www.legislation.gov.uk/ukpga/2011/1/section/8)
+- Electoral Commission, [Cost of delivering the 2016 EU referendum](https://www.wired-gov.net/wg/news.nsf/print/Cost+of+delivering+2016+EU+Referendum+published+17122018132000), December 2018 (reprinted by Wired-Gov)
 
 **Public opinion and tourism**
 
