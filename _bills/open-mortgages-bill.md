@@ -328,7 +328,9 @@ parts:
 
           (3) Subsection (2) does not require the Fund to sell anything.
 
-          (4) In this section—
+          (4) Jubilee Bonds held in the Fund do not count as part of its value or as housing assets.
+
+          (5) In this section—
 
           **"the Fund"** means the United Kingdom Sovereign Wealth Fund;
 
@@ -1124,7 +1126,7 @@ schedules:
       2. In the Regulated Covered Bonds Regulations 2008, after regulation 1 insert—
 
       > 1A. These Regulations do not apply to a bond issued under a licence within the meaning of the Open Mortgages Act [year].
-policies: ["mortgages"]
+policies: ["debt-jubilee", "mortgages"]
 status: "complete"
 ---
 
@@ -1174,7 +1176,7 @@ status: "complete"
 
 16. Clause 16 gives bondholders first claim on the loans behind their bonds. Clause 17 sets the order in which losses fall: the building society first, then the mutual, then the top-slice bondholders and last the main bondholders. A bank covers its own losses.
 
-17. Clauses 18 and 19 open the main bonds to anyone, from £25, with a plain warning that they can lose value. Only large investors can buy top-slice bonds. Clause 20 limits how much the Sovereign Wealth Fund can hold. Clause 21 requires the Bank of England to stand ready to lend against the main bonds, on its own terms.
+17. Clauses 18 and 19 open the main bonds to anyone, from £25, with a plain warning that they can lose value. Only large investors can buy top-slice bonds. Clause 20 limits how much the Sovereign Wealth Fund can hold. Jubilee Bonds are left out of the sum, because they are promises from the government and not investments. Clause 21 requires the Bank of England to stand ready to lend against the main bonds, on its own terms.
 
 18. Clause 22 requires lenders to be licensed by the existing regulators. Clause 23 requires banks to use a separate company that cannot take deposits.
 
