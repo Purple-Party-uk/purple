@@ -4,6 +4,7 @@ title: "Debt Jubilee Agencies"
 kind: "New agency"
 starts: "Year 1"
 department: "HM Treasury"
+policies: ["debt-jubilee"]
 ---
 
 ## Purpose
