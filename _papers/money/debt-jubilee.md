@@ -28,7 +28,7 @@ In early 2026, UK households owed about £1.75 trillion on mortgages and £253 b
 
 The Jubilee gives every adult the same £100,000. If you owe money, it clears your debts over four years, starting with arrears and the most expensive debts. If you have paid yours off, or never had any, it goes into your pension, so nobody loses out for having been careful.
 
-A clean slate only lasts if the rules change too. That is why the Jubilee comes with a ban on predatory lending, Rent-to-Buy for people who rent, and safer Danish-style mortgages for people who buy.
+A clean slate only lasts if the rules change too. That is why the Jubilee comes with a ban on predatory lending, Rent-to-Buy for people who rent, and open mortgages for people who buy.
 
 The idea is thousands of years old. Kings in ancient Babylon cancelled their people's debts, and the word "jubilee" comes from the Hebrew Bible. Our version builds on the economist Steve Keen's "Modern Debt Jubilee", which pays every adult the same sum. People in debt must use it to pay what they owe, and everyone else receives it as bonds. We turn those bonds into pension savings.
 
@@ -84,7 +84,7 @@ For almost everyone with arrears or high-cost debts, the first payment clears al
 - Rent-to-Buy purchase debt.
 - Equity release and lifetime mortgages, including the interest rolled up to the day of payment. If more than £100,000 is owed, the lender can charge only simple interest on what is left, so the debt no longer grows by interest on interest.
 - Household arrears: council tax, energy and water bills, rent owed to a social landlord, and rent owed to a private landlord once it has been checked (see "Rent owed to private landlords" below).
-- Debts owed to government, such as benefit overpayments. The government cancels these itself, so no money changes hands, but they count towards the person's £100,000 like any other debt. Court fines and money owed because of fraud are not cancelled.
+- Debts owed to government, such as benefit overpayments. The UK government cancels what it is owed itself, so no money changes hands, but they count towards the person's £100,000 like any other debt. Court fines and money owed because of fraud are not cancelled.
 
 **Never paid:** buy-to-let mortgages and any other debt on property that is let out, mortgages and other loans secured on a second home or holiday home, court fines, money owed because of benefit or tax fraud, business loans, and loans between private individuals.
 
@@ -109,12 +109,20 @@ Private rent arrears are cleared, but only once they are shown to be a real debt
 
 **The Jubilee covers the debts a person owes on the day Purple is elected.** That is the day the policy starts, even though the money is paid out later.
 
+**It pays what you owed on election day, minus what you have paid off since.** The difference stays in your Jubilee Bond.
+
+**Example.** You owe £100,000 on your mortgage on election day, over 25 years at 5%. By the first payment 18 months later, your normal repayments have cut the balance to about £96,900. The Jubilee works from £96,900, not £100,000. The £3,100 you paid off stays in your bond.
+
 - **Anything borrowed before that day counts.** People who borrow and spend before the election have used their Jubilee on that spending. There is no second chance.
-- **Anything borrowed after that day does not count.** There is one exception. If someone switches the mortgage they already had to an open mortgage, the Jubilee payments still to come go towards the new one, up to the old balance. Any extra they borrow does not count. If they switch before the last Jubilee payment, they leave the old mortgage under its existing terms, including any early-repayment charge.
-- **People should keep making their repayments until each debt is cleared.** If they have paid some of it off by then, the Jubilee pays what is left, and the difference stays in their Jubilee Bond. If they stop paying, they keep the extra they owe.
+- **Anything borrowed after that day does not count.** The exception is a new loan that replaces a debt the person already had: remortgaging, moving house, or switching to a cheaper lender.
+- **People who remortgage keep their Jubilee.** This covers a new deal with the same lender, a move to another lender, and a switch to an open mortgage. The Jubilee payments still to come go towards the new mortgage, up to what was left on the old one. Any extra they borrow does not count, including fees added to the loan. If the old mortgage has an early-repayment charge, they pay it themselves.
+- **People who move house keep their Jubilee.** If they sell the home they live in and buy another as part of the same move, the Jubilee pays towards the new mortgage, up to what was left on the old one. Any extra they borrow does not count. The new home must be the one they live in.
+- **People who move a card balance or loan to a cheaper lender keep their Jubilee,** up to what was left on the old debt. Transfer fees and new spending do not count. The debt keeps the place in the queue it had on election day, so nobody waits longer because they found a better rate.
+- **Only the part of a payment that reduces the debt comes off.** Part of most payments is interest. On a credit card, payments come off the election-day balance before any new spending.
+- **People should keep making their repayments until each debt is cleared.** If they miss payments, the interest and charges this adds do not count, and they still owe them.
 - **Interest rolled up on equity release and lifetime mortgages is not new borrowing**, so it is paid up to the day of payment.
 
-**Loans taken out after the manifesto is published:** the Jubilee repays the amount borrowed plus interest at Bank Rate, not the rate in the loan contract. Lenders get back what the money cost them and nothing more. This stops banks pushing high-interest loans during the campaign on the promise that the state will repay them.
+**Loans taken out after the manifesto is published:** the Jubilee repays the amount borrowed plus interest at Bank Rate, not the rate in the loan contract. Lenders get back what the money cost them and nothing more. This stops banks pushing high-interest loans during the campaign on the promise that the state will repay them. It does not apply to a loan that replaces an older debt in one of the ways above, up to what was left on the old debt.
 
 **Why there is a cut-off date.** Everyone gets the same £100,000, so borrowing more does not get anyone more. But without a date, people could borrow £25,000 a year, spend it, and clear it with a bond that is meant to be their pension.
 
@@ -139,14 +147,9 @@ Private rent arrears are cleared, but only once they are shown to be a real debt
 - **Only the person paying extra can change that.** Someone can choose to pay more than half, for example if their partner's £100,000 has run out. They must ask for it themselves, through their own account. There is no joint form. This makes it harder for one partner to pressure the other.
 - **On a shared home, the equity the Jubilee creates belongs to each partner in proportion to what their allowance paid.** This is recorded on the title. If the couple sell or separate, each takes out what their own allowance paid before the rest is divided.
 
-### Membership share in the national mutual lender
+### £100 for the National Home Mutual
 
-**£100 of each adult's allocation becomes their membership share in the national mutual lender** set up under the Danish-Style Mortgages policy. Every adult legally resident in the UK is a member. The share cannot be sold or transferred.
-
-- It raises about £5.5bn (about 55m adults × £100) as the mutual's starting capital. The Open Mortgages policy estimates that this is enough for its first limit of £85bn of lending.
-- It is taken before debts are paid. Debts are cleared from the remaining £99,900.
-- The mutual's surplus, after it has built up its capital and lowered its margins, is paid as a dividend into members' SWF pots, not as cash.
-- Children aged 12 to 17 on election day become members, and their share is taken from their allocation, when they turn 18.
+**£100 of each adult's £100,000 buys their share in the National Home Mutual,** the lender set up under the Open Mortgages policy. It is taken before debts are paid, so debts are cleared from the remaining £99,900. For children aged 12 to 17 on election day, it is taken from their allocation when they turn 18.
 
 ### Money left over: one rule for everyone
 
@@ -156,20 +159,21 @@ There is no separate treatment for older people. Whatever is left of the £100,0
 
 **How it is paid out**
 
- **People who are 66 or over when the bonds are credited (month 18) are paid from then on.** They get one twenty-fifth of the bond each year for 25 years, paid monthly and rising with inflation. Someone with £85,000 receives about £3,400 a year. This is on top of the rest of their SWF pot and the state pension. The amount does not go up or down with the state of the economy, so people can plan around it.
-**People who reach 66 in the five years after that get the same,** starting when they turn 66.
-**People aged 50 to 60 when the bonds are credited can choose.** They can keep the bond and be paid like the group above from 66, or have it invested. They choose once. If they do not choose, it is invested.
-**For everyone younger, what is left goes into their SWF pension pot and is invested.** They cannot take it out before 66. What it is worth then depends on how the fund's investments have done. From 66 it is paid over 25 years, like the bond, but the amount moves with the fund.
-**Invested Jubilee money stays separate from the fund's shared pension pool.** That is why families can inherit it. It joins the shared pool only if there is nobody left to inherit it.
-**What people do not receive passes on.** An 85-year-old is unlikely to receive all 25 years.
-**Anyone diagnosed with a terminal illness can draw it all at once.**
-**Anyone, at any age, can use their Jubilee Bond to pay what they owe on a Rent-to-Buy home**, including people who become Rent-to-Buy tenants after the Jubilee. It clears what they owe in one go, up to what is left in the bond, with no yearly limit. Only the payments to the landlord are spread out.
-**Anyone, at any age, can use their Jubilee Bond towards the deposit on a matched-bond mortgage** for a home they will live in, under the Danish-Style Mortgages policy. That part of the bond is cancelled and the lender receives the deposit when the purchase completes.
-**A Jubilee Bond cannot be used towards a second property.** It can only go towards the one home the person lives in, not a second home, a holiday home or a property to let. Someone moving house can use it once they have sold their old home, or are selling it as part of the move.
+- **People who are 66 or over when the bonds are credited (month 18) are paid from then on.** They get one twenty-fifth of the bond each year for 25 years, paid monthly and rising with inflation. Someone with £85,000 receives about £3,400 a year. This is on top of the rest of their SWF pot and the state pension. The amount does not go up or down with the state of the economy, so people can plan around it.
+- **People who reach 66 in the five years after that get the same,** starting when they turn 66.
+- **People aged 50 to 60 when the bonds are credited can choose.** They can keep the bond and be paid like the group above from 66, or have it invested. They choose once. If they do not choose, it is invested.
+- **For everyone younger, what is left goes into their SWF pension pot and is invested.** They cannot take it out before 66. What it is worth then depends on how the fund's investments have done. From 66 it is paid over 25 years, like the bond, but the amount moves with the fund.
+- **Invested Jubilee money stays separate from the fund's shared pension pool.** That is why families can inherit it. It joins the shared pool only if there is nobody left to inherit it.
+- **What people do not receive passes on.** An 85-year-old is unlikely to receive all 25 years.
+- **Anyone diagnosed with a terminal illness can draw it all at once.**
+- **Anyone, at any age, can use their Jubilee Bond to pay what they owe on a Rent-to-Buy home**, including people who become Rent-to-Buy tenants after the Jubilee. It clears what they owe in one go, up to what is left in the bond, with no yearly limit. Only the payments to the landlord are spread out.
+- **Anyone, at any age, can use their Jubilee Bond towards the deposit on an open mortgage** for a home they will live in, under the Open Mortgages policy. That part of the bond is cancelled and the lender receives the deposit when the purchase completes.
+- **A Jubilee Bond cannot be used towards a second property.** It can only go towards the one home the person lives in, not a second home, a holiday home or a property to let. Someone moving house can use it once they have sold their old home, or are selling it as part of the move.
 
 **How the bond becomes real investments**
 
-- For everyone under 61 when the bonds are credited, except people who chose to keep the bond, the state gradually swaps the part of the bond not needed for debts for cash that the SWF invests. The aim is to finish in 25 years.
+- For everyone under 61 when the bonds are credited, except people who chose to keep the bond, the state gradually swaps the part of the bond not needed for debts for cash that the SWF invests. This starts after the last debt payment, in month 54, and aims to finish 25 years later.
+- Until then, the money stays in the bond and rises with inflation. Waiting keeps this spending apart from the years when debts are being cleared. The cost is that younger people's money starts growing three years later.
 - The Fiscal Council sets the pace each year under a published rule: slower when inflation is high, faster when it is low. Ministers do not decide. The 25 years is a target, not a guarantee.
 - The money must pay for new production, not bid up the price of existing shares and property.
 - Money that has been swapped earns whatever the SWF earns, instead of rising with inflation.
@@ -208,27 +212,21 @@ It goes into their SWF pot as Jubilee Bonds, under the same rules as adults' lef
 
 ### Payments to landlords
 
-**The landlord gets a bond for the home, or for the share of it that the Jubilee has paid for.** It sits in the SWF and is released in equal yearly stages. The number of years depends on how long the landlord's mortgage on that home had left to run. It rises with inflation plus 0.5% a year, the same as landlords earn on any share they keep. With 12 years left, the money is released over 12 years. The minimum is 10 years and the maximum is 20. Landlords with no mortgage are paid over 10. The landlord's lender is repaid on day one, out of the same money.
-
-The payments start straight away, whatever the landlord's age. A landlord who does not need the money can leave some or all of the bond in the SWF and add it to their pension pot. If the landlord dies, what is left passes to their heirs in full. The "passes down once" rule does not apply, because this is the price of a sale. The payments will run on after the Jubilee itself is finished. The details are in the Rent-to-Buy policy. Rent arrears are separate, and are covered above.
-
-### Homeowners who sell into Rent-to-Buy
-
-Some people sell the home they live in to a buyer who uses Rent-to-Buy and pays part of the price with a Jubilee Bond. The seller gets that part in cash if it goes into their next home. Anything they do not put into another home is paid as a bond.
+The landlord's lender is repaid on day one. The landlord gets the rest as a bond, paid in yearly stages over 10 to 20 years. The Rent-to-Buy policy sets the rules.
 
 ### Student debt
 
-Not part of the Jubilee. All student loans are written off in Year 1 under a separate policy, "Free tuition and student loans written off". The write-off does not use up anyone's allowance, and its cost is not in this brief. This is deliberate. Counting it would leave younger people with less, and tilt the Jubilee further towards older people.
+Student loans are not part of the Jubilee. They have their own policy, and do not use up any of the £100,000.
 
 ### Clean Settlement Rule
 
-Lenders receive the amount owed plus interest built up to the day of payment. They receive no fees, fines or early-repayment charges. Mortgage balances above a person's £100,000 stay with the current lender on current terms (except that equity release and lifetime mortgages move to simple interest), and can be moved into a matched-bond mortgage at any time under this rule, with no early-repayment charge.
+Lenders receive the amount owed plus interest built up to the day of payment. They receive no fees, fines or early-repayment charges. Mortgage balances above a person's £100,000 stay with the current lender on current terms (except that equity release and lifetime mortgages move to simple interest), and can be moved into an open mortgage at any time under this rule, with no early-repayment charge.
 
 ### Fraud and false claims
 
 These rules cover every kind of Jubilee fraud, not only false rent arrears.
 
-- **Making a false claim, or helping someone else make one, is a criminal offence.**
+- **Making a false claim, or helping someone else make one, is a crime.** Fraud law in every nation already covers most of this. We would add one UK offence: knowingly giving false information to the Jubilee Agency. It covers lenders and landlords as well as people making a claim.
 - **Anyone convicted loses their whole Jubilee entitlement.** Their bond is taken from them and used to repay their victims. Anything left over is cancelled. Anything the Jubilee has already paid towards their debts must be repaid. Without this, someone whose mortgage had been cleared would lose nothing.
 - **Victims are put right.** Anyone cheated out of Jubilee money has the full amount added back to their own Jubilee Bond. It comes from the offender's bond first. If that is not enough, for example because one person cheated many others, the government makes up the difference and recovers it from the offender's other money and property.
 - **People who took part are not victims.** They receive nothing back.
@@ -242,9 +240,9 @@ Debts are paid over four years. The plan is to finish before the next election, 
 | When | What happens |
 |---|---|
 | Months 1 to 17 | The law is passed. The Jubilee Agency is set up, lenders report what people owe, and people check their own list. |
-| Month 18 | Everyone's bond is credited, and the first payment is made. |
+| Month 18 | The SWF opens to hold the bonds. Everyone's bond is credited, and the first payment is made. |
 | Months 30 and 42 | Second and third payments. |
-| Month 54 | Last payment. |
+| Month 54 | Last payment. After it, the state starts paying money into the SWF to invest. |
 
 Rent-to-Buy debts are cleared as homes join the scheme, and payments to landlords carry on for years afterwards.
 
@@ -256,44 +254,23 @@ Purple wants a society less run by finance, so lenders will shrink. The aim is t
 
 **What happens to lenders.** Mortgages and loans are repaid in four yearly stages. By the end, lenders hold about £1.1–1.2 trillion more at the Bank of England in place of the loans. This money carries no risk, so their balance sheets look safer. The problem comes later: they still pay interest to savers but no longer earn interest on the loans. Building societies, which lend almost only on mortgages, are hit hardest. Mortgages make up about 75% of the assets of building societies and the banks they own.
 
-**A tapered rate.** The Bank of England pays interest on the money lenders receive from the Jubilee. The rate starts a little below Bank Rate and falls to zero over **5 years for banks and 10 years for building societies**, counted from the first payment. Banks have other income and many current accounts that pay little or no interest. Building societies depend on mortgages and savers, so they need longer. They will earn a small yearly fee from the new mortgages, but not full mortgage interest. The tapered rate protects savers during the change. It is not compensation for lost interest: lenders are repaid what they are owed, and have no claim to interest they had expected to earn later. The taper gives lenders time to shrink, merge or find new work, instead of failing. Paying the full Bank Rate for good would hand banks public money for doing nothing. Paying nothing from day one would cause disorderly failures among building societies, and damage the accounts Purple wants to keep.
+**A tapered rate.** The Bank of England pays interest on the money lenders receive from the Jubilee. The rate starts a little below Bank Rate and falls to zero over **5 years for banks and 10 years for building societies**, counted from the first payment. Banks have other income and many current accounts that pay little or no interest. Building societies depend on mortgages and savers, so they need longer. The tapered rate protects savers during the change. It is not compensation for lost interest: lenders are repaid what they are owed, and have no claim to interest they had expected to earn later. The taper gives lenders time to shrink, merge or find new work, instead of failing. Paying the full Bank Rate for good would hand banks public money for doing nothing. Paying nothing from day one would cause disorderly failures among building societies, and damage the accounts Purple wants to keep.
 
 **How the tapered rate works.** Each lender has a fixed sum, equal to the Jubilee money it has received. The tapered rate is paid on that sum only. Lenders can use the money itself as normal. Everything else they hold at the Bank of England goes on earning the Bank's usual rate, so the Bank keeps control of interest rates. The Jubilee law sets the taper, because the Bank would not normally pay two rates. The Jubilee sum is kept apart from the tiers in the debt interest package, so no money is counted twice.
 
-**Free basic accounts, permanently.** Every bank and building society has a legal duty to provide a basic account, free to the account holder, to anyone who receives a state payment, such as a guaranteed-job wage, unemployment insurance, the Parent's Wage, disability support or a pension. State payments go only to an account in the person's sole name. The duty does not end when the tapered rate does. The tapered rate helps lenders carry the cost while they adjust.
-
 **Conditions.** Only lenders that keep providing everyday accounts and payments receive the tapered rate.
 
-**New work for building societies.**
-- Running Rent-to-Buy chains and the maintenance reserve accounts.
-- Issuing and looking after matched-bond mortgages under the Danish-Style Mortgages policy.
-- Lending to small businesses and co-operatives.
-- Banking for government. Councils, and central government's day-to-day banking, move from commercial banks to building societies and other mutuals, such as credit unions. Central government's main accounts stay at the Bank of England. Three safeguards apply:
-  - a limit on how much any public body holds in one institution, or balances swept overnight to the Bank of England;
-  - smaller building societies share payment systems, so they can handle large public accounts;
-  - procurement law is changed so that these contracts can be reserved for mutuals.
-
-  This gives building societies fee income and a stable base. It does not replace their mortgage income.
-
-**Mergers and failures.** Mergers between building societies are planned in advance. The Bank of England has a plan ready for any that still fail, so that customers keep their accounts.
+A separate banking policy will set out the future role of building societies.
 
 ### What has to be in place first
 
-**The mortgage and property tax reforms are not enough on their own to hold house prices down.**
+**Open mortgages are not enough on their own to hold house prices down.** They are a choice, and start in about year 4. That policy says it does not expect to slow house prices.
 
-- **Open mortgages are a choice, and start in about year 4.** That policy says it does not expect to slow house prices.
-- **The Residential Property Tax also starts in about year 4,** after the first Jubilee payment.
-- **On average, the new tax may be no heavier than the old ones.** It is expected to raise £43–52bn, plus £5–10bn from the higher bands. It replaces about £45bn of council tax and £15bn of stamp duty. Ending stamp duty on its own pushes prices up.
-
-**These five measures must be in force before the first payment in month 18:**
+**These three measures must be in force before the first payment in month 18:**
 
 1. **A limit on how much anyone can borrow for a home.** No new mortgage above 4.5 times income, from any lender. This is a new rule in the Jubilee law, and stricter than today's. At present, the Bank of England lets up to 15% of new mortgages across the market be 4.5 times income or more. People switching or moving a mortgage without borrowing more are not affected. It stops people whose mortgage has been cleared from using the freed money to outbid each other with bigger loans.
 2. **An end to new buy-to-let loans** when the Jubilee law passes, not when Rent-to-Buy opens in year 3.
-3. **Stamp duty stays until the day the property tax starts.** The higher rates for second homes stay too.
-4. **The highest council tax charges on second and empty homes** become compulsory in every area, from the first year.
-5. **A house price trigger.** If UK house prices rise 3 percentage points faster than average wages over a year, the mortgage limit drops automatically from 4.5 to 4 times income. For example, if wages rise 4%, the trigger is a 7% rise in house prices. The Fiscal Council also publishes its view on whether the next Jubilee payment should wait, but only a vote in the House of Commons can delay it. This acts on house prices directly, and does not punish people in debt for them.
-
-**Before the second payment in month 30, or as soon after as possible:** the Residential Property Tax. The law and the valuations have to start in year 1. Its rates should raise at least as much as council tax and stamp duty together.
+3. **A house price trigger.** If UK house prices rise 3 percentage points faster than average wages over a year, the mortgage limit drops automatically from 4.5 to 4 times income. For example, if wages rise 4%, the trigger is a 7% rise in house prices. The Fiscal Council also publishes its view on whether the next Jubilee payment should wait, but only a vote in the House of Commons can delay it. This acts on house prices directly, and does not punish people in debt for them.
 
 **None of this replaces building homes.** The income limit also makes it harder for first-time buyers on lower incomes to borrow enough. They can use their Jubilee Bond as a deposit, or buy through Rent-to-Buy.
 
@@ -333,9 +310,9 @@ Rent-to-Buy debt, £0.6–0.75 trillion, sits between the two. About £0.2 trill
 | Destination | Estimate |
 |---|---|
 | Mortgages on the home people live in | £0.86–0.96tn. Total residential mortgages of £1.75tn, less about £313bn of buy-to-let, less balances above each person's £100,000. Second-home mortgages also come out. No official figure exists for these. Our estimate is £10–35bn, too small to change the total. |
-| Other debts and household arrears | about £0.27tn. £253bn of cards, loans, car finance and overdrafts. Council tax arrears are £7.4bn in England, and energy debt is £4.8bn. Water and rent arrears are extra. |
+| Other debts and household arrears | about £0.27tn. £253bn of cards, loans, car finance and overdrafts. Council tax arrears are £7.4bn in England, £1.6bn in Scotland and £0.3bn in Wales, and energy debt is £4.8bn. Rates arrears in Northern Ireland and overpaid Scottish benefits are extra. Water and rent arrears are extra. |
 | Rent-to-Buy purchase debt | £0.6–0.75tn for homes rented privately. Depends on the value of homes in the scheme and the number of adult tenants. Landlords receive this as bonds, released in yearly stages. About 35% of private rented homes (1.94 million) have a buy-to-let mortgage, with an average of about £160,000 owed. |
-| National mutual lender, starting capital | about £5.5bn. £100 × about 55m adults. No new cost: it comes out of the allocations above. |
+| National Home Mutual, starting capital | about £5.5bn. £100 × about 55m adults. No new cost: it comes out of the allocations above. |
 | Jubilee Bonds in SWF pots | £3.8–4.0tn, including children's pots. |
 
 **The cost each year.** Paying back the bonds is kept apart from running costs. The bonds are already counted in full in the £5.7 trillion, so counting the repayments as spending too would count them twice. They sit outside the 48% spending ceiling, but the Budget always shows the totals with and without them. They still add to what people can spend, so they count in full when judging inflation.
@@ -343,16 +320,16 @@ Rent-to-Buy debt, £0.6–0.75 trillion, sits between the two. About £0.2 trill
 | £bn, 2026-27 prices | Year 1 | Year 2 | Year 3 | Year 4 | Year 5 | Year 6 | Year 7 | Year 8 | Year 9 | Year 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Interest to lenders | 0 | 7.2 | 19.7 | 26.6 | 24.6 | 17.4 | 9.0 | 6.4 | 4.7 | 3.2 |
-| Jubilee Agency | 0 | 1.2 | 1.2 | 1.2 | 1.2 | 0 | 0 | 0 | 0 | 0 |
-| **Running costs, inside the ceiling** | **0** | **8.4** | **20.9** | **27.8** | **25.8** | **17.4** | **9.0** | **6.4** | **4.7** | **3.2** |
+| Jubilee Agency | 0.8 | 1.2 | 1.2 | 1.2 | 1.2 | 0.6 | 0 | 0 | 0 | 0 |
+| **Running costs, inside the ceiling** | **0.8** | **8.4** | **20.9** | **27.8** | **25.8** | **18.0** | **9.0** | **6.4** | **4.7** | **3.2** |
 | Payments to people aged 66 and over | 0 | 21.0 | 41.9 | 42.0 | 42.3 | 42.6 | 43.0 | 42.9 | 42.3 | 41.8 |
 | Payments to landlords | 0 | 0 | 14.1 | 38.6 | 42.0 | 41.8 | 41.6 | 41.4 | 41.2 | 41.0 |
 | Bonds used to buy homes | 0 | 0 | 6.5 | 28.5 | 28.5 | 28.5 | 28.5 | 28.5 | 28.5 | 28.5 |
-| Money paid into the SWF to invest | 0 | 37.1 | 74.2 | 74.2 | 74.2 | 74.2 | 74.2 | 74.2 | 74.2 | 74.2 |
-| **Bond repayments, outside the ceiling** | **0** | **58.1** | **136.7** | **183.3** | **187.0** | **187.1** | **187.3** | **187.0** | **186.2** | **185.5** |
-| **Everything together** | **0** | **66.5** | **157.6** | **211.1** | **212.8** | **204.5** | **196.3** | **193.4** | **190.9** | **188.7** |
+| Money paid into the SWF to invest | 0 | 0 | 0 | 0 | 37.1 | 74.2 | 74.2 | 74.2 | 74.2 | 74.2 |
+| **Bond repayments, outside the ceiling** | **0** | **21.0** | **62.5** | **109.1** | **149.9** | **187.1** | **187.3** | **187.0** | **186.2** | **185.5** |
+| **Everything together** | **0.8** | **29.4** | **83.4** | **136.9** | **175.7** | **205.1** | **196.3** | **193.4** | **190.9** | **188.7** |
 
-These are the middle of each range. They assume that half of people aged 50 to 60 keep the bond, that money is paid into the SWF evenly over 25 years from month 18, though the Fiscal Council can slow it, that homes join Rent-to-Buy evenly over months 25 to 42, and that landlords are paid over 12 years on average. Payments to landlords include the extra 0.5%, up to about £2bn a year, which is strictly interest. The Agency's cost after Year 5, and its new computer systems, are not costed.
+These are the middle of each range. They assume that half of people aged 50 to 60 keep the bond, that money is paid into the SWF evenly over 25 years from month 54, though the Fiscal Council can slow it, that homes join Rent-to-Buy evenly over months 25 to 42, and that landlords are paid over 12 years on average. Payments to landlords include the extra 0.5%, up to about £2bn a year, which is strictly interest. The Agency's Year 1 figure is for its computer systems, and Year 6 is for closing it down.
 
 **Bonds used to buy homes.** The state pays cash when a bond is used for a mortgage deposit (£12–32bn a year) or to buy a home from someone selling into Rent-to-Buy (roughly £2–11bn a year). The table uses the middle of each and assumes it goes on for 15 years. It uses up the same bonds sooner, so less is left to pay into the SWF.
 
@@ -366,7 +343,7 @@ These are the middle of each range. They assume that half of people aged 50 to 6
 - **The extra 0.5% on landlords' bonds.** About £2–3bn in the first year, falling as they are paid off.
 - **Inflation rise on money waiting to pay debts.** About £30bn over the four years, at 2% inflation.
 - **What borrowers pay while they wait.** They go on paying interest on debts not yet cleared, about £43bn on mortgages over the four years, at the average rate of 4.04%, and about £30bn on car finance and loans, at 9.85%. Clearing loans in thirds adds about £20bn to this. The inflation rise on their bond covers part of it. This is a cost to households, not to the government.
-- **Administration.** A Jubilee Agency, lender reporting, checking residency, recording each partner's equity, tracking inherited bonds, and appeals. About £2.5–7bn over the four payment years. The top of the range uses what the Student Loans Company spends per customer (£28 a year), with 15% of cases checked by hand at £103 each, the Home Office's estimate for the EU Settlement Scheme. Setting up new computer systems is extra.
+- **Administration.** A Jubilee Agency, lender reporting, checking residency, recording each partner's equity, tracking inherited bonds, and appeals. About £2.5–7bn over the four payment years. The top of the range uses what the Student Loans Company spends per customer (£28 a year), with 15% of cases checked by hand at £103 each, the Home Office's estimate for the EU Settlement Scheme. New computer systems add about £0.3–1.3bn. The low end is what Pensions Dashboards was expected to cost, and the high end is Making Tax Digital. Closing the Agency adds about £0.6bn in Year 6, half a normal year. That is our assumption.
 
 **What comes back.**
 - Higher spending by households freed from repayments brings in more tax.
@@ -378,6 +355,18 @@ These are the middle of each range. They assume that half of people aged 50 to 6
 
 **On standard measures, public debt nearly triples.** Public sector net debt is forecast at £3.08 trillion at the end of 2026–27 (OBR, October 2026). Adding £5.7 trillion takes it to roughly 280% of GDP. Purple's case is that the measure misleads: much of the new debt is money held by banks at the Bank of England and bonds held in people's own pension pots.
 
+### Ten years of costs
+
+In £ million, at 2026-27 prices. A minus in the last row means the policy raises or saves money. Bond repayments are listed apart, because the bonds are already counted in full when they are given out.
+
+| | Year 1 | Year 2 | Year 3 | Year 4 | Year 5 | Year 6 | Year 7 | Year 8 | Year 9 | Year 10 | Total |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Running costs | 0 | 8,400 | 20,900 | 27,800 | 25,800 | 17,400 | 9,000 | 6,400 | 4,700 | 3,200 | 123,600 |
+| **Net cost** | **0** | **8,400** | **20,900** | **27,800** | **25,800** | **17,400** | **9,000** | **6,400** | **4,700** | **3,200** | **123,600** |
+| Bond repayments | 0 | 58,100 | 136,700 | 183,300 | 187,000 | 187,100 | 187,100 | 187,000 | 186,200 | 185,500 | 1,498,000 |
+| **Net cost with bond repayments** | **0** | **66,500** | **157,600** | **211,100** | **212,800** | **204,500** | **196,100** | **193,400** | **190,900** | **188,700** | **1,621,600** |
+{: .years}
+
 ## Impact
 
 ### Economic impact
@@ -385,11 +374,10 @@ These are the middle of each range. They assume that half of people aged 50 to 6
 - **Household finances:** every adult with a mortgage or unsecured debt has some or all of it cleared, and their monthly outgoings fall. In 2020–22, 61% of households in Great Britain had some debt: 32% had a mortgage or other property debt, and 50% had other debts.
 - **Older people's incomes:** everyone over 66 with a Jubilee Bond gains a steady extra income on top of their pension, for up to 25 years.
 - **Demand and prices:** large extra spending power, set out in "Money and prices" below. Managed through Jubilee Bonds, four yearly stages, 25-year payments and the Inflation Brake.
-- **Housing market:** households freed from mortgages could bid up house prices. Rent-to-Buy fixes prices inside the scheme. Without other limits, prices outside the scheme could end up 8–25% higher than they would have been, with a middle estimate of 16%. This applies published estimates of how prices respond to income (up to 2.5% for each 1%) to the extra spending power. Cancelling the middle estimate by building alone would take over 3 million extra homes. That does not count bonds turned into cash to buy homes, which add about 4 points. With our five measures, we estimate a rise of 8–16%. See "House prices" below, and "What has to be in place first" in the detailed design.
-- **Landlords:** receive the value of the share they sell in yearly payments, not all at once.
-- **Banks and building societies:** lenders swap mortgages earning interest for money at the Bank of England. Their income falls, and the sector shrinks. The tapered rate, new work and planned mergers keep it orderly. Building societies gain government banking and a role in Rent-to-Buy and matched-bond mortgages.
+- **Housing market:** households freed from mortgages could bid up house prices. Rent-to-Buy fixes prices inside the scheme. Without other limits, prices outside the scheme could end up 8–25% higher than they would have been, with a middle estimate of 16%. This applies published estimates of how prices respond to income (up to 2.5% for each 1%) to the extra spending power. Cancelling the middle estimate by building alone would take over 3 million extra homes. That does not count bonds turned into cash to buy homes, which add about 4 points. With our three measures, we estimate a rise of 8–16%. Rent-to-Buy and new homes bring that to about 5–13%, and lower in later years. See "House prices" below, and "What has to be in place first" in the detailed design.
+- **Banks and building societies:** lenders swap mortgages earning interest for money at the Bank of England. Their income falls, and the sector shrinks. The tapered rate gives them time to adjust.
 - **Lenders' hedging costs:** lenders fund fixed-rate mortgages with contracts that cost money to cancel early. The Clean Settlement Rule leaves those costs with the lenders.
-- **Investment:** about £1.9 trillion of pension savings, moving into the SWF over about 25 years, gives it a large pool of long-term money for British production.
+- **Investment:** about £1.9 trillion of pension savings, moving into the SWF over about 25 years from month 54, gives it a large pool of long-term money for British production.
 - **Public finances:** a one-off £5.7 trillion and new running costs, set out above.
 
 #### Money and prices
@@ -403,8 +391,8 @@ These are the middle of each range. They assume that half of people aged 50 to 6
 1. **Repayments falling.** Repayments on the debts cleared come to about £120–160bn a year. They fall in four fairly even steps: about £35–50bn is freed after the first payment, £70–90bn after the second, £95–130bn after the third and the full amount after the fourth.
 2. **Monthly payments from 66.** About £38–46bn a year at first.
 3. **Payments to landlords.** Once their lenders are repaid, about £420–530bn is owed to landlords, before tax. Released over 10 to 20 years, that is about £35–50bn a year at first. It is less if landlords choose to add the bond to their pension. Tenants whose debt is cleared also stop making payments, which adds to spending.
-4. **Mortgage deposits.** Jubilee Bonds used for deposits reach sellers as cash and could add to demand for homes. About 385,000 people a year buy a first home, with an average deposit of £64,000, so this could reach £12–32bn a year. Matched-bond funding, the 90% limit and slower growth in money from mortgages limit the effect.
-5. **SWF investment.** Swapping bonds for cash gives the SWF about £74bn a year to invest, over 2% of GDP. It adds to demand for builders, machines and materials. This is the part the Fiscal Council can slow.
+4. **Mortgage deposits.** Jubilee Bonds used for deposits reach sellers as cash and could add to demand for homes. About 385,000 people a year buy a first home, with an average deposit of £64,000, so this could reach £12–32bn a year. Funding open mortgages with bonds, the 90% limit and slower growth in money from mortgages limit the effect.
+5. **SWF investment.** Swapping bonds for cash gives the SWF about £74bn a year to invest, over 2% of GDP. It adds to demand for builders, machines and materials. It starts after the last debt payment, in month 54, which moves about £220bn of spending out of Years 2 to 5. This is the part the Fiscal Council can slow.
 6. **Cash for homeowners who sell into Rent-to-Buy.** If the buyer pays partly with a Jubilee Bond, the seller gets that part in cash to spend on their next home. This could reach roughly £2–11bn a year. It assumes 35,000–90,000 homes a year, one or two buyers with a bond of about £62,000 each, and that every seller buys again. It goes straight into the housing market.
 
 **The length of the payments is the main lever for pensioners' spending.** Money given to people who can spend it in their lifetime will be spent. It cannot be made unspendable, only slowed, steered into savings, or balanced by tax.
@@ -419,6 +407,19 @@ These are the middle of each range. They assume that half of people aged 50 to 6
 
 Together, the first two pressures add about £75–95bn of spending power in the first year, rising to about £160–205bn a year from the fourth, or 5–7% of GDP. Landlords' payments come on top. That is more than Purple's whole planned deficit. Staging the payments gives the country four years to prepare. It does not make the final amount smaller. The Fiscal Council should count Jubilee payments as planned spending, and the Inflation Brake should be set up with them in mind.
 
+#### How the markets might react
+
+**Jubilee Bonds cannot be sold, so they do not add to the government bonds that investors are asked to buy.** But investors will still look at everything the government owes, and at the risk of higher prices. If they are worried, they will want a higher interest rate on all government borrowing, not only the Jubilee.
+
+We cannot promise how they will react, because no country has done this before. Four things lower the risk:
+
+- **It builds up slowly.** The total cost is about £29bn in Year 2 and peaks at about £205bn in Year 6.
+- **Investing waits until the debts are cleared,** so the two do not land together.
+- **The Fiscal Council can slow the investing** if prices rise too fast, without waiting for ministers.
+- **Nothing is hidden.** The totals are always published with and without the bond repayments.
+
+**What we can measure.** If Bank Rate were one point higher than the 4% we assume, interest to lenders would cost about £30bn more over ten years. If inflation were one point higher, the bonds would rise by about £39bn more a year. We have not modelled what a loss of confidence would add to the cost of the government's other borrowing.
+
 #### House prices
 
 **How far this would hold prices down.** Our rough model compares UK prices about five years after the first payment with where they would have been without the Jubilee.
@@ -426,17 +427,20 @@ Together, the first two pressures add about £75–95bn of spending power in the
 | | Low | Middle | High |
 |---|---|---|---|
 | Without the measures, including bonds used to buy homes | 16% | 21% | 25% |
-| With all five measures | 8% | 12% | 16% |
+| With all three measures | 8% | 12% | 16% |
+| With the measures, Rent-to-Buy and new homes | 5% | 9% | 13% |
 
-The measures remove about two-fifths of the rise. They do not stop it. In the middle case:
+The three measures remove about two-fifths of the rise. They do not stop it. In the middle case:
 
 - the limit of 4.5 times income cuts it by about 4 points
 - ending buy-to-let loans cuts it by about 3 points
-- the drop to 4 times income cuts it by about 2 points. The model expects it to happen in nearly every case, so first-time buyers should plan for 4 times income, not 4.5
-- council tax on second and empty homes matters in a few places but hardly moves the national figure
-- keeping stamp duty stops a further rise, but does not cut this one.
+- the drop to 4 times income cuts it by about 2 points. The model expects it to happen in nearly every case, so first-time buyers should plan for 4 times income, not 4.5.
 
-The limit cannot do more because many people will buy with savings, bonds and the value of a home that is now paid off, not with bigger loans. These are estimates. How much of the rise depends on loans, and how much of that a limit blocks, are our assumptions, because no country has done this before. Offsetting the middle case by building alone would take about 2.5 million extra homes.
+The limit cannot do more because many people will buy with savings, bonds and the value of a home that is now paid off, not with bigger loans. These are estimates, and they assume stamp duty stays in place. How much of the rise depends on loans, and how much of that a limit blocks, are our assumptions, because no country has done this before. Offsetting the middle case by building alone would take about 2.6 million extra homes.
+
+**What Rent-to-Buy and new homes add.** Under Rent-to-Buy, homes stop being investments and become places people live in. Landlords who buy with cash leave the market, not only those who borrow. We expect that to take another 1.5 points off prices. Building takes off about 2 points in the same five years, if the country gets from about 235,000 homes a year to 400,000. Both are our assumptions.
+
+**Their effect grows with time.** With Rent-to-Buy in place, it would take about 2.3 million extra homes to cancel the rest of the rise. That is roughly 16 years of the building programme. After that, prices should be lower than they would have been without the Jubilee. Rent-to-Buy cannot do this alone, because a home that passes from a landlord to a tenant is not an extra home.
 
 ### Social impact
 
@@ -444,26 +448,47 @@ The limit cannot do more because many people will buy with savings, bonds and th
 - **Choices at work:** people without a mortgage can retrain, start a business, cut their hours to care for someone, or leave a bad job.
 - **Security in old age:** people with little debt gain a large pension pot, and people with more debt gain a home or a clean slate, whatever their earnings history.
 - **Families:** whatever people do not receive in their lifetime passes to their family, once.
-- **Ownership:** every adult owns a share of the national mutual lender.
+- **Ownership:** every adult owns a share of the National Home Mutual.
 - **Fairness between generations:** children aged 12 to 17 share in the Jubilee. Children under 12 do not.
 
 ### Equality impact
 
 - **Age:** every adult receives the same £100,000 and the same rules. The cut-off at 12 is still arbitrary, but the largest drop is now about £14,000, not £100,000. The oldest people will receive least themselves, because payments run for 25 years at every age. Their families receive the rest. Older people with nobody to leave it to lose most.
-- **Sex:** women have smaller private pensions. At 55 to 59, a typical woman with a private pension has £81,000 saved, against £156,000 for a man. An equal £100,000 narrows the pensions gap. The joint-debt rules stop one partner's allowance clearing the other's debts, and record each partner's share of a shared home. Separate choices protect people facing coercive control. This mirrors the rule that state payments go only to an account in the recipient's sole name.
+- **Sex:** women have smaller private pensions. At 55 to 59, a typical woman with a private pension has £81,000 saved, against £156,000 for a man. An equal £100,000 narrows the pensions gap. The joint-debt rules stop one partner's allowance clearing the other's debts, and record each partner's share of a shared home. Separate choices protect people facing coercive control.
 - **Race:** some ethnic minority groups are much more likely to rent. In England, 14% of White British households rent privately, against 38% of Black African households. They gain through pots and Rent-to-Buy. Inheritance of Jubilee Bonds helps people whose relatives live in the UK. Families with relatives abroad benefit less, because those relatives do not get the Jubilee.
 - **Disability:** disabled people are more likely to have problem debt. Among adults receiving disability benefits, 22% are behind on a household bill, against 10% of all adults. Including household arrears helps this group. Terminal illness allows full early access.
 - **Religion:** some Muslims avoid loans that charge interest. Muslim households are 4 to 9 percentage points less likely to have a mortgage than non-religious households. They are more likely to receive the full sum as pension savings. Home purchase plans that comply with Islamic finance rules count as debt on the home.
 - **Immigration status:** legal residents qualify, including people on work and family visas. Visitors, international students and people without status are excluded. Asylum seekers qualify, with payment held until their claim is decided.
 - **Socioeconomic:** a flat sum is worth far more to low earners than high earners. People with large mortgages in expensive areas gain more immediate cash, up to the cap. Inheritance of Jubilee Bonds favours families where several generations live in the UK.
 
+## Devolution
+
+**Every adult in the UK gets the same £100,000, wherever they live.** Banking, lending and the currency are decided at Westminster for all four nations. One UK law can therefore cover the bonds, paying off debts, the rules for lenders and the limit on mortgages.
+
+**One part needs agreement from the Scottish Parliament and the Northern Ireland Assembly: ending a bankruptcy once its debts are cleared.** Scotland and Northern Ireland have their own bankruptcy laws, so we would ask both to agree to matching rules. Wales shares its law with England, so Westminster decides it.
+
+**Fraud needs no new agreement.** Each nation's own fraud law applies to false claims, and its own prosecutors and courts deal with them. The one new offence, giving false information to the Jubilee Agency, covers only the scheme's own records. The scheme is a UK matter, so the offence is too.
+
+**If either says no to the bankruptcy rules, people there still get the £100,000, with safeguards.** They should not lose it because of a decision their government made. But we would not pay out money that the missing rules leave unprotected.
+
+- **The Jubilee's own conditions apply everywhere.** They are part of the UK law that creates the bonds. Anyone convicted of a false claim, under any nation's fraud law, loses their whole entitlement and must repay what was paid.
+- **Without matching bankruptcy rules,** money for people there who are bankrupt or in a formal debt arrangement stays in their bond. It is released when the rules are agreed, or when their bankruptcy or arrangement ends.
+
+Westminster can legally pass laws on devolved matters without consent. By convention it does not normally do so, and we would keep to that.
+
+**Debts owed to councils and devolved governments are paid in full,** including council tax arrears, rates arrears in Northern Ireland and overpaid Scottish benefits. The UK government pays, so no nation loses money. The amount counts towards the person's £100,000, like any other debt.
+
+Disputes about rent would go to the tribunal or court that handles them in each nation.
+
 ## Risks and objections, with our answers
 
 **"The country can't afford £5.7 trillion."** It is a very large sum, and we do not hide that. About £1.1–1.2 trillion pays off people's own debts, and those loans are cancelled. Most of the rest is bonds paid out over decades. We publish what they cost each year, with and without the repayments.
 
-**"It will push up prices."** It adds a lot of spending, so we spread it out. Debts are cleared in four stages, and pensions are paid over 25 years. The Fiscal Council can slow the money going into the SWF, and the House of Commons can vote to delay a payment.
+**"It will push up prices."** It adds a lot of spending, so we spread it out. Debts are cleared in four stages, and pensions are paid over 25 years. No money goes into the SWF to invest until the debt payments are finished. The Fiscal Council can slow it after that, and the House of Commons can vote to delay a payment.
 
-**"It will push up house prices."** It will, even with our five measures. We estimate prices 8–16% higher than they would have been, against 16–25% without the measures. That is why the limits on borrowing must be in force before the first payment.
+**"It will push up house prices."** It will, even with our three measures. We estimate prices 8–16% higher than they would have been, against 16–25% without the measures. That is why the limits on borrowing must be in force before the first payment. Rent-to-Buy and new homes bring it down further, but building enough homes to cancel the rise takes well over ten years.
+
+**"The markets will panic."** They might be worried, and we take that seriously. The bonds cannot be sold, so investors are not asked to buy them. Payments build up over six years, not all at once. We publish the full total, and the Fiscal Council can slow the investing if prices rise.
 
 **"It rewards people who borrowed."** Everyone gets the same £100,000, on the same terms. People who owe nothing keep all of it as pension savings.
 
@@ -475,13 +500,25 @@ The limit cannot do more because many people will buy with savings, bonds and th
 
 **"Landlords get their mortgages paid off."** Buy-to-let mortgages are excluded. But when a tenant buys their home through Rent-to-Buy, part of the price repays the landlord's lender. The landlord gets the rest over 10 to 20 years.
 
-**"Building societies will not survive."** Most will be smaller, and there will be fewer of them. They get ten years of falling interest payments to adjust, along with new work in Rent-to-Buy, mortgages and government banking.
+**"Building societies will not survive."** Most will be smaller, and there will be fewer of them. They get ten years of falling interest payments to adjust. A separate banking policy will set out their future role.
 
 **"The debt will just come back."** It would if nothing else changed. The ban on predatory lending has to be in force before the first payment.
 
 **"The next government could scrap it."** It could. It would have to take away money already credited in people's own names.
 
 **"You're keeping the bond repayments out of the spending limit."** They are already counted in full in the £5.7 trillion, and we always publish both totals. They still have to be paid for, and they still count when we judge inflation.
+
+## What we don’t know yet
+
+- **How far house prices will rise.** We estimate 8–16% with our three measures. No country has done this before, so how much of the rise a borrowing limit can stop is our own assumption.
+- **How much of the freed money people will spend.** This decides how much pressure there is on prices, and whether a payment has to be delayed.
+- **How many people will use their bond to buy a home.** Our estimate for deposits alone runs from £12bn to £32bn a year.
+- **How many people aged 50 to 60 will keep the bond.** We assume half. The amount paid into the SWF would be £62bn a year if they all did, and £86bn if none did.
+- **How much is owed on second homes.** There is no official figure. We estimate £10–35bn.
+- **What the Jubilee Agency's computer systems will cost.** Our range comes from other government projects, and the bigger of the two went five times over its first budget.
+- **How fast new homes can be built.** Our figures assume 400,000 a year, reached over five years. In England, the number has fallen for four years in a row.
+- **How the markets will react.** We can say what higher interest rates or inflation would cost. We cannot say how likely they are.
+- **Whether Rent-to-Buy will run in every nation.** Housing is devolved, so Scotland, Wales and Northern Ireland each decide. Our costs assume they all take part.
 
 ## Sources
 
@@ -520,3 +557,14 @@ The limit cannot do more because many people will buy with savings, bonds and th
 - StepChange, response to *Pathways to Work* (YouGov polling): https://www.stepchange.org/Portals/0/23/policy/consultation-responses/stepchange-consultation-response-pathways-to-work.pdf
 - Masri, *Impact of religion on mortgage debt and homeownership in the UK* (working paper): https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7727484
 - Hansard, 28 May 1970, school leavers entering higher education: https://api.parliament.uk/historic-hansard/written-answers/1970/may/28/school-leavers-higher-education
+- Scotland Act 1998, Schedule 5 (what Westminster decides for Scotland): https://www.legislation.gov.uk/ukpga/1998/46/schedule/5
+- Government of Wales Act 2006, Schedule 7A (what Westminster decides for Wales): https://www.legislation.gov.uk/ukpga/2006/32/schedule/7A
+- Northern Ireland Act 1998, Schedule 3: https://www.legislation.gov.uk/ukpga/1998/47/schedule/3
+- Institute for Government, *Sewel convention*: https://www.instituteforgovernment.org.uk/explainers/sewel-convention
+- Accountant in Bankruptcy, about AiB (personal bankruptcy in Scotland): https://aib.gov.uk/about
+- MHCLG, net additional dwellings in England, 2025 to 2026 (203,690 homes): https://www.gov.uk/government/statistics/housing-supply-net-additional-dwellings-england-2025-to-2026/housing-supply-net-additional-dwellings-england-2025-to-2026
+- Savills, net additional dwellings 2025-26 (fourth yearly fall in a row): https://www.savills.co.uk/blog/article/397252-0/residential-property/net-additional-dwellings-2025-26--the-housing-delivery-challenge-and-where-next-for-new-supply-.aspx
+- National Audit Office, *Progress with Making Tax Digital*, 2023 (£1.3bn, against a first budget of £226m): https://www.nao.org.uk/press-releases/progress-with-making-tax-digital/
+- National Audit Office on Pensions Dashboards (£289m), via AJ Bell, May 2024: https://www.ajbell.co.uk/group/news/nao-report-hammers-pensions-dashboards-project-failings
+- Scottish Government, *Council Tax Collection Statistics, 2025-26*: https://www.gov.scot/publications/council-tax-collection-statistics-2025-26/pages/3/
+- Welsh Government, council tax collection rates, 2025 to 2026: https://www.gov.wales/node/76868
