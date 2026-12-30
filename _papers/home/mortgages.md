@@ -186,7 +186,7 @@ These loans are not for stock, wages or equipment. The Cooperative Development B
 
 These apply to every open mortgage on a home.
 
-- **Up to 90% of the home's value.** The buyer puts in at least 10%, and can use Jubilee Bonds towards it. The part above 80% costs more, because top-slice bonds pay a higher rate (see "Who pays more when times are bad").
+- **Up to 90% of the home's value.** The buyer puts in at least 10%, and can use Jubilee Bonds towards it. Someone who owns a share in a past Rent-to-Buy home can use that as security instead, if it is worth at least 10% of the price. The loan can then cover the full price. If the home is sold for less than is owed, the lender can take the difference from the share. The part above 80% costs more, because top-slice bonds pay a higher rate (see "Who pays more when times are bad").
 - **Up to 30 years.**
 - **Repayments must include capital.** Interest-only loans are not allowed, with one exception: while a self-build home is being built, for up to two years.
 - **Fixed and variable rates are both allowed.** The shortest fix is five years. Loans that must be refinanced every year are not allowed. A lender that has to sell new bonds every year is in trouble if one sale fails.
