@@ -212,7 +212,7 @@ It goes into their SWF pot as Jubilee Bonds, under the same rules as adults' lef
 
 ### Payments to landlords
 
-The landlord's lender is repaid on day one. The landlord gets the rest as a bond, paid in yearly stages over 10 to 20 years. The Rent-to-Buy policy sets the rules.
+The landlord's lender is repaid on day one. The landlord gets the rest as a bond, paid in yearly stages over 10 to 25 years. Councils and housing associations get cash to build new homes instead. The Rent-to-Buy policy sets the rules.
 
 ### Student debt
 
@@ -285,6 +285,13 @@ Year 1 is the first year of a Purple government. Each session of Parliament is c
 | Bill | Introduced | Becomes law | Comes into force |
 |---|---|---|---|
 | Debt Jubilee Bill | Not set yet | Not set yet | Not set yet |
+
+### The public bodies
+
+| Body | What it is | Set up in | Operating from |
+|---|---|---|---|
+| [Debt Jubilee Agencies]({{ '/agencies/debt-jubilee-agencies/' | relative_url }}) | New | By Year 1 | Year 1 |
+| Fiscal Council | New | By Year 1 | Year 1 |
 
 ## Costs and funding
 
@@ -361,10 +368,11 @@ In £ million, at 2026-27 prices. A minus in the last row means the policy raise
 
 | | Year 1 | Year 2 | Year 3 | Year 4 | Year 5 | Year 6 | Year 7 | Year 8 | Year 9 | Year 10 | Total |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Running costs | 0 | 8,400 | 20,900 | 27,800 | 25,800 | 17,400 | 9,000 | 6,400 | 4,700 | 3,200 | 123,600 |
-| **Net cost** | **0** | **8,400** | **20,900** | **27,800** | **25,800** | **17,400** | **9,000** | **6,400** | **4,700** | **3,200** | **123,600** |
+| Running costs | 0 | 7,200 | 19,700 | 26,600 | 24,600 | 17,400 | 9,000 | 6,400 | 4,700 | 3,200 | 118,800 |
+| Share of public bodies’ costs | 800 | 1,200 | 1,200 | 1,200 | 1,200 | 600 |  |  |  |  | 6,200 |
+| **Net cost** | **800** | **8,400** | **20,900** | **27,800** | **25,800** | **18,000** | **9,000** | **6,400** | **4,700** | **3,200** | **125,000** |
 | Bond repayments | 0 | 58,100 | 136,700 | 183,300 | 187,000 | 187,100 | 187,100 | 187,000 | 186,200 | 185,500 | 1,498,000 |
-| **Net cost with bond repayments** | **0** | **66,500** | **157,600** | **211,100** | **212,800** | **204,500** | **196,100** | **193,400** | **190,900** | **188,700** | **1,621,600** |
+| **Net cost with bond repayments** | **800** | **66,500** | **157,600** | **211,100** | **212,800** | **205,100** | **196,100** | **193,400** | **190,900** | **188,700** | **1,623,000** |
 {: .years}
 
 ## Impact
@@ -390,7 +398,7 @@ In £ million, at 2026-27 prices. A minus in the last row means the policy raise
 
 1. **Repayments falling.** Repayments on the debts cleared come to about £120–160bn a year. They fall in four fairly even steps: about £35–50bn is freed after the first payment, £70–90bn after the second, £95–130bn after the third and the full amount after the fourth.
 2. **Monthly payments from 66.** About £38–46bn a year at first.
-3. **Payments to landlords.** Once their lenders are repaid, about £420–530bn is owed to landlords, before tax. Released over 10 to 20 years, that is about £35–50bn a year at first. It is less if landlords choose to add the bond to their pension. Tenants whose debt is cleared also stop making payments, which adds to spending.
+3. **Payments to landlords.** Once their lenders are repaid, about £420–530bn is owed to landlords, before tax. Released over 10 to 25 years, that is about £35–50bn a year at first. It is less if landlords choose to add the bond to their pension. Tenants whose debt is cleared also stop making payments, which adds to spending.
 4. **Mortgage deposits.** Jubilee Bonds used for deposits reach sellers as cash and could add to demand for homes. About 385,000 people a year buy a first home, with an average deposit of £64,000, so this could reach £12–32bn a year. Funding open mortgages with bonds, the 90% limit and slower growth in money from mortgages limit the effect.
 5. **SWF investment.** Swapping bonds for cash gives the SWF about £74bn a year to invest, over 2% of GDP. It adds to demand for builders, machines and materials. It starts after the last debt payment, in month 54, which moves about £220bn of spending out of Years 2 to 5. This is the part the Fiscal Council can slow.
 6. **Cash for homeowners who sell into Rent-to-Buy.** If the buyer pays partly with a Jubilee Bond, the seller gets that part in cash to spend on their next home. This could reach roughly £2–11bn a year. It assumes 35,000–90,000 homes a year, one or two buyers with a bond of about £62,000 each, and that every seller buys again. It goes straight into the housing market.
@@ -498,7 +506,7 @@ Disputes about rent would go to the tribunal or court that handles them in each 
 
 **"Families with older relatives gain most."** They can inherit what is left, but it stays locked as a pension, counts towards the £400,000 lifetime allowance and passes down only once. Someone whose mortgage was cleared can leave their house to their children, so someone who had no debt should be able to leave their bond.
 
-**"Landlords get their mortgages paid off."** Buy-to-let mortgages are excluded. But when a tenant buys their home through Rent-to-Buy, part of the price repays the landlord's lender. The landlord gets the rest over 10 to 20 years.
+**"Landlords get their mortgages paid off."** Buy-to-let mortgages are excluded. But when a tenant buys their home through Rent-to-Buy, part of the price repays the landlord's lender. The landlord gets the rest over 10 to 25 years.
 
 **"Building societies will not survive."** Most will be smaller, and there will be fewer of them. They get ten years of falling interest payments to adjust. A separate banking policy will set out their future role.
 
@@ -518,7 +526,8 @@ Disputes about rent would go to the tribunal or court that handles them in each 
 - **What the Jubilee Agency's computer systems will cost.** Our range comes from other government projects, and the bigger of the two went five times over its first budget.
 - **How fast new homes can be built.** Our figures assume 400,000 a year, reached over five years. In England, the number has fallen for four years in a row.
 - **How the markets will react.** We can say what higher interest rates or inflation would cost. We cannot say how likely they are.
-- **Whether Rent-to-Buy will run in every nation.** Housing is devolved, so Scotland, Wales and Northern Ireland each decide. Our costs assume they all take part.
+- **Whether Rent-to-Buy will run in every nation.** Housing is devolved, so Scotland, Wales and Northern Ireland each decide. If one says no, tenants there keep their money in their bond. Our costs assume they all take part.
+- **What including social housing will cost each year.** Council and housing association homes are now in Rent-to-Buy, but our figures cover private rented homes only. The £5.7 trillion total does not change, but more of it would be paid out early.
 
 ## Sources
 

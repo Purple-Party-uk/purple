@@ -20,9 +20,11 @@ image_credit: "NIKON CORPORATION, NIKON D50"
 video: "LxJW7hl8oqM"
 pending:
   - { name: "Debt Jubilee Bill", kind: bill }
+  - { name: "Fiscal Council", kind: agency }
 nations: "The whole of the UK"
 video_link: true
 video_intro: "Why do so many of us owe so much? The late anthropologist David Graeber argues that debt has less to do with careless spending than with who holds the power. Our plan would clear it. He was not connected with Purple, and these are his views."
+agencies: ["debt-jubilee-agencies"]
 ---
 
 ## The problem
