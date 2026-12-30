@@ -210,6 +210,10 @@ It goes into their SWF pot as Jubilee Bonds, under the same rules as adults' lef
 
 **A tenant's Rent-to-Buy debt is cleared on the day their home joins the scheme,** up to whatever is left of their £100,000. The £25,000 yearly limit does not apply, because the landlord is paid slowly. Landlords have 18 months to bring homes in. Until then, the tenant's money waits in their Jubilee Bond.
 
+**Tenants with car finance or other loans choose.** They can hold back enough of their £100,000 to clear those loans in the usual stages, or put it all towards their home. If they do not choose, the money for the loans is held back, because loans usually cost more.
+
+If they later move out, the part of the home the Jubilee paid for can go towards another home they live in, or is paid out from 66. It cannot be taken as cash before then. This ends once they own a home outright.
+
 ### Payments to landlords
 
 The landlord's lender is repaid on day one. The landlord gets the rest as a bond, paid in yearly stages over 10 to 25 years. Councils and housing associations get cash to build new homes instead. The Rent-to-Buy policy sets the rules.
@@ -308,9 +312,9 @@ The figures below come from a model of 550,000 simulated adults, matched to offi
 **It has two parts, and they work differently.**
 
 - **Money paid to lenders on people's own debts, about £1.1–1.2 trillion.** Paid over four years: about £375bn, £325bn, £255bn and £205bn. The first payment is the largest, because more people still have a mortgage to pay down. At each stage the state creates the money and pays the lender, and that part of the loan is cancelled. Private debt falls by the same amount. Nobody's bank balance changes on the day.
-- **Jubilee Bonds, £3.8–4.0 trillion.** These cancel no private debt. They are new promises to savers, paid out from pension age (66).
+- **Jubilee Bonds, £3.2–3.5 trillion.** These cancel no private debt. They are new promises to savers, paid out from pension age (66).
 
-Rent-to-Buy debt, £0.6–0.75 trillion, sits between the two. About £0.2 trillion repays landlords' lenders and the rest goes to landlords in yearly stages.
+Rent-to-Buy debt, £1.1–1.35 trillion, sits between the two. About £0.6–0.75 trillion is for homes rented privately: about £0.2 trillion repays landlords' lenders and the rest goes to landlords in yearly stages. About £0.5–0.6 trillion is for council and housing association homes: about £157 billion repays loans and the rest builds new homes.
 
 **Where the money goes.**
 
@@ -318,35 +322,36 @@ Rent-to-Buy debt, £0.6–0.75 trillion, sits between the two. About £0.2 trill
 |---|---|
 | Mortgages on the home people live in | £0.86–0.96tn. Total residential mortgages of £1.75tn, less about £313bn of buy-to-let, less balances above each person's £100,000. Second-home mortgages also come out. No official figure exists for these. Our estimate is £10–35bn, too small to change the total. |
 | Other debts and household arrears | about £0.27tn. £253bn of cards, loans, car finance and overdrafts. Council tax arrears are £7.4bn in England, £1.6bn in Scotland and £0.3bn in Wales, and energy debt is £4.8bn. Rates arrears in Northern Ireland and overpaid Scottish benefits are extra. Water and rent arrears are extra. |
-| Rent-to-Buy purchase debt | £0.6–0.75tn for homes rented privately. Depends on the value of homes in the scheme and the number of adult tenants. Landlords receive this as bonds, released in yearly stages. About 35% of private rented homes (1.94 million) have a buy-to-let mortgage, with an average of about £160,000 owed. |
+| Rent-to-Buy purchase debt | £1.1–1.35tn: £0.6–0.75tn for homes rented privately, and £0.48–0.61tn for council and housing association homes. Depends on the value of homes in the scheme and the number of adult tenants. Private landlords receive this as bonds, released in yearly stages. Social landlords receive it as cash to build homes. About 35% of private rented homes (1.94 million) have a buy-to-let mortgage, with an average of about £160,000 owed. |
 | National Home Mutual, starting capital | about £5.5bn. £100 × about 55m adults. No new cost: it comes out of the allocations above. |
-| Jubilee Bonds in SWF pots | £3.8–4.0tn, including children's pots. |
+| Jubilee Bonds in SWF pots | £3.2–3.5tn, including children's pots. |
 
 **The cost each year.** Paying back the bonds is kept apart from running costs. The bonds are already counted in full in the £5.7 trillion, so counting the repayments as spending too would count them twice. They sit outside the 48% spending ceiling, but the Budget always shows the totals with and without them. They still add to what people can spend, so they count in full when judging inflation.
 
 | £bn, 2026-27 prices | Year 1 | Year 2 | Year 3 | Year 4 | Year 5 | Year 6 | Year 7 | Year 8 | Year 9 | Year 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Interest to lenders | 0 | 7.2 | 19.7 | 26.6 | 24.6 | 17.4 | 9.0 | 6.4 | 4.7 | 3.2 |
+| Interest to lenders | 0 | 7.2 | 21.1 | 29.6 | 27.0 | 18.9 | 9.7 | 6.9 | 5.2 | 3.5 |
 | Jubilee Agency | 0.8 | 1.2 | 1.2 | 1.2 | 1.2 | 0.6 | 0 | 0 | 0 | 0 |
-| **Running costs, inside the ceiling** | **0.8** | **8.4** | **20.9** | **27.8** | **25.8** | **18.0** | **9.0** | **6.4** | **4.7** | **3.2** |
-| Payments to people aged 66 and over | 0 | 21.0 | 41.9 | 42.0 | 42.3 | 42.6 | 43.0 | 42.9 | 42.3 | 41.8 |
-| Payments to landlords | 0 | 0 | 14.1 | 38.6 | 42.0 | 41.8 | 41.6 | 41.4 | 41.2 | 41.0 |
-| Bonds used to buy homes | 0 | 0 | 6.5 | 28.5 | 28.5 | 28.5 | 28.5 | 28.5 | 28.5 | 28.5 |
-| Money paid into the SWF to invest | 0 | 0 | 0 | 0 | 37.1 | 74.2 | 74.2 | 74.2 | 74.2 | 74.2 |
-| **Bond repayments, outside the ceiling** | **0** | **21.0** | **62.5** | **109.1** | **149.9** | **187.1** | **187.3** | **187.0** | **186.2** | **185.5** |
-| **Everything together** | **0.8** | **29.4** | **83.4** | **136.9** | **175.7** | **205.1** | **196.3** | **193.4** | **190.9** | **188.7** |
+| **Running costs, inside the ceiling** | **0.8** | **8.4** | **22.3** | **30.8** | **28.2** | **19.5** | **9.7** | **6.9** | **5.2** | **3.5** |
+| Payments to people aged 66 and over | 0 | 19.7 | 39.2 | 39.0 | 39.0 | 39.1 | 39.2 | 38.9 | 38.3 | 37.7 |
+| Payments to landlords | 0 | 0 | 13.1 | 35.8 | 38.9 | 38.7 | 38.5 | 38.3 | 38.1 | 38.0 |
+| Bonds used to buy homes | 0 | 0 | 6.5 | 18.5 | 18.5 | 18.5 | 18.5 | 18.5 | 18.5 | 18.5 |
+| Building social homes | 0 | 0 | 1.1 | 9.2 | 18.3 | 26.4 | 27.5 | 27.5 | 27.5 | 27.5 |
+| Money paid into the SWF to invest | 0 | 0 | 0 | 0 | 32.6 | 65.2 | 65.2 | 65.2 | 65.2 | 65.2 |
+| **Bond repayments, outside the ceiling** | **0** | **19.7** | **59.9** | **102.5** | **147.4** | **187.9** | **188.9** | **188.5** | **187.7** | **186.9** |
+| **Everything together** | **0.8** | **28.1** | **82.2** | **133.2** | **175.5** | **207.4** | **198.7** | **195.4** | **192.9** | **190.4** |
 
-These are the middle of each range. They assume that half of people aged 50 to 60 keep the bond, that money is paid into the SWF evenly over 25 years from month 54, though the Fiscal Council can slow it, that homes join Rent-to-Buy evenly over months 25 to 42, and that landlords are paid over 12 years on average. Payments to landlords include the extra 0.5%, up to about £2bn a year, which is strictly interest. The Agency's Year 1 figure is for its computer systems, and Year 6 is for closing it down.
+These are the middle of each range. They assume that half of people aged 50 to 60 keep the bond, that money is paid into the SWF evenly over 25 years from month 54, though the Fiscal Council can slow it, that homes join Rent-to-Buy evenly over months 25 to 42, that companies hold 15% of tenancies and are paid over 25 years, that other landlords are paid over 12 years on average, and that building social homes reaches 100,000 a year by month 66. It then carries on until about Year 18. Payments to landlords include the extra 0.5%, up to about £2bn a year, which is strictly interest. The Agency's Year 1 figure is for its computer systems, and Year 6 is for closing it down.
 
-**Bonds used to buy homes.** The state pays cash when a bond is used for a mortgage deposit (£12–32bn a year) or to buy a home from someone selling into Rent-to-Buy (roughly £2–11bn a year). The table uses the middle of each and assumes it goes on for 15 years. It uses up the same bonds sooner, so less is left to pay into the SWF.
+**Bonds used to buy homes.** The state pays cash when a bond is used for a mortgage deposit (£12–32bn a year) or to buy a home from someone selling into Rent-to-Buy (roughly £2–11bn a year). The table uses the low end for deposits, because most renters will have used their bond on the home they rent, and the middle for sellers. It assumes this goes on for 15 years. It uses up the same bonds sooner, so less is left to pay into the SWF.
 
 **What is behind these figures.**
 
-- **Inflation rise on Jubilee Bonds.** The bonds rise with inflation only, so they cost nothing above inflation. Official accounts would still record the rise as debt interest: about £78bn a year on £3.9 trillion at 2% inflation. Each percentage point paid above inflation would add about £39bn a year.
-- **Monthly payments from 66.** About £38–46bn a year at first, for about 13m people aged 66 and over. The average bond at that age is £75,000 to £89,000. Few older people owe much, so the main question is how many use the bond to buy the home they rent. The yearly cost is about £42–43bn from Year 3 to Year 10, then falls slowly, because most people who turn 66 later are paid from what the SWF has invested, not from the bond. After 25 years it is about £36bn a year, in today's money, if half of people aged 50 to 60 keep the bond.
-- **Money paid into the SWF to invest.** About £74bn a year on average, if about £1.9tn is swapped over 25 years. This covers people under 61 when the bonds are credited, and children, less the bonds they use to buy homes and those kept by half of people aged 50 to 60. It would be £86bn if nobody aged 50 to 60 kept the bond, and £62bn if they all did. It is new money for the SWF to invest, at a pace set by inflation. It pays off bonds, so it is counted with the bond repayments.
-- **Passing on the full amount.** This adds nothing to the yearly cost at first. Compared with passing on half, it adds about £180–215bn for today's pensioners, spread over decades. This assumes one in ten people has nobody to leave it to. For younger people it costs the state nothing extra, because the money has already been paid into the fund.
-- **Interest on Jubilee money held by lenders.** Paying in four stages cuts this cost, because lenders receive the money later. It comes to about £71bn in total if every lender had 5 years, and £181bn if every lender had 10, with Bank Rate at 4%. Building societies and the banks they own hold 29% of UK mortgages. At that share it is about £103bn, or £10bn a year averaged over the decade. Repaying landlords' lenders, about £0.2tn, adds roughly £13–26bn over the decade. That takes the total to about £12–13bn a year.
+- **Inflation rise on Jubilee Bonds.** The bonds rise with inflation only, so they cost nothing above inflation. Official accounts would still record the rise as debt interest: about £67bn a year on £3.35 trillion at 2% inflation. Each percentage point paid above inflation would add about £34bn a year.
+- **Monthly payments from 66.** About £38–40bn a year at first, for about 13m people aged 66 and over. The average bond at that age is £75,000 to £79,000. Few older people owe much, so the main question is how many use the bond to buy the home they rent. The yearly cost is about £38–39bn from Year 3 to Year 10, then falls slowly, because most people who turn 66 later are paid from what the SWF has invested, not from the bond. After 25 years it is about £32bn a year, in today's money, if half of people aged 50 to 60 keep the bond.
+- **Money paid into the SWF to invest.** About £65bn a year on average, if about £1.6tn is swapped over 25 years. This covers people under 61 when the bonds are credited, and children, less the bonds they use to buy homes and those kept by half of people aged 50 to 60. It would be £75bn if nobody aged 50 to 60 kept the bond, and £55bn if they all did. It is new money for the SWF to invest, at a pace set by inflation. It pays off bonds, so it is counted with the bond repayments.
+- **Passing on the full amount.** This adds nothing to the yearly cost at first. Compared with passing on half, it adds about £180–190bn for today's pensioners, spread over decades. This assumes one in ten people has nobody to leave it to. For younger people it costs the state nothing extra, because the money has already been paid into the fund.
+- **Interest on Jubilee money held by lenders.** Paying in four stages cuts this cost, because lenders receive the money later. It comes to about £71bn in total if every lender had 5 years, and £181bn if every lender had 10, with Bank Rate at 4%. Building societies and the banks they own hold 29% of UK mortgages. At that share it is about £103bn, or £10bn a year averaged over the decade. Repaying the lenders of private landlords, about £0.2tn, and of housing associations, about £0.1tn, adds roughly £21–41bn over the decade. That takes the total to about £12–14bn a year. Councils mostly owe their housing debt to the government, so it earns no interest here.
 - **The extra 0.5% on landlords' bonds.** About £2–3bn in the first year, falling as they are paid off.
 - **Inflation rise on money waiting to pay debts.** About £30bn over the four years, at 2% inflation.
 - **What borrowers pay while they wait.** They go on paying interest on debts not yet cleared, about £43bn on mortgages over the four years, at the average rate of 4.04%, and about £30bn on car finance and loans, at 9.85%. Clearing loans in thirds adds about £20bn to this. The inflation rise on their bond covers part of it. This is a cost to households, not to the government.
@@ -385,7 +390,7 @@ In £ million, at 2026-27 prices. A minus in the last row means the policy raise
 - **Housing market:** households freed from mortgages could bid up house prices. Rent-to-Buy fixes prices inside the scheme. Without other limits, prices outside the scheme could end up 8–25% higher than they would have been, with a middle estimate of 16%. This applies published estimates of how prices respond to income (up to 2.5% for each 1%) to the extra spending power. Cancelling the middle estimate by building alone would take over 3 million extra homes. That does not count bonds turned into cash to buy homes, which add about 4 points. With our three measures, we estimate a rise of 8–16%. Rent-to-Buy and new homes bring that to about 5–13%, and lower in later years. See "House prices" below, and "What has to be in place first" in the detailed design.
 - **Banks and building societies:** lenders swap mortgages earning interest for money at the Bank of England. Their income falls, and the sector shrinks. The tapered rate gives them time to adjust.
 - **Lenders' hedging costs:** lenders fund fixed-rate mortgages with contracts that cost money to cancel early. The Clean Settlement Rule leaves those costs with the lenders.
-- **Investment:** about £1.9 trillion of pension savings, moving into the SWF over about 25 years from month 54, gives it a large pool of long-term money for British production.
+- **Investment:** about £1.6 trillion of pension savings, moving into the SWF over about 25 years from month 54, gives it a large pool of long-term money for British production.
 - **Public finances:** a one-off £5.7 trillion and new running costs, set out above.
 
 #### Money and prices
@@ -394,26 +399,27 @@ In £ million, at 2026-27 prices. A minus in the last row means the policy raise
 
 **Jubilee Bonds stop pension pots flooding the economy.** Because pots are credited with bonds that cannot be sold, the SWF does not have to buy trillions of pounds of assets at once. Locking the money away delays the pressure on prices. It does not remove it: each year's payments are new spending, and must fit what the economy can produce that year.
 
-**The pressure on prices comes from six places.**
+**The pressure on prices comes from seven places.**
 
 1. **Repayments falling.** Repayments on the debts cleared come to about £120–160bn a year. They fall in four fairly even steps: about £35–50bn is freed after the first payment, £70–90bn after the second, £95–130bn after the third and the full amount after the fourth.
-2. **Monthly payments from 66.** About £38–46bn a year at first.
-3. **Payments to landlords.** Once their lenders are repaid, about £420–530bn is owed to landlords, before tax. Released over 10 to 25 years, that is about £35–50bn a year at first. It is less if landlords choose to add the bond to their pension. Tenants whose debt is cleared also stop making payments, which adds to spending.
+2. **Monthly payments from 66.** About £38–40bn a year at first.
+3. **Payments to landlords.** Once their lenders are repaid, about £420–530bn is owed to landlords, before tax. Released over 10 to 25 years, that is about £32–46bn a year at first. It is less if landlords choose to add the bond to their pension. Tenants whose debt is cleared also stop making payments, which adds to spending.
 4. **Mortgage deposits.** Jubilee Bonds used for deposits reach sellers as cash and could add to demand for homes. About 385,000 people a year buy a first home, with an average deposit of £64,000, so this could reach £12–32bn a year. Funding open mortgages with bonds, the 90% limit and slower growth in money from mortgages limit the effect.
-5. **SWF investment.** Swapping bonds for cash gives the SWF about £74bn a year to invest, over 2% of GDP. It adds to demand for builders, machines and materials. It starts after the last debt payment, in month 54, which moves about £220bn of spending out of Years 2 to 5. This is the part the Fiscal Council can slow.
+5. **SWF investment.** Swapping bonds for cash gives the SWF about £65bn a year to invest, about 2% of GDP. It adds to demand for builders, machines and materials. It starts after the last debt payment, in month 54, which moves about £195bn of spending out of Years 2 to 5. This is the part the Fiscal Council can slow.
 6. **Cash for homeowners who sell into Rent-to-Buy.** If the buyer pays partly with a Jubilee Bond, the seller gets that part in cash to spend on their next home. This could reach roughly £2–11bn a year. It assumes 35,000–90,000 homes a year, one or two buyers with a bond of about £62,000 each, and that every seller buys again. It goes straight into the housing market.
+7. **Building social homes.** About £25–30bn a year once it reaches full speed. It competes with the SWF for the same builders and materials, but it adds homes, which holds house prices down.
 
 **The length of the payments is the main lever for pensioners' spending.** Money given to people who can spend it in their lifetime will be spent. It cannot be made unspendable, only slowed, steered into savings, or balanced by tax.
 
 | Paid over | Each person a year (£85,000 bond) | Total a year at first |
 |---|---|---|
-| 5 years | £17,000 | about £220bn |
-| 10 years | £8,500 | about £110bn |
-| 20 years | £4,250 | about £55bn |
-| **25 years (chosen)** | **£3,400** | **about £44bn** |
-| 30 years | £2,830 | about £37bn |
+| 5 years | £17,000 | about £195bn |
+| 10 years | £8,500 | about £98bn |
+| 20 years | £4,250 | about £49bn |
+| **25 years (chosen)** | **£3,400** | **about £39bn** |
+| 30 years | £2,830 | about £33bn |
 
-Together, the first two pressures add about £75–95bn of spending power in the first year, rising to about £160–205bn a year from the fourth, or 5–7% of GDP. Landlords' payments come on top. That is more than Purple's whole planned deficit. Staging the payments gives the country four years to prepare. It does not make the final amount smaller. The Fiscal Council should count Jubilee payments as planned spending, and the Inflation Brake should be set up with them in mind.
+Together, the first two pressures add about £75–90bn of spending power in the first year, rising to about £160–200bn a year from the fourth, or 5–7% of GDP. Landlords' payments and building social homes come on top. That is more than Purple's whole planned deficit. Staging the payments gives the country four years to prepare. It does not make the final amount smaller. The Fiscal Council should count Jubilee payments as planned spending, and the Inflation Brake should be set up with them in mind.
 
 #### How the markets might react
 
@@ -421,12 +427,12 @@ Together, the first two pressures add about £75–95bn of spending power in the
 
 We cannot promise how they will react, because no country has done this before. Four things lower the risk:
 
-- **It builds up slowly.** The total cost is about £29bn in Year 2 and peaks at about £205bn in Year 6.
+- **It builds up slowly.** The total cost is about £28bn in Year 2 and peaks at about £207bn in Year 6.
 - **Investing waits until the debts are cleared,** so the two do not land together.
 - **The Fiscal Council can slow the investing** if prices rise too fast, without waiting for ministers.
 - **Nothing is hidden.** The totals are always published with and without the bond repayments.
 
-**What we can measure.** If Bank Rate were one point higher than the 4% we assume, interest to lenders would cost about £30bn more over ten years. If inflation were one point higher, the bonds would rise by about £39bn more a year. We have not modelled what a loss of confidence would add to the cost of the government's other borrowing.
+**What we can measure.** If Bank Rate were one point higher than the 4% we assume, interest to lenders would cost about £32bn more over ten years. If inflation were one point higher, the bonds would rise by about £34bn more a year. We have not modelled what a loss of confidence would add to the cost of the government's other borrowing.
 
 #### House prices
 
@@ -521,13 +527,13 @@ Disputes about rent would go to the tribunal or court that handles them in each 
 - **How far house prices will rise.** We estimate 8–16% with our three measures. No country has done this before, so how much of the rise a borrowing limit can stop is our own assumption.
 - **How much of the freed money people will spend.** This decides how much pressure there is on prices, and whether a payment has to be delayed.
 - **How many people will use their bond to buy a home.** Our estimate for deposits alone runs from £12bn to £32bn a year.
-- **How many people aged 50 to 60 will keep the bond.** We assume half. The amount paid into the SWF would be £62bn a year if they all did, and £86bn if none did.
+- **How many people aged 50 to 60 will keep the bond.** We assume half. The amount paid into the SWF would be £55bn a year if they all did, and £75bn if none did.
 - **How much is owed on second homes.** There is no official figure. We estimate £10–35bn.
 - **What the Jubilee Agency's computer systems will cost.** Our range comes from other government projects, and the bigger of the two went five times over its first budget.
 - **How fast new homes can be built.** Our figures assume 400,000 a year, reached over five years. In England, the number has fallen for four years in a row.
 - **How the markets will react.** We can say what higher interest rates or inflation would cost. We cannot say how likely they are.
 - **Whether Rent-to-Buy will run in every nation.** Housing is devolved, so Scotland, Wales and Northern Ireland each decide. If one says no, tenants there keep their money in their bond. Our costs assume they all take part.
-- **What including social housing will cost each year.** Council and housing association homes are now in Rent-to-Buy, but our figures cover private rented homes only. The £5.7 trillion total does not change, but more of it would be paid out early.
+- **What social homes are worth, and how fast new ones can be built.** We assume an average value of £190,000 to £260,000, and 100,000 new social homes a year by month 66. Housing associations delivered 54,000 in 2025.
 
 ## Sources
 
@@ -565,6 +571,8 @@ Disputes about rent would go to the tribunal or court that handles them in each 
 - GOV.UK Ethnicity facts and figures, renting from a private landlord, 2021 to 2023: https://www.ethnicity-facts-figures.service.gov.uk/housing/owning-and-renting/renting-from-a-private-landlord/latest
 - StepChange, response to *Pathways to Work* (YouGov polling): https://www.stepchange.org/Portals/0/23/policy/consultation-responses/stepchange-consultation-response-pathways-to-work.pdf
 - Masri, *Impact of religion on mortgage debt and homeownership in the UK* (working paper): https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7727484
+- English Private Landlord Survey 2024 (companies hold 15% of tenancies), via Propertymark: https://www.propertymark.co.uk/resource/national-survey-data-reveals-shift-in-landlord-business-models.html
+- Social housing sources are listed in the Rent-to-Buy policy
 - Hansard, 28 May 1970, school leavers entering higher education: https://api.parliament.uk/historic-hansard/written-answers/1970/may/28/school-leavers-higher-education
 - Scotland Act 1998, Schedule 5 (what Westminster decides for Scotland): https://www.legislation.gov.uk/ukpga/1998/46/schedule/5
 - Government of Wales Act 2006, Schedule 7A (what Westminster decides for Wales): https://www.legislation.gov.uk/ukpga/2006/32/schedule/7A

@@ -64,7 +64,7 @@ About £5.7 trillion in total, nearly twice the size of the economy. It is not a
 - **About £1.1 to £1.2 trillion pays off people's own debts,** over four years. The government creates this money and pays it to lenders, and the loans are cancelled.
 - **The rest is mostly bonds, paid out over decades.** They become pensions, or pay for the homes of people in Rent-to-Buy.
 
-Running costs are highest in Year 4, at about £28 billion. Most of that is interest to banks and building societies, which falls each year after that. Paying out the bonds costs more: about £187 billion a year from Year 6. We show it separately in the Budget, and always publish the total with and without it.
+Running costs are highest in Year 4, at about £31 billion. Most of that is interest to banks and building societies, which falls each year after that. Paying out the bonds costs more: about £188 billion a year from Year 6. We show it separately in the Budget, and always publish the total with and without it.
 
 On the usual measure, public debt would nearly triple. Much of it would be bonds in people's own pension pots.
 
