@@ -811,7 +811,12 @@ parts:
 
           (6) The Jubilee Agency must make each payment by whichever route in section 5 clears more of the debt for each pound of the person's allocation.
 
-          (7) This section does not apply to a loan used to buy a different home.
+          (7) This section also applies if a person moves house and, as part of the same move, the old mortgage is paid off and an open mortgage is used to buy the new home. For this purpose—
+
+          - (a) the old mortgage must meet the conditions in subsection (1)(a) and (b);
+          - (b) each home must be the person's only or main home when they own it;
+          - (c) the amount in subsection (3)(b) is the amount of the open mortgage, up to what was owed on the old mortgage when it was paid off, less every amount by which the Jubilee Agency has reduced the open mortgage; and
+          - (d) Treasury regulations may say when a sale and a purchase count as part of the same move.
   - title: "General"
     clauses:
       - title: "Paying for regulation"
@@ -1126,7 +1131,7 @@ schedules:
       2. In the Regulated Covered Bonds Regulations 2008, after regulation 1 insert—
 
       > 1A. These Regulations do not apply to a bond issued under a licence within the meaning of the Open Mortgages Act [year].
-policies: ["debt-jubilee", "mortgages"]
+policies: ["mortgages"]
 status: "complete"
 ---
 
@@ -1196,7 +1201,7 @@ status: "complete"
 
 26. Clauses 44 to 46 allow a second stage: mortgages for small businesses on premises they use themselves. It has its own bonds and its own cushion, and cannot start until the regulators certify that home lending is sound.
 
-27. Clause 47 lets people move what is left of an old mortgage into an open mortgage, with no early repayment charge, once the Debt Jubilee has made its last payment towards it. Clause 48 protects people who switch before then. The Jubilee pays in four yearly stages, and the stages still to come move with the person to the new mortgage. Suppose someone owed £150,000 on election day. Two Jubilee payments of £25,000 and their own repayments cut that to £95,000, and then they switched. If they owe £93,000 when the third payment is made, £93,000 counts. The payment clears £25,000 of it, and what is left counts for the fourth, up to the limit of their allocation. They leave their old mortgage under its existing terms, including any early repayment charge.
+27. Clause 47 lets people move what is left of an old mortgage into an open mortgage, with no early repayment charge, once the Debt Jubilee has made its last payment towards it. Clause 48 protects people who switch before then. The Jubilee pays in four yearly stages, and the stages still to come move with the person to the new mortgage. Suppose someone owed £150,000 on election day. Two Jubilee payments of £25,000 and their own repayments cut that to £95,000, and then they switched. If they owe £93,000 when the third payment is made, £93,000 counts. The payment clears £25,000 of it, and what is left counts for the fourth, up to the limit of their allocation. They leave their old mortgage under its existing terms, including any early repayment charge. The same protection applies to someone who sells their home and buys another as part of the same move, up to what was left on the old mortgage.
 
 28. Clause 58 brings in the fee rules six months after the Act is passed. Open mortgages start on one day for all lenders, once the mutual is ready, so that banks do not get a head start over building societies. Clause 59 raises the main cash amounts in the Bill with inflation every April, so that Parliament does not have to keep amending them.
 
@@ -1229,6 +1234,7 @@ The Treasury makes the regulations. "Affirmative" means both Houses must approve
 - **Clause 25(5):** the 1% first loss. Affirmative.
 - **Clause 31:** the meaning of "Renewal Area". Negative.
 - **Clause 33:** collecting payments for membership shares from pay and benefits. Affirmative.
+- **Clause 48:** when a sale and a purchase count as part of the same move. Negative.
 - **Clause 50:** fitting the Act to property law in Scotland and Northern Ireland, with the consent of their governments. Affirmative.
 - **Clause 55:** other amendments in consequence of the Act. Affirmative if they change an Act, otherwise negative.
 - **Clause 58:** the start day, and the start of business lending. No procedure.
