@@ -1,0 +1,29 @@
+# Written by purple_admin. Change this page there (Settings, How we pay for it), not here: the next update replaces this file.
+# Each section is a tick on policies in purple_admin. policy is the last part of a policy's address. A title is only used until that policy has a page.
+menu: "How we pay for it"
+title: "How we pay for it"
+lede: "What we tax, what we invest in, and how we keep prices steady while we do it."
+intro: "The UK government creates the pounds it spends, so it can’t run out of them the way a family can. The real limit is what the country can make and do. If spending outruns that, prices rise.\n\nTax takes pounds back out of the economy, so that spending doesn’t push up prices. It also decides who carries the load."
+explain: "Read the full explanation"
+sections:
+  - key: "tax"
+    label: "Tax"
+    heading: "Who carries the load"
+    text: "Today the load falls mostly on people who work. We move it onto wealth that is taken out of the economy without making anything."
+    items:
+      - { policy: "income-tax" }
+      - { policy: "inheritance" }
+      - { policy: "wealth" }
+  - key: "investment"
+    label: "Investment"
+    heading: "What we invest in"
+    text: "This is spending, not a way of raising money. We spend first on what lets Britain make more, because that does the least to push up prices."
+    items:
+      - { policy: "research-development" }
+  - key: "debt"
+    label: "Money and debt"
+    heading: "Clearing debt, building savings"
+    text: "How we clear private debt, build up savings in everyone’s name, and act if prices rise too fast."
+    items:
+      - { policy: "debt-jubilee" }
+budget: { heading: "The first Budget", text: "What each measure costs, what it raises, and the net effect." }

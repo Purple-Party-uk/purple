@@ -1,0 +1,34 @@
+---
+layout: default
+nav: pay
+funding: true
+summary: "What we tax, what we invest in, and how we keep prices steady while we do it."
+---
+{% comment %}
+  Everything here comes from _data/funding.yml, which purple_admin writes (Settings, How we pay for it).
+  A policy is a link once it has a page. Until then it is listed as "to come", if purple_admin sent its title.
+  The Budget comes from _data/budget.yml. The long explanation is _policies/money/how-we-pay-for-it.md.
+{% endcomment %}
+{% assign F = site.data.funding %}{% assign explained = site.policies | where: "key", "how-we-pay-for-it" | first %}{% include fy-ready.html %}
+<div class="page-head{% if explained.image %} has-image{% endif %}">{% if explained.image %}<div class="ph-media" style="background-image:url('{{ explained.image | relative_url }}')" role="img" aria-label="{{ explained.image_alt | escape }}"></div>{% endif %}<div class="wrap">
+  <h1>{{ F.title | escape }}</h1>
+  {% if F.lede %}<p class="lede">{{ F.lede | escape }}</p>{% endif %}
+</div></div>
+<nav class="stage-nav pay-nav" aria-label="On this page"><div class="wrap">
+  {% for s in F.sections %}<a href="#{{ s.key }}"><b>{{ s.label | escape }}</b><span>{{ s.heading | escape }}</span></a>{% endfor %}{% if F.budget %}<a href="#budget"><b>Budget</b><span>{{ F.budget.heading | escape }}</span></a>{% endif %}
+</div></nav>
+{% if F.intro or explained %}<section class="sec pay-intro"><div class="wrap">
+  <div class="sec-head">{% if F.intro %}{% include home-text.html text=F.intro class="sec-lede" %}{% endif %}</div>
+  {% if explained and F.explain %}<a class="btn violet" href="{{ explained.url | relative_url }}">{{ F.explain | escape }}</a>{% endif %}
+</div></section>{% endif %}
+{% for s in F.sections %}{% assign soon = "" | split: "" %}{% assign n = 0 %}
+<section class="sec pay-part" id="{{ s.key }}"><div class="wrap">
+  <div><h2>{{ s.heading | escape }}</h2>{% if s.text %}{% include home-text.html text=s.text class="pay-text" %}{% endif %}</div>
+  <div>{% capture live %}{% for i in s.items %}{% assign p = site.policies | where: "key", i.policy | first %}{% if p %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a><span>{{ p.summary }}</span></li>{% elsif i.title %}{% assign soon = soon | push: i.title %}{% endif %}{% endfor %}{% endcapture %}
+    {% if live contains "<li>" %}<ul class="pay-policies">{{ live }}</ul>{% endif %}
+    {% if soon.size > 0 %}<div class="pay-soon"><h3>To come</h3><ul>{% for t in soon %}<li>{{ t | escape }}</li>{% endfor %}</ul></div>{% elsif live contains "<li>" %}{% else %}<p class="muted">Policies here are being published.</p>{% endif %}</div>
+</div></section>{% endfor %}
+{% if F.budget %}<section class="sec tint" id="budget"><div class="wrap">
+  <div class="sec-head"><h2>{{ F.budget.heading | escape }}</h2>{% if F.budget.text %}{% include home-text.html text=F.budget.text class="sec-lede" %}{% endif %}</div>
+  {% if budget_ready %}{% include scorecard.html %}{% else %}<p class="developing">It is being prepared, and will be published here.</p>{% endif %}
+</div></section>{% endif %}

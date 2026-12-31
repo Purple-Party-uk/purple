@@ -1,0 +1,19 @@
+---
+layout: page-head
+nav: plan
+title: The King’s Speech
+heading: "Our first King’s Speech"
+parent_title: "The Plan"
+parent_url: /plan/
+lede: "The programme we would set out for the first session of Parliament."
+---
+<section class="sec"><div class="wrap">
+  <article class="body speech">
+    {% comment %} Written by purple_admin (_data/kings_speech.yml). The first mention of a published bill in each paragraph becomes a link. {% endcomment %}
+    {% for p in site.data.kings_speech.paragraphs %}{% if p.heading %}<h2>{{ p.heading | escape }}</h2>
+    {% else %}{% assign line = p.text | escape %}{% for b in site.bills %}{% assign name = b.title | escape %}{% if line contains name %}{% capture to %}<a href="{{ b.url | relative_url }}">{{ name }}</a>{% endcapture %}{% assign line = line | replace_first: name, to %}{% endif %}{% endfor %}<p>{{ line }}</p>
+    {% endif %}{% else %}<p>Our first King’s Speech is being prepared. You can <a href="{{ '/bills/' | relative_url }}">read the bills published so far</a>.</p>
+    {% endfor %}
+  </article>
+  {% if site.data.kings_speech.paragraphs.size > 0 %}<p class="fy-links"><a href="{{ '/bills/' | relative_url }}">Read the bills</a></p>{% endif %}
+</div></section>

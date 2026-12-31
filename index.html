@@ -109,7 +109,6 @@ title: Purple
 </div></section>
 
 {% when 'firstyear' %}
-{% assign fy_bills = site.bills | where_exp: "b", "b.first_year != false" %}
 {% include fy-ready.html %}
 {% assign fy_text = s.text %}{% if speech_ready and budget_ready and s.text_ready %}{% assign fy_text = s.text_ready %}{% endif %}
 <section class="sec{% if s.tint %} tint{% endif %}" id="first-year"><div class="wrap">
@@ -119,9 +118,9 @@ title: Purple
     {% if fy_text %}{% include home-text.html text=fy_text class="sec-lede" %}{% endif %}
   </div>
   <div class="fy-grid">
-    <a class="fy reveal" href="{{ '/first-year/kings-speech/' | relative_url }}"><span class="fy-k">01</span><h3>{{ s.items[0].title | escape }}</h3><p>{{ s.items[0].text | escape }}</p><span class="fy-go">{% if speech_ready %}Read the speech{% else %}Being prepared{% endif %}</span></a>
-    <a class="fy reveal" href="{{ '/first-year/budget/' | relative_url }}"><span class="fy-k">02</span><h3>{{ s.items[1].title | escape }}</h3><p>{{ s.items[1].text | escape }}</p><span class="fy-go">{% if budget_ready %}See the Budget{% else %}Being prepared{% endif %}</span></a>
-    <a class="fy reveal" href="{{ '/first-year/bills/' | relative_url }}"><span class="fy-k">03</span><h3>{{ s.items[2].title | escape }}</h3><p>{% include fy-count.html %} {{ s.items[2].text | escape }}</p><span class="fy-go">Browse the Bills</span></a>
+    <a class="fy reveal" href="{{ '/kings-speech/' | relative_url }}"><span class="fy-k">01</span><h3>{{ s.items[0].title | escape }}</h3><p>{{ s.items[0].text | escape }}</p><span class="fy-go">{% if speech_ready %}Read the speech{% else %}Being prepared{% endif %}</span></a>
+    <a class="fy reveal" href="{{ '/how-we-pay-for-it/#budget' | relative_url }}"><span class="fy-k">02</span><h3>{{ s.items[1].title | escape }}</h3><p>{{ s.items[1].text | escape }}</p><span class="fy-go">{% if budget_ready %}See the Budget{% else %}Being prepared{% endif %}</span></a>
+    <a class="fy reveal" href="{{ '/bills/' | relative_url }}"><span class="fy-k">03</span><h3>{{ s.items[2].title | escape }}</h3><p>{{ s.items[2].text | escape }}</p><span class="fy-go">Browse the Bills</span></a>
   </div>
 </div></section>
 

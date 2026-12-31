@@ -16,6 +16,7 @@ lede2: "Every policy comes with our best estimate of what it costs. We don’t h
 </div></section>
 <section class="block"><div class="wrap">
   <div class="block-head"><div><h2>Policy areas</h2></div></div>
+  <p class="fy-links across"><span>Across every area:</span>{% for s in site.data.funding.sections %}<a href="{{ '/how-we-pay-for-it/' | relative_url }}#{{ s.key }}">{{ s.label | escape }}</a>{% endfor %}<a href="{{ '/bills/' | relative_url }}">Bills</a></p>
   <div class="themes">
   {% assign themes = site.themes | sort: "order" %}
   {% for t in themes %}{% assign list = site.policies | where: "theme", t.key | sort: "order" %}

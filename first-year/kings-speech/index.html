@@ -1,30 +1,10 @@
 ---
-layout: page-head
-nav: first-year
-title: The King’s Speech
-heading: "Our first King’s Speech"
-parent_title: "Our first year"
-parent_url: /first-year/
-lede: "The programme we would set out for the first session of Parliament."
+layout: null
+sitemap: false
 ---
-{% assign fy_bills = site.bills | where_exp: "b", "b.first_year != false" %}
-<section class="sec"><div class="wrap">
-  <article class="body speech">
-    {% comment %} Written by purple_admin (_data/kings_speech.yml). The first mention of a published bill in each paragraph becomes a link. {% endcomment %}
-    {% for p in site.data.kings_speech.paragraphs %}{% if p.heading %}<h2>{{ p.heading | escape }}</h2>
-    {% else %}{% assign line = p.text | escape %}{% for b in site.bills %}{% assign name = b.title | escape %}{% if line contains name %}{% capture to %}<a href="{{ b.url | relative_url }}">{{ name }}</a>{% endcapture %}{% assign line = line | replace_first: name, to %}{% endif %}{% endfor %}<p>{{ line }}</p>
-    {% endif %}{% else %}<p>Our first King’s Speech is being prepared. {% if fy_bills.size > 0 %}The bills published so far are below.{% endif %}</p>
-    {% endfor %}
-  </article>
-</div></section>
-{% if fy_bills.size > 0 %}<section class="sec tint" id="bills"><div class="wrap">
-  <div class="sec-head split"><div><p class="kicker">Our first session</p><h2>The Bills</h2></div><a class="plink" href="{{ '/first-year/bills/' | relative_url }}">Filter and search all the Bills</a></div>
-  <div class="table-scroll"><table class="ptable">
-    <thead><tr><th scope="col">Bill</th><th scope="col">What it does</th><th scope="col">Policy</th><th scope="col">Status</th></tr></thead>
-    <tbody>{% for b in fy_bills %}{% include status-of.html doc=b %}
-      <tr><td><a href="{{ b.url | relative_url }}"><strong>{{ b.title }}</strong></a></td><td>{{ b.summary }}</td>
-        <td>{% for pid in b.policies %}{% assign p = site.policies | where: "key", pid | first %}{% if p %}<a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% unless forloop.last %}<br>{% endunless %}{% endif %}{% endfor %}</td>
-        <td>{% include badge.html key=st_key label=st_label %}</td></tr>
-    {% endfor %}</tbody>
-  </table></div>
-</div></section>{% endif %}
+{% comment %} Old address. Redirects to where this is now. {% endcomment %}<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><title>The King’s Speech | Purple</title>
+<link rel="canonical" href="{{ '/kings-speech/' | relative_url }}">
+<meta http-equiv="refresh" content="0; url={{ '/kings-speech/' | relative_url }}">
+<meta name="robots" content="noindex"></head>
+<body><p>This page has moved: <a href="{{ '/kings-speech/' | relative_url }}">The King’s Speech</a>.</p></body></html>

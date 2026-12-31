@@ -1,18 +1,14 @@
 ---
 key: how-we-pay-for-it
-# Not a policy card: this is its own page, linked from the home page, Plan, Budget and footer.
+# Not a policy card: this is the long explanation, linked from How we pay for it.
 # No theme, so it does not appear in the Money & Security list.
 layout: explainer
-permalink: /how-we-pay-for-it/
-nav: plan
-title: "How we pay for it"
+permalink: /how-we-pay-for-it/explained/
+nav: pay
+title: "How government money works"
 summary: "A government is not a household. The limit on what Britain can afford is people, skills, materials and energy, not pounds. Here is how we spend, how we keep prices steady, and why you shouldn't lose sleep over the deficit."
 bills: []
 flagship: false
-# The policies that put this into practice, shown at the end of the page.
-related: [income-tax, wealth, property-tax, vat, inheritance]
-# Policies not yet on the site, shown as "to come".
-related_tbc: ["Fiscal Council and Inflation Brake Rule (replacing the OBR)", "Business Value Tax", "Land value tax"]
 image: /assets/img/how-we-pay-for-it.jpg
 image_alt: "A pile of Bank of England and Royal Bank of Scotland £5 and £10 notes"
 video: mqSBiLfcNS4

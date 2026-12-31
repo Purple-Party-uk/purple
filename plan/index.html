@@ -48,7 +48,7 @@ lede: "What changes, and when. Each step pays for the next."
         <ul class="plan-links">{{ short_list }}</ul>{% if total > shown %}<p class="more-below">And {{ total | minus: shown }} more, in the detail below.</p>{% endif %}</div>{% endif %}
     </div>
     {% if s.steps.size == 0 and has_rows == false %}<p class="none-yet">Policies for this stage are being published.</p>{% endif %}
-    {% if s.id == "year1" %}<p class="fy-links"><span>Our first year in full:</span><a href="{{ '/first-year/kings-speech/' | relative_url }}">King’s Speech</a><a href="{{ '/first-year/budget/' | relative_url }}">Budget</a><a href="{{ '/first-year/bills/' | relative_url }}">Bills</a></p>{% endif %}
+    {% if s.id == "year1" %}{% assign gov = site.pages | where: "layout", "government" | first %}<p class="fy-links"><span>Year 1 in detail:</span><a href="{{ '/kings-speech/' | relative_url }}">King’s Speech</a><a href="{{ '/how-we-pay-for-it/#budget' | relative_url }}">First Budget</a>{% comment %} Only while purple_admin has the page published. {% endcomment %}{% if gov %}<a href="{{ gov.url | relative_url }}">{{ gov.title }}</a>{% endif %}</p>{% endif %}
     {% if has_rows %}<details class="detail">
       <summary>See the detail <span>{% if show_cost %}When, cost and what{% else %}When, and what{% endif %} has to be in place first</span></summary>
       <div class="table-scroll"><table class="ptable">
@@ -64,10 +64,10 @@ lede: "What changes, and when. Each step pays for the next."
 <p class="phases-note">Aims without a policy yet are still being worked out. We add each policy here as we publish it.</p>
 </div></div>
 
-{% assign pay = site.policies | where: "key", "how-we-pay-for-it" | first %}
+{% assign F = site.data.funding %}
 <section class="sec tint" id="pay"><div class="wrap">
-  <div class="sec-head"><p class="kicker">How we pay for it</p><h2>{{ pay.title }}</h2><p class="sec-lede">{{ pay.summary }}</p></div>
-  <a class="btn violet" href="{{ pay.url | relative_url }}">Read how we pay for it</a>
+  <div class="sec-head"><h2>{{ F.title | escape }}</h2>{% if F.lede %}<p class="sec-lede">{{ F.lede | escape }}</p>{% endif %}</div>
+  <a class="btn violet" href="{{ '/how-we-pay-for-it/' | relative_url }}">See the taxes and investments</a>
 </div></section>
 
 {% comment %} Only promises whose test has been written. {% endcomment %}

@@ -9,7 +9,7 @@ nav: policies
 {% if page.image %}{% if page.image contains "://" %}{% assign head_img = page.image %}{% else %}{% assign head_img = page.image | relative_url %}{% endif %}{% endif %}
 <div class="page-head{% if page.image %} has-image{% endif %}">{% if page.image %}<div class="ph-media" style="background-image:url('{{ head_img }}');{% if page.image_position %}background-position:{{ page.image_position }};{% endif %}" role="img" aria-label="{{ page.image_alt | escape }}"></div>{% if page.image_credit %}<p class="ph-credit">{{ page.image_credit }}</p>{% endif %}{% endif %}<div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/policies/' | relative_url }}">Policies</a> / {% if t %}<a href="{{ t.url | relative_url }}">{{ t.name }}</a> / {% endif %}{{ page.title }}</nav>
-  <div class="ph-labels">{% if t %}<span class="tag">{{ t.name }}</span>{% endif %}{% include costing-badge.html doc=page %}{% include when-tag.html doc=page %}</div>
+  <div class="ph-labels">{% if t %}<span class="tag">{{ t.name }}</span>{% endif %}{% include funding-tags.html key=page.key %}{% include costing-badge.html doc=page %}{% include when-tag.html doc=page %}</div>
   <h1>{{ page.title }}</h1>
   <p class="lede">{{ page.summary }}</p>
   {% if page.nations %}<p class="covers">Where it applies: {{ page.nations }}</p>{% endif %}
@@ -35,7 +35,7 @@ nav: policies
       {% if page.costing_note %}<p class="cost-note"><b>Sources and assumptions:</b> {{ page.costing_note }}</p>{% endif %}
       {% for f in fixes %}<p class="cost-note">Corrected on {{ f.date }}: <a href="{{ '/about/#corrections' | relative_url }}">see the log</a>.</p>{% endfor %}
       <p class="cost-note">This is our best estimate, built from published figures. We don’t have access to the Treasury’s models, so some of our numbers will be wrong. If you can show us where, tell us below. Every correction is logged publicly.</p>
-      {% unless page.key == "how-we-pay-for-it" %}{% assign pay = site.policies | where: "key", "how-we-pay-for-it" | first %}<p class="afford-line"><b>Can Britain afford this?</b> Yes. The real limit is people and materials, not money. <a href="{{ pay.url | relative_url }}">How we pay for it</a></p>{% endunless %}
+      <p class="afford-line"><b>Can Britain afford this?</b> Yes. The real limit is people and materials, not money. <a href="{{ '/how-we-pay-for-it/' | relative_url }}">{{ site.data.funding.title | default: "How we pay for it" | escape }}</a></p>
       {{ rest }}
     {% else %}
     {{ page_html }}

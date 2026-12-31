@@ -504,7 +504,7 @@ body.dark-top main{margin-top:-68px;}
 
 @media (max-width:900px){
   .themes{grid-template-columns:repeat(2,1fr);}
-  .doc{grid-template-columns:1fr;gap:32px;}
+  .doc{grid-template-columns:minmax(0,1fr);gap:32px;}
   .side{position:static;}
 }
 @media (max-width:760px){
@@ -1012,7 +1012,7 @@ body.dark-top:not(.scrolled) .menu .donate.active{background:var(--violet);color
 
 /* Full policy papers */
 .body.paper{min-width:0;}
-@media screen and (max-width:640px){.paper table{display:block;overflow-x:auto;}}
+@media screen and (max-width:640px){.paper table,.doc .body table{display:block;overflow-x:auto;}}
 .paper h3{font-size:20px;margin:32px 0 10px;}
 .paper h4{font-size:17.5px;margin:26px 0 8px;font-weight:700;letter-spacing:-0.01em;}
 .paper table.years{display:block;overflow-x:auto;font-size:12.5px;white-space:nowrap;}
@@ -1097,3 +1097,27 @@ body.dark-top:not(.scrolled) .menu .donate.active{background:var(--violet);color
 .road-brief .stage-short{min-height:0;margin:0;}
 @media (max-width:640px){.road-brief{grid-template-columns:1fr 1fr;row-gap:28px;}.road-brief .stage-label{font-size:24px;}}
 .phase-cols:not(.one) .aims li:last-child,.plan-links li:last-child{border-bottom:0;}
+
+/* How we pay for it: a heading beside its policies. The ticks on a policy link here. */
+.pay-nav .wrap{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);}
+@media (max-width:640px){.pay-nav .wrap{grid-auto-columns:max-content;}}
+.pay-intro{padding:64px 0 48px;}.pay-intro .sec-head{margin-bottom:32px;}
+.pay-part{padding:52px 0;scroll-margin-top:120px;}
+.pay-part > .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;}
+.pay-part > .wrap::before{content:"";grid-column:1/-1;height:2px;background:var(--ink);margin-bottom:-20px;}
+.pay-part h2{font-size:clamp(28px,3vw,38px);font-weight:800;letter-spacing:-0.03em;line-height:1.1;margin:0;}
+.pay-text{margin:14px 0 0;font-size:17.5px;line-height:1.55;color:var(--muted);}
+.pay-part .pay-policies{border-top:0;}
+.pay-part .pay-policies li:first-child{padding-top:0;}
+.pay-part .pay-policies a{font-size:20px;color:var(--violet);text-decoration-thickness:1px;text-underline-offset:4px;}
+.pay-part .pay-policies span{margin-top:4px;}
+.pay-soon{margin-top:22px;}
+#budget.sec{padding:72px 0;}#budget .sec-head{margin-bottom:28px;}#budget .sec-head h2{font-size:clamp(28px,3.4vw,44px);}
+.pay-soon h3{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 8px;}
+.pay-soon ul{list-style:none;margin:0;padding:0;columns:2;column-gap:32px;}
+.pay-soon li{break-inside:avoid;padding:4px 0;font-size:16px;line-height:1.4;}
+.pay-tag{text-decoration:none;}
+.pay-tag:hover,.pay-tag:focus-visible{text-decoration:underline;text-underline-offset:3px;}
+.fy-links.across{margin:-8px 0 28px;}
+@media (max-width:900px){.pay-part{padding:40px 0;}.pay-part > .wrap{grid-template-columns:minmax(0,1fr);gap:22px;}.pay-part > .wrap::before{margin-bottom:0;}}
+@media (max-width:560px){.pay-soon ul{columns:1;}}

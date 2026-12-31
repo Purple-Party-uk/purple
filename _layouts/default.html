@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{% if page.title and page.nav != 'home' %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+{% assign head_title = page.title %}{% if page.funding %}{% assign head_title = site.data.funding.title %}{% endif %}<title>{% if head_title and page.nav != 'home' %}{{ head_title }} | {% endif %}{{ site.title }}</title>
 <meta name="description" content="{{ page.summary | default: page.lede | default: site.description | strip_html | escape }}">
-<meta property="og:title" content="{{ page.title | default: site.title }}">
+<meta property="og:title" content="{{ head_title | default: site.title }}">
 <meta property="og:description" content="{{ page.summary | default: page.lede | default: site.description | strip_html | escape }}">
 <meta property="og:type" content="website">
 <link rel="icon" href="{{ '/assets/img/logo/purple-icon.svg' | relative_url }}" type="image/svg+xml">
