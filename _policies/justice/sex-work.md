@@ -69,7 +69,7 @@ After three years the website would have to pay its own way.
 
 ## What it costs
 
-We estimate about £106 million to set up and about £9.5 million a year to run. Of the set-up cost, £50 million is a budget for the platform owned by sex workers, spread over three years. Another £50 million is for the fund that helps sex workers run their own premises, spread over five years. The rest is for clearing records.
+We estimate about £106 million (over 10 years) to set up and about £9.5 million a year to run. Of the set-up cost, £50 million is a budget for the platform owned by sex workers, spread over three years. Another £50 million is for the fund that helps sex workers run their own premises, spread over five years. The rest is for clearing records.
 
 Loan repayments would stay in the fund and help more sex workers. We expect about £45 million to be repaid from the first round of loans, including interest. None of it would go back to the Treasury. The true cost could be lower or higher, because nobody has counted how many people or cases are involved. Our range is £102 million to £124 million to set up, and £2 million to £40 million a year to run.
 
