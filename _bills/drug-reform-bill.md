@@ -2,7 +2,7 @@
 key: drug-reform-bill
 title: "Drug Law Reform Bill"
 summary: "Regulates drugs by the harm they do and ends penalties for personal possession."
-long_title: "A Bill to establish a harm-based framework for the regulation of psychoactive substances across three bands; to create the Substance Regulation Authority; to abolish criminal offences relating to personal possession of regulated substances; to create offences relating to unlicensed supply and production; to permit home cultivation of Band 1 substances; to establish a quality mark scheme for online retailers of Band 1 substances; to reform the regulation of alcohol including provision for minimum unit pricing by statutory instrument on recommendation of the Authority; to prohibit advertising of regulated substances including alcohol, tobacco, vapes, nicotine pouches, and other products designated by the Authority; to require plain packaging of tobacco, vapes, nicotine pouches, and Authority-designated products; to apply the offences and penalties for tobacco advertising to other products, and to give the Advertising Standards Authority and Ofcom powers to enforce them; to provide for the automatic expungement of historical possession convictions; to make provision for integrated health and treatment services; and for connected purposes."
+long_title: "A Bill to establish a harm-based framework for the regulation of psychoactive substances across three bands; to create the Substance Regulation Authority; to abolish criminal offences relating to personal possession of regulated substances; to create offences relating to unlicensed supply and production; to permit home cultivation of Band 1 substances; to establish a quality mark scheme for online retailers of Band 1 substances; to reform the regulation of alcohol including provision for minimum unit pricing by statutory instrument on recommendation of the Authority; to prohibit advertising of regulated substances including alcohol, tobacco, vapes, nicotine pouches, and other products designated by regulations; to require plain packaging of tobacco, vapes, nicotine pouches, and other designated products; to apply the offences and penalties for tobacco advertising to other products, and to give the Advertising Standards Authority and Ofcom powers to enforce them; to provide for the automatic expungement of historical possession convictions; to make provision for integrated health and treatment services; and for connected purposes."
 policies: ["drug-reform"]
 parts:
   - title: "The Substance Regulation Authority"
@@ -23,9 +23,9 @@ parts:
           - (a) to classify psychoactive substances into bands in accordance with section 5;
           - (b) to grant, vary, suspend, and revoke licences for regulated premises and supervised consumption rooms under Part 2;
           - (c) to grant and withdraw quality marks for online retailers under section 11;
-          - (d) to set and enforce product standards and testing requirements under section 19;
-          - (e) to set purchase and quantity limits under section 17;
-          - (f) to make annual recommendations on the minimum unit price for alcohol under section 30;
+          - (d) to set and enforce product standards and testing requirements under section 23;
+          - (e) to set purchase and quantity limits under section 21;
+          - (f) to make annual recommendations on the minimum unit price for alcohol under section 37;
           - (g) to monitor the operation of the regulated market and publish annual reports to Parliament, including on new users of Band 3 substances and on drug-related deaths;
           - (h) to advise the Secretary of State on substance-related public health matters;
           - (i) to carry out such other functions as are conferred on it by or under this Act.
@@ -102,7 +102,7 @@ parts:
         text: |
           (1) A person who has lawfully obtained a banded substance may take it away from the premises of supply and consume it elsewhere.
 
-          (2) Take-home supply is permitted across all three bands, subject to the quantity limits set under section 17 and the supply conditions applicable to each band.
+          (2) Take-home supply is permitted across all three bands, subject to the quantity limits set under section 21 and the supply conditions applicable to each band.
 
           (3) What distinguishes the bands is not whether take-home is permitted but the quality assurance requirements applicable to the substance, the qualifications and regulatory requirements applying to the person who supplies it, the purchase and quantity limits applying to each transaction, the nature and intensity of the support offer made at the point of supply, and the availability of on-site supervised consumption facilities.
 
@@ -130,11 +130,11 @@ parts:
 
           (3) The Authority may by notice set home cultivation limits for other Band 1 substances where home cultivation is practicable.
 
-          (4) Home cultivation under this section is permitted for personal use only and does not authorise supply to any other person, except as permitted by section 22B.
+          (4) Home cultivation under this section is permitted for personal use only and does not authorise supply to any other person, except as permitted by section 28.
 
-          (5) Home cultivation is not subject to the product testing requirements in section 19, which apply to commercially supplied products only. The Authority must publish guidance on safe home cultivation practices.
+          (5) Home cultivation is not subject to the product testing requirements in section 23, which apply to commercially supplied products only. The Authority must publish guidance on safe home cultivation practices.
 
-          (6) A person who cultivates Band 1 substances in excess of the limits in this section commits an offence under section 23.
+          (6) A person who cultivates Band 1 substances in excess of the limits in this section commits an offence under section 29.
       - title: "Online sale of Band 1 substances and the quality mark scheme"
         text: |
           (1) The Authority must establish and administer a quality mark scheme for online retailers of Band 1 substances.
@@ -144,7 +144,7 @@ parts:
           (3) The conditions for holding a quality mark are—
 
           - (a) all products are tested by an Authority-approved laboratory and test results are published on the retailer's website for each product batch;
-          - (b) products meet the product standards set by the Authority under section 19;
+          - (b) products meet the product standards set by the Authority under section 23;
           - (c) the buyer's age and identity are verified at the point of sale in accordance with requirements set by the Authority;
           - (d) each order is handed only to the person who bought it, after a check of their photographic identification at the point of delivery or collection, and is not left with anyone else, in a safe place or in a parcel locker;
           - (e) the quality mark is displayed prominently on the retailer's website and on all product packaging;
@@ -157,7 +157,7 @@ parts:
           - (a) premises holding a Band 1 specialist shop licence; or
           - (b) a post office or other collection point approved by the Authority.
 
-          (3B) Handing over an order at an approved collection point does not contravene section 14 or 26.
+          (3B) Handing over an order at an approved collection point does not contravene section 18 or 32.
 
           (3C) A person who checks identification at delivery or collection must not copy it, or record anything from it except that the check was made.
 
@@ -165,7 +165,7 @@ parts:
 
           (4) The Authority may withdraw a quality mark where a retailer fails to comply with the conditions in subsection (3).
 
-          (5) A retailer who sells Band 1 substances online without holding a quality mark commits an offence under section 22.
+          (5) A retailer who sells Band 1 substances online without holding a quality mark commits an offence under section 26.
 
           (6) Online sale of Band 2 or Band 3 substances is not permitted under any circumstances.
       - title: "Band 2 substances — higher harm"
@@ -197,21 +197,21 @@ parts:
           - (b) a registered pharmacy, other than a pharmacy counter within general retail premises; or
           - (c) any other premises that it considers suitable.
 
-          (2A) The Authority may license dispensing points in an area only if it is satisfied that free treatment for substance use there can meet the likely demand, including same-day assessments under section 13B(6).
+          (2A) The Authority may license dispensing points in an area only if it is satisfied that free treatment for substance use there can meet the likely demand, including same-day assessments under section 15(6).
 
           (2B) The Authority must publish its decision for each area with reasons, and review any area that is not ready at least every 6 months.
 
           (2C) If an area is not ready 18 months after the day on which this Act is passed, the Secretary of State must publish a plan to make it ready.
 
-          (3) A person is entitled to buy a Band 3 substance, within the limits set under section 17, if the person—
+          (3) A person is entitled to buy a Band 3 substance, within the limits set under section 21, if the person—
 
           - (a) is aged 18 or over and has shown valid photographic identification;
-          - (b) has signed a risk statement under section 13A; and
+          - (b) has signed a risk statement under section 14; and
           - (c) has had a safety conversation with a registered healthcare professional before their first purchase of that substance.
 
           (4) A person does not need a referral, a diagnosis or a history of use, and does not need to accept treatment or support.
 
-          (5) The purpose of the safety conversation is to explain the risks and to decide which quantity limit under section 17(3) applies. It must not be used to discourage or refuse a purchase.
+          (5) The purpose of the safety conversation is to explain the risks and to decide which quantity limit under section 21(3) applies. It must not be used to discourage or refuse a purchase.
 
           (6) A registered healthcare professional may refuse a particular supply only if they have reasonable grounds to believe that—
 
@@ -230,9 +230,8 @@ parts:
           (9) A Band 3 substance may be taken home. It must be supplied in a child-resistant container, with advice on safe storage.
 
           (10) The supply conditions applicable to Band 3 are set out in Schedule 2.
-
-          ### 13A. Risk statements for Class A drugs
-
+      - title: "Risk statements for Class A drugs"
+        text: |
           (1) A Class A substance must not be supplied under this Act unless the person buying it has signed a risk statement for that substance.
 
           (2) A risk statement is a statement, in a form set by the Authority, that the person—
@@ -249,16 +248,15 @@ parts:
 
           - (a) by order of a court;
           - (b) where necessary to prevent death or serious harm; or
-          - (c) to another licensed Band 3 dispensing point, so far as needed to apply the limits set under section 17 or to keep the person safe.
+          - (c) to another licensed Band 3 dispensing point, so far as needed to apply the limits set under section 21 or to keep the person safe.
 
           (6) A supplier who has complied with this Act, the licence conditions and the product standards is not liable for harm only because that harm resulted from a risk described in the risk statement.
 
           (7) Nothing in a risk statement or in subsection (6) excludes or restricts liability for negligence, for a defective product or for a breach of this Act.
 
           (8) A risk statement is not evidence that the person has committed an offence.
-
-          ### 13B. Price of Band 3 substances and free treatment
-
+      - title: "Price of Band 3 substances and free treatment"
+        text: |
           (1) Band 3 substances are to be sold at prices set by the Authority.
 
           (2) In setting a price the Authority must aim to—
@@ -274,9 +272,8 @@ parts:
           (5) Treatment includes a prescribed supply of diamorphine or another suitable medicine, where a prescriber considers it clinically appropriate.
 
           (6) A person who says that they cannot afford a Band 3 substance on which they depend must be offered an assessment for treatment on the same day.
-
-          ### 13C. Power to restrict Band 3 supply
-
+      - title: "Power to restrict Band 3 supply"
+        text: |
           (1) The Secretary of State may by regulations restrict the supply of a Band 3 substance if satisfied that this is necessary to protect life or health, having regard to the Authority's advice and its most recent annual report.
 
           (2) The regulations may—
@@ -289,21 +286,20 @@ parts:
           (3) The regulations may not—
 
           - (a) make it an offence to possess a substance; or
-          - (b) restrict treatment, including a prescribed supply under section 13B(5).
+          - (b) restrict treatment, including a prescribed supply under section 15(5).
 
           (4) Before making the regulations the Secretary of State must consult the Authority and publish the evidence and reasons.
 
           (5) The regulations are subject to the affirmative procedure. In an urgent case they may take effect immediately, but they lapse after 28 days unless approved by both Houses of Parliament.
 
           (6) If supply is restricted or suspended, anyone who depends on the substance must be offered treatment immediately.
-
-          ### 13D. Duty to respond to annual reports on Band 3
-
+      - title: "Duty to respond to annual reports on Band 3"
+        text: |
           (1) Within 60 days of the Authority publishing an annual report, the Secretary of State must lay before Parliament a response to what the report says about Band 3 substances.
 
           (2) The response must say—
 
-          - (a) what the Secretary of State will change, including whether the power in section 13C will be used; or
+          - (a) what the Secretary of State will change, including whether the power in section 16 will be used; or
           - (b) if nothing will change, why not.
       - title: "Prohibition on sale in general retail premises"
         text: |
@@ -315,7 +311,7 @@ parts:
 
           (4) No Band 1 substance may be sold from a pharmacy counter within general retail premises. Band 1 substances may only be sold from specialist licensed premises or by licensed online retailers.
 
-          (5) A person who contravenes this section commits an offence under section 26.
+          (5) A person who contravenes this section commits an offence under section 32.
       - title: "Licensing of regulated premises"
         text: |
           (1) A person who wishes to operate regulated premises must apply to the Authority for a licence of the appropriate band.
@@ -352,7 +348,7 @@ parts:
 
           (2) A licence holder, quality mark holder, or pharmacist must take reasonable steps to verify the age of any person who appears to be under 25.
 
-          (3) It is a defence to a charge under section 25 that the person took all reasonable steps to verify the recipient's age and reasonably believed they were 18 or over.
+          (3) It is a defence to a charge under section 31 that the person took all reasonable steps to verify the recipient's age and reasonably believed they were 18 or over.
       - title: "Product standards and testing requirements"
         text: |
           (1) The Authority must set product standards for commercially supplied substances in each band, including standards relating to purity, concentration, permitted additives, packaging, labelling, and maximum dose per unit.
@@ -380,13 +376,13 @@ parts:
 
           (4) Nothing in this section affects—
 
-          - (a) section 5(3) of the Misuse of Drugs Act 1971 or section 22A of this Act (possession with intent to supply);
+          - (a) section 5(3) of the Misuse of Drugs Act 1971 or section 27 of this Act (possession with intent to supply);
           - (b) any enactment about prisons or other places of detention;
           - (c) any enactment about driving, or operating a vehicle, ship, train or aircraft; or
           - (d) service law in the armed forces.
       - title: "Replacement of the Misuse of Drugs Act 1971 for banded substances"
         text: |
-          (1) Schedule 4 amends the Misuse of Drugs Act 1971 so that sections 22 to 26 of this Act replace its offences for banded substances.
+          (1) Schedule 4 amends the Misuse of Drugs Act 1971 so that sections 26 to 32 of this Act replace its offences for banded substances.
 
           (2) Importing or exporting a banded substance without a licence remains prohibited by section 3 of that Act.
 
@@ -402,20 +398,18 @@ parts:
           - (c) by a registered pharmacist in accordance with section 12;
           - (d) at a licensed Band 3 dispensing point in accordance with section 13;
           - (e) under a wholesale licence; or
-          - (f) in accordance with section 22B.
+          - (f) in accordance with section 28.
 
           (3) Supplying a Band 2 or Band 3 substance to a member of the public online is never authorised.
 
           (4) It is a defence that the person did not know, and had no reason to suspect, that the substance was a banded substance.
-
-          ### 22A. Possession with intent to supply
-
+      - title: "Possession with intent to supply"
+        text: |
           (1) A person commits an offence if they possess a banded substance intending to supply it in a way that is not authorised by this Act.
 
           (2) In deciding whether a person had that intention, a court may consider the quantity, packaging, records and money found, but the quantity alone is not enough.
-
-          ### 22B. Medical supply and sharing between adults
-
+      - title: "Medical supply and sharing between adults"
+        text: |
           (1) A supply is authorised if it is made—
 
           - (a) for medical, dental or veterinary treatment, in accordance with the law on medicines;
@@ -439,7 +433,7 @@ parts:
           (3) Cultivation of Band 1 substances in excess of the limits set by section 10 is an offence under this section.
       - title: "Offence of supply of adulterated substances"
         text: |
-          (1) A person commits an offence if they commercially supply a banded substance that does not meet the product standards set by the Authority under section 19.
+          (1) A person commits an offence if they commercially supply a banded substance that does not meet the product standards set by the Authority under section 23.
 
           (2) A person commits an offence if they supply a substance which they represent to be a banded substance but which contains any adulterant that poses a risk to the health of the recipient.
       - title: "Offence of supply to persons under 18"
@@ -453,22 +447,21 @@ parts:
 
           (2) A person commits an offence if they permit premises owned or controlled by them to be used for the unlicensed supply of banded substances.
 
-          (3) A person commits an offence if they sell banded substances from general retail premises in contravention of section 14.
+          (3) A person commits an offence if they sell banded substances from general retail premises in contravention of section 18.
       - title: "Penalties"
         text: |
           (1) The penalties for offences under this Part are set out in Schedule 3. In that Schedule, a supply is on a commercial scale if the quantity is more than 5 times the standard limit for a single transaction (for a Band 3 substance) or more than 20 times the limit for a single transaction (for any other banded substance), or if the person organised or directed supply by others.
 
           (2) In determining the appropriate penalty a court must have regard to the scale of the unlicensed activity, the harm or risk caused, whether the offence was committed for commercial gain, and whether violence or the threat of violence was used.
-
-          ### 27A. Civil penalties
-
+      - title: "Civil penalties"
+        text: |
           (1) The Authority may impose a civil penalty on a person who—
 
           - (a) holds a licence or quality mark, or supplies as a registered pharmacist, and breaches this Act, a licence condition or a product standard;
-          - (b) shares a banded substance in a way that section 22B(2) would authorise if the quantity were within the sharing limit; or
+          - (b) shares a banded substance in a way that section 28(2) would authorise if the quantity were within the sharing limit; or
           - (c) for the first time, supplies a banded substance without authorisation, or possesses it intending to do so, on less than a commercial scale.
 
-          (2) A person who is liable to a civil penalty under subsection (1) does not commit an offence under section 22, 22A, 24(1) or 26 for the same conduct.
+          (2) A person who is liable to a civil penalty under subsection (1) does not commit an offence under section 26, 27, 30(1) or 32 for the same conduct.
 
           (3) Subsections (1) and (2) do not apply, and the person may be prosecuted, if the person—
 
@@ -477,7 +470,7 @@ parts:
           - (c) knew that the substance was contaminated; or
           - (d) in a case within subsection (1)(a), deliberately or recklessly put someone at risk of death or serious harm.
 
-          (4) A supply is a person's first for the purposes of subsection (1)(c) if, in the previous 5 years, the person has not received a penalty under that paragraph or been convicted under section 22 or 22A.
+          (4) A supply is a person's first for the purposes of subsection (1)(c) if, in the previous 5 years, the person has not received a penalty under that paragraph or been convicted under section 26 or 27.
 
           (5) A penalty under subsection (1)(a) must not exceed 10% of the person's annual turnover from banded substances. The Authority may also suspend or revoke the licence or withdraw the quality mark.
 
@@ -522,7 +515,7 @@ parts:
 
           (2) The Authority must publish the evidence base for its recommendation.
 
-          (3) The Secretary of State must within 60 days of receiving the recommendation either lay a statutory instrument giving effect to it or lay a statement before Parliament under section 31.
+          (3) The Secretary of State must within 60 days of receiving the recommendation either lay a statutory instrument giving effect to it or lay a statement before Parliament under section 38.
       - title: "Parliamentary rejection of recommendation"
         text: |
           (1) Where the Secretary of State does not intend to give effect to the Authority's recommendation, the Secretary of State must lay before Parliament a written statement setting out the Authority's recommendation, the reasons for not accepting it, and what minimum unit price the Secretary of State intends to set instead and why.
@@ -554,18 +547,29 @@ parts:
     clauses:
       - title: "Designated products"
         text: |
-          (1) The Authority may by notice designate any product as a "designated product" for the purposes of this Part where it is satisfied that the product poses a risk of harm to health comparable to a banded substance or to alcohol or tobacco.
+          (1) In this Part a "designated product" means a product listed in subsection (2), or added by regulations under subsection (3).
 
-          (2) The following products are designated products from the commencement of this section—
+          (2) The listed products are—
 
           - (a) vapes and e-cigarettes of all kinds;
           - (b) nicotine pouches;
           - (c) heated tobacco products;
           - (d) any other nicotine delivery product that does not fall within the definition of a medicinal product.
 
-          (3) The Authority must publish and maintain a register of designated products, updated within 7 days of any designation or removal.
+          (3) The Secretary of State may by regulations add a product or remove one, including a product listed in subsection (2), but only on the recommendation of the Authority. The regulations are subject to the affirmative procedure.
 
-          (4) Before designating a product the Authority must publish a draft designation and invite representations, consider those representations, and have regard to the evidence on the health harms caused by the product.
+          (4) The Authority may recommend adding a product only if it is satisfied that—
+
+          - (a) people can become dependent on the product; and
+          - (b) the product poses a risk of harm to health comparable to a banded substance, alcohol or tobacco.
+
+          (5) Before making a recommendation the Authority must publish it in draft with the evidence for it, invite representations and consider them.
+
+          (6) Within 60 days of receiving a recommendation, the Secretary of State must lay draft regulations giving effect to it, or lay before Parliament a statement of the reasons for not doing so.
+
+          (7) Regulations adding a product must not take effect until at least 3 months after they are made.
+
+          (8) The Authority must publish a register of designated products, and update it within 7 days of any change.
       - title: "Prohibition on advertising of regulated substances"
         text: |
           (1) No person may publish, broadcast, or display any advertisement that promotes or encourages the use of any banded substance, advertises the availability of any banded substance for purchase, or promotes any premises at which a banded substance is available.
@@ -605,7 +609,7 @@ parts:
           (6) A manufacturer or importer who places on the market a product in packaging that does not comply with this section commits an offence.
       - title: "Advertising and packaging: offences and penalties"
         text: |
-          (1) Part 6 of the Tobacco and Vapes Act 2026 ("the 2026 Act") applies to advertising and sponsorship that contravenes section 37, 38 or 39 as it applies to the advertising and sponsorship of tobacco products.
+          (1) Part 6 of the Tobacco and Vapes Act 2026 ("the 2026 Act") applies to advertising and sponsorship that contravenes section 44, 45 or 46 as it applies to the advertising and sponsorship of tobacco products.
 
           (2) In particular, the following are the same as for tobacco products—
 
@@ -616,17 +620,16 @@ parts:
 
           (3) Subsection (1) does not create a second offence for conduct that is already an offence under the 2026 Act.
 
-          (4) The defence in the 2026 Act for specialist tobacconists does not apply to any other product. Nothing permitted by section 37(2) or 38(4) is an offence.
+          (4) The defence in the 2026 Act for specialist tobacconists does not apply to any other product. Nothing permitted by section 44(2) or 45(4) is an offence.
 
-          (5) A person guilty of an offence under section 40(5) or (6) is liable to the maximum penalties that apply to the same conduct under the law on standardised packaging of tobacco products.
+          (5) A person guilty of an offence under section 47(5) or (6) is liable to the maximum penalties that apply to the same conduct under the law on standardised packaging of tobacco products.
 
           (6) A change to the penalties for tobacco products also changes the penalties under this section.
+      - title: "Enforcement by the Advertising Standards Authority and Ofcom"
+        text: |
+          (1) The Advertising Standards Authority ("the ASA") may enforce sections 44 to 46, and Part 6 of the 2026 Act, in relation to all media except those regulated by Ofcom.
 
-          ### 41A. Enforcement by the Advertising Standards Authority and Ofcom
-
-          (1) The Advertising Standards Authority ("the ASA") may enforce sections 37 to 39, and Part 6 of the 2026 Act, in relation to all media except those regulated by Ofcom.
-
-          (2) Ofcom must enforce sections 37 to 39 in relation to television, radio and on-demand services, using its powers under the Communications Act 2003.
+          (2) Ofcom must enforce sections 44 to 46 in relation to television, radio and on-demand services, using its powers under the Communications Act 2003.
 
           (3) An officer authorised by the ASA has the same powers to investigate, and to enter business premises, as a trading standards officer has when enforcing Part 6 of the 2026 Act. The same limits and safeguards apply.
 
@@ -640,17 +643,16 @@ parts:
 
           (4B) The ASA must apply the same policy when it decides whether to refer a case under subsection (4).
 
-          (5) Trading standards authorities keep their duties under the 2026 Act, and may also enforce sections 37 to 40. They and the ASA must agree, and publish, how they will divide the work.
+          (5) Trading standards authorities keep their duties under the 2026 Act, and may also enforce sections 44 to 47. They and the ASA must agree, and publish, how they will divide the work.
 
           (6) When it exercises functions under this section the ASA is a public authority for the purposes of the Human Rights Act 1998 and the Freedom of Information Act 2000.
 
           (7) The ASA must keep its work under this section separate from its other work. Nobody with a financial interest in the advertising industry, or in a product covered by this Part, may take part in a decision to investigate or prosecute.
 
           (8) Subsections (1) and (3) to (7) have effect only while the ASA has agreed in writing to exercise these functions. If it does not agree, withdraws, or is failing to carry them out properly, the Secretary of State may by regulations transfer them to the Authority. The regulations are subject to the affirmative procedure.
-
-          ### 41B. Funding for enforcement
-
-          (1) The Secretary of State must pay the ASA and Ofcom enough to carry out their functions under section 41A.
+      - title: "Funding for enforcement"
+        text: |
+          (1) The Secretary of State must pay the ASA and Ofcom enough to carry out their functions under section 49.
 
           (2) The ASA must not use money from the advertising industry for those functions.
 
@@ -668,7 +670,7 @@ parts:
 
           (3) Integrated Health Centres and equivalent services must be accessible without referral and without an appointment for initial contact, and must be funded from the relevant health budget as part of the mental health and addiction services allocation.
 
-          (4) Until a centre is open in an area of England, the Secretary of State must ensure that existing health services there provide free treatment for substance use, including the same-day assessment required by section 13B(6). References in this Act to offering or referring a person to an Integrated Health Centre include those services, and equivalent services in Scotland, Wales and Northern Ireland.
+          (4) Until a centre is open in an area of England, the Secretary of State must ensure that existing health services there provide free treatment for substance use, including the same-day assessment required by section 15(6). References in this Act to offering or referring a person to an Integrated Health Centre include those services, and equivalent services in Scotland, Wales and Northern Ireland.
 
           (5) The Secretary of State must report to Parliament each year on progress in opening the centres.
       - title: "Services to be provided at Integrated Health Centres"
@@ -688,9 +690,8 @@ parts:
           (1) The Secretary of State must ensure that naloxone is freely available without prescription at every pharmacy in England, at every Integrated Health Centre, and through community outreach programmes operated or funded by NHS England.
 
           (2) Pharmacies must display information about the availability of naloxone prominently at the pharmacy counter.
-
-          ### 45A. Drug checking
-
+      - title: "Drug checking"
+        text: |
           (1) The Secretary of State must ensure that, within 6 months of the day on which this Act is passed, free and anonymous drug checking is available throughout England.
 
           (2) Drug checking means testing a sample of a substance, telling the person what it contains, and giving advice on the risks.
@@ -730,7 +731,7 @@ parts:
           (3) An employer or licensing authority who discovers an expunged conviction may not take any action against a person on that basis.
       - title: "Notification of expungement"
         text: |
-          (1) The Secretary of State must take reasonable steps to notify persons whose convictions are expunged, including confirmation of expungement, a statement of its legal effect, and information about the person's rights under section 49. Failure to notify does not affect the validity of the expungement.
+          (1) The Secretary of State must take reasonable steps to notify persons whose convictions are expunged, including confirmation of expungement, a statement of its legal effect, and information about the person's rights under section 59. Failure to notify does not affect the validity of the expungement.
       - title: "Records held by the Police National Computer"
         text: |
           (1) The Secretary of State must ensure that all references to expunged convictions are removed from the Police National Computer within 12 months of commencement, and that equivalent records held by local police forces, the Disclosure and Barring Service, and any other public body are updated accordingly.
@@ -757,10 +758,10 @@ parts:
           (1) The following come into force on the day on which this Act is passed—
 
           - (a) Part 1;
-          - (b) sections 10, 15, 16, 17 and 19, so far as needed to set limits and standards and to grant licences and quality marks;
-          - (c) section 20;
+          - (b) sections 10, 19, 20, 21 and 23, so far as needed to set limits and standards and to grant licences and quality marks;
+          - (c) section 24;
           - (d) Parts 6, 7 and 8; and
-          - (e) this Part, except section 56 and Schedules 4 and 5.
+          - (e) this Part, except section 66 and Schedules 4 and 5.
 
           (2) The rest of this Act comes into force on such day as the Secretary of State may by regulations appoint.
 
@@ -769,11 +770,11 @@ parts:
           (4) Different days may be appointed for different substances. For any one substance, the following must come into force on the same day—
 
           - (a) the provisions of Part 2 that allow it to be supplied;
-          - (b) sections 21 to 27A and Schedule 3; and
+          - (b) sections 25 to 34 and Schedule 3; and
           - (c) the amendments in Schedule 4.
       - title: "Transitional arrangements"
         text: |
-          (1) Until the day appointed for a substance under section 54, the Misuse of Drugs Act 1971 continues to apply to it, except as provided by section 20.
+          (1) Until the day appointed for a substance under section 64, the Misuse of Drugs Act 1971 continues to apply to it, except as provided by section 24.
 
           (2) Nothing in this Act affects liability for an offence of supply, production, import or export committed before that day.
 
@@ -783,9 +784,17 @@ parts:
           (1) Schedule 4 amends the Misuse of Drugs Act 1971. Schedule 5 contains other amendments and repeals.
 
           (2) The Secretary of State may by regulations make such further amendments to any enactment as appear necessary or expedient in consequence of this Act. Regulations amending primary legislation are subject to the affirmative procedure.
+      - title: "Regulations"
+        text: |
+          (1) Regulations under this Act are to be made by statutory instrument.
 
-          ### 56A. Interpretation
+          (2) Where this Act makes regulations or an instrument subject to the affirmative procedure, they may not be made unless a draft has been laid before, and approved by a resolution of, each House of Parliament. Section 16(5) makes an exception for urgent cases.
 
+          (3) Where this Act does not set a procedure, a statutory instrument containing regulations is subject to annulment in pursuance of a resolution of either House of Parliament.
+
+          (4) Subsection (3) does not apply to regulations under section 64 (commencement).
+      - title: "Interpretation"
+        text: |
           (1) In this Act—
 
           **"banded substance"** means a substance that is for the time being classified in Band 1, 2 or 3, whether by Schedule 1 or under section 5.
@@ -794,7 +803,7 @@ parts:
 
           **"commercially"** means in the course of a business.
 
-          **"Integrated Health Centre"** means a centre provided under section 42.
+          **"Integrated Health Centre"** means a centre provided under section 51.
 
           **"psychoactive substance"** means a substance that affects a person's mental functioning or emotional state by stimulating or depressing the central nervous system. It does not include alcohol, nicotine, caffeine or food.
 
@@ -802,14 +811,14 @@ parts:
 
           **"registered pharmacist"** and **"registered pharmacy"** have the meanings given by the law on pharmacy in the part of the United Kingdom concerned.
 
-          **"risk statement"** has the meaning given by section 13A.
+          **"risk statement"** has the meaning given by section 14.
 
           **"supply"** includes selling, giving and offering to supply.
       - title: "Extent"
         text: |
           (1) This Act extends to England and Wales, Scotland and Northern Ireland, subject to subsections (2) and (3).
 
-          (2) Part 4 extends to England and Wales only. Sections 29 to 31 apply in England only.
+          (2) Part 4 extends to England and Wales only. Sections 36 to 38 apply in England only.
 
           (3) An amendment or repeal has the same extent as the provision it amends or repeals.
       - title: "Short title"
@@ -848,15 +857,15 @@ schedules:
 
       | Substance | Notes |
       |---|---|
-      | Heroin (diamorphine) | Medical use unaffected (section 22B) |
+      | Heroin (diamorphine) | Medical use unaffected (section 28) |
       | Crack cocaine | |
-      | Fentanyl | Medical use unaffected (section 22B) |
+      | Fentanyl | Medical use unaffected (section 28) |
       | Fentanyl analogues | As specified by the Authority |
       | Synthetic opioids | As specified by the Authority |
-      | Every other drug in Class A on the day this Act is passed that is not listed in Band 1 or Band 2 | Stays in Band 3 unless moved under section 5. Medical use unaffected (section 22B) |
+      | Every other drug in Class A on the day this Act is passed that is not listed in Band 1 or Band 2 | Stays in Band 3 unless moved under section 5. Medical use unaffected (section 28) |
   - title: "Licensing and supply conditions for each band"
     text: |
-      *Section 16*
+      *Section 20*
 
       | Feature | Band 1 — Specialist shops & online | Band 2 — Pharmacy counter | Band 3 — Licensed dispensing point |
       |---|---|---|---|
@@ -866,34 +875,34 @@ schedules:
       | Quality assurance | Authority-approved lab testing for all commercial supply. Quality mark for online retailers requires batch test results published online. Home cultivation exempt. | Authority-approved lab testing. Standardised dose presentation required. | Pharmaceutical-grade product in fixed doses. Full clinical quality assurance. |
       | Staff requirement | Staff trained in harm reduction and substance awareness for the substances sold. | Registered pharmacist. | Registered healthcare professional supervises all dispensing. |
       | Support offer | Health information and signage displayed. Harm reduction information provided with every sale. | Non-judgmental verbal offer of information about Band 3 services and Integrated Health Centres. Referral provided on request. | Full voluntary offer: supervised consumption, treatment, housing, welfare, mental health — all non-coercive. |
-      | Purchase register | No register of individual purchasers. | No register of individual purchasers. Pharmacist must not record or share purchaser identity. | Confidential health record, including the risk statement. Disclosed only under section 13A(5). |
+      | Purchase register | No register of individual purchasers. | No register of individual purchasers. Pharmacist must not record or share purchaser identity. | Confidential health record, including the risk statement. Disclosed only under section 14(5). |
       | Age verification | Challenge 25. ID required for persons appearing under 25. Online: age and identity verified at point of sale, and photo ID checked at delivery. Delivery or collection by the buyer only. | ID required for all purchases. | ID required. |
       | Risk statement (Class A drugs) | Signed and kept by the buyer. No copy kept. | Signed and kept by the buyer. No copy kept. | Signed and kept in a confidential health record. |
   - title: "Offences and penalties"
     text: |
-      *Section 27*
+      *Section 33*
 
       | Offence | Summary conviction | Conviction on indictment |
       |---|---|---|
-      | Unauthorised supply (s.22) | The summary limit, a fine, or both | Up to 7 years, a fine, or both |
-      | Unauthorised supply on a commercial scale (s.22) | The summary limit, a fine, or both | Up to 14 years, a fine, or both |
-      | Online sale without a quality mark, Band 1 (s.22) | The summary limit, a fine, or both | Up to 3 years, a fine, or both |
-      | Online sale of Band 2 or Band 3 (s.22) | The summary limit, a fine, or both | Up to 14 years, a fine, or both |
-      | Possession with intent to supply (s.22A) | The summary limit, a fine, or both | Up to 7 years, or 14 years on a commercial scale, a fine, or both |
-      | Unlicensed production (s.23) | The summary limit, a fine, or both | Up to 14 years, a fine, or both |
-      | Growing Band 1 substances above the home limits (s.23) | The summary limit, a fine, or both | Up to 3 years, a fine, or both |
-      | Supply of adulterated substances (s.24) | The summary limit, a fine, or both | Up to 10 years, a fine, or both |
-      | Supply to a person under 18 (s.25) | The summary limit, a fine, or both | Up to 14 years, a fine, or both |
-      | Unlicensed premises, or sale in general retail premises (s.26) | The summary limit, a fine, or both | Up to 7 years, a fine, or both |
+      | Unauthorised supply (s.26) | The summary limit, a fine, or both | Up to 7 years, a fine, or both |
+      | Unauthorised supply on a commercial scale (s.26) | The summary limit, a fine, or both | Up to 14 years, a fine, or both |
+      | Online sale without a quality mark, Band 1 (s.26) | The summary limit, a fine, or both | Up to 3 years, a fine, or both |
+      | Online sale of Band 2 or Band 3 (s.26) | The summary limit, a fine, or both | Up to 14 years, a fine, or both |
+      | Possession with intent to supply (s.27) | The summary limit, a fine, or both | Up to 7 years, or 14 years on a commercial scale, a fine, or both |
+      | Unlicensed production (s.29) | The summary limit, a fine, or both | Up to 14 years, a fine, or both |
+      | Growing Band 1 substances above the home limits (s.29) | The summary limit, a fine, or both | Up to 3 years, a fine, or both |
+      | Supply of adulterated substances (s.30) | The summary limit, a fine, or both | Up to 10 years, a fine, or both |
+      | Supply to a person under 18 (s.31) | The summary limit, a fine, or both | Up to 14 years, a fine, or both |
+      | Unlicensed premises, or sale in general retail premises (s.32) | The summary limit, a fine, or both | Up to 7 years, a fine, or both |
 
       "The summary limit" means the longest prison sentence that a court of summary jurisdiction can impose for an offence that may be tried either way, in the part of the United Kingdom concerned. In Scotland and Northern Ireland, a fine on summary conviction must not exceed the statutory maximum.
 
-      Section 27A sets out when a civil penalty applies instead of prosecution.
+      Section 34 sets out when a civil penalty applies instead of prosecution.
 
       Deliberately targeting people under 18, and using or threatening violence, are aggravating factors that a court must take into account.
   - title: "Consequential amendments to the Misuse of Drugs Act 1971"
     text: |
-      *Sections 21 and 56*
+      *Sections 25 and 66*
 
       1. The Misuse of Drugs Act 1971 is amended as follows.
 
@@ -913,7 +922,7 @@ schedules:
       > (2) Subsection (1) does not affect liability for anything done before this section came into force for that substance."
   - title: "Other amendments and repeals"
     text: |
-      *Section 56*
+      *Section 66*
 
       **Part 1 — Amendments**
 
@@ -924,7 +933,7 @@ schedules:
       {:start="2"}
       2. In Schedule 2 to the Proceeds of Crime Act 2002 (lifestyle offences: England and Wales), after paragraph 1 insert—
 
-      > "1A. An offence under section 22, 22A or 23 of the Drug Law Reform Act, other than growing Band 1 substances above the home limits."
+      > "1A. An offence under section 26, 27 or 29 of the Drug Law Reform Act, other than growing Band 1 substances above the home limits."
 
       {:start="3"}
       3. Paragraph 2 also applies, with the necessary changes, to Schedules 4 and 5 to that Act (Scotland and Northern Ireland).
@@ -951,18 +960,18 @@ costs_money: true
 ## Take-home as a consistent right
 
 {:start="4"}
-4. Take-home supply is available in all three bands. In Band 3, any adult can buy without a diagnosis or a history of use, after signing a risk statement and having one safety conversation. First purchases are limited to a quantity set for someone with no tolerance. Swiss heroin-assisted treatment shows that pharmaceutical heroin can be supplied safely to people with severe dependence. It does not show what happens when supply is open to all adults, because Swiss patients must meet clinical criteria and take-home supply is restricted. This part of the Act therefore goes beyond the existing evidence, and the Authority must report on it each year. Section 13D makes ministers answer each report in Parliament within 60 days. If the reports show serious harm, section 13C lets the Secretary of State restrict or suspend supply with Parliament's approval. It does not allow possession to become an offence again.
+4. Take-home supply is available in all three bands. In Band 3, any adult can buy without a diagnosis or a history of use, after signing a risk statement and having one safety conversation. First purchases are limited to a quantity set for someone with no tolerance. Swiss heroin-assisted treatment shows that pharmaceutical heroin can be supplied safely to people with severe dependence. It does not show what happens when supply is open to all adults, because Swiss patients must meet clinical criteria and take-home supply is restricted. This part of the Act therefore goes beyond the existing evidence, and the Authority must report on it each year. Section 17 makes ministers answer each report in Parliament within 60 days. If the reports show serious harm, section 16 lets the Secretary of State restrict or suspend supply with Parliament's approval. It does not allow possession to become an offence again.
 
 4A. A risk statement records that a buyer was told the risks and chose to accept them. It protects a supplier who has followed the rules. It cannot remove liability for negligence that causes death or injury, which consumer law already prevents (Consumer Rights Act 2015, section 65).
 
 ## Civil penalties and crimes
 
-4B. Clause 27A separates serious crime from lesser breaches. Licensed sellers who break the rules, adults who share too much and people caught selling on a small scale for the first time face civil penalties. Commercial dealing, repeat selling, violence and supplying anyone under 18 are always crimes. Without this clause, a licensed shop that breached a minor licence condition could in theory have faced up to 7 years in prison.
+4B. Clause 34 separates serious crime from lesser breaches. Licensed sellers who break the rules, adults who share too much and people caught selling on a small scale for the first time face civil penalties. Commercial dealing, repeat selling, violence and supplying anyone under 18 are always crimes. Without this clause, a licensed shop that breached a minor licence condition could in theory have faced up to 7 years in prison.
 
 ## No general retail sales
 
 {:start="5"}
-5. Section 14 prohibits the sale of all banded substances in general retail premises. This is a bright-line rule with no exceptions for Band 1. The specialist shop environment — trained staff, harm information displayed, age verification culture, no competing retail incentives — is the harm-reduction mechanism for Band 1. A supermarket cannot replicate that environment. The only concession is for pharmacy counters physically located within supermarkets, which may supply Band 2 substances in the same way as any other pharmacy. Band 1 is not available from any pharmacy counter.
+5. Section 18 prohibits the sale of all banded substances in general retail premises. This is a bright-line rule with no exceptions for Band 1. The specialist shop environment — trained staff, harm information displayed, age verification culture, no competing retail incentives — is the harm-reduction mechanism for Band 1. A supermarket cannot replicate that environment. The only concession is for pharmacy counters physically located within supermarkets, which may supply Band 2 substances in the same way as any other pharmacy. Band 1 is not available from any pharmacy counter.
 
 ## Online sales — Band 1 only
 
@@ -977,13 +986,15 @@ costs_money: true
 ## Minimum unit pricing mechanism
 
 {:start="8"}
-8. Sections 29 to 31 separate the legislative framework from the specific price. The floor of 65 pence, its yearly rise with the Consumer Prices Index and the affirmative procedure for price-setting statutory instruments are in primary legislation. The annual price recommendation comes from the Authority, not ministers, and is based on published evidence. A Secretary of State who rejects the recommendation must explain why in Parliament and must promptly lay an alternative statutory instrument. This prevents the price from being used as a political instrument in either direction — neither suppressed to please the drinks industry nor ratcheted up beyond what evidence supports.
+8. Sections 36 to 38 separate the legislative framework from the specific price. The floor of 65 pence, its yearly rise with the Consumer Prices Index and the affirmative procedure for price-setting statutory instruments are in primary legislation. The annual price recommendation comes from the Authority, not ministers, and is based on published evidence. A Secretary of State who rejects the recommendation must explain why in Parliament and must promptly lay an alternative statutory instrument. This prevents the price from being used as a political instrument in either direction — neither suppressed to please the drinks industry nor ratcheted up beyond what evidence supports.
 
 ## Advertising penalties
 
-8A. Clause 41 treats the advertising of alcohol, banded substances and designated products exactly as the law treats tobacco. The maximum is 2 years in prison, an unlimited fine, or both. The law allows prison for a first offence, but under clause 41A(4A) the Advertising Standards Authority must normally warn first and prosecute only deliberate, repeated or continuing breaches. A person is guilty only if they knew, or had reason to suspect, what they were doing. Anyone who designs, prints, publishes or distributes an advertisement in the course of business can be liable, including employees. Part 6 of the 2026 Act is expected to come into force on 1 June 2027.
+8A. Clause 48 treats the advertising of alcohol, banded substances and designated products exactly as the law treats tobacco. The maximum is 2 years in prison, an unlimited fine, or both. The law allows prison for a first offence, but under clause 49(4A) the Advertising Standards Authority must normally warn first and prosecute only deliberate, repeated or continuing breaches. A person is guilty only if they knew, or had reason to suspect, what they were doing. Anyone who designs, prints, publishes or distributes an advertisement in the course of business can be liable, including employees. Part 6 of the 2026 Act is expected to come into force on 1 June 2027.
 
-8B. Clause 41A gives the Advertising Standards Authority legal powers for the first time. It is a private body paid for by the advertising industry. The clause therefore makes it follow human rights and freedom of information law in this work, keeps the work separate, and pays for it with public money. If it declines the role, ministers can give it to the Substance Regulation Authority.
+8B. Clause 49 gives the Advertising Standards Authority legal powers for the first time. It is a private body paid for by the advertising industry. The clause therefore makes it follow human rights and freedom of information law in this work, keeps the work separate, and pays for it with public money. If it declines the role, ministers can give it to the Substance Regulation Authority.
+
+8C. Clause 43 lets ministers add other harmful products to the advertising and packaging rules. Advertising a designated product can lead to prison, so both Houses of Parliament must approve each addition. Only products that people can become dependent on can be added. New drugs do not need this step, because the advertising ban covers every substance in the three bands.
 
 ## Financial implications
 
@@ -1004,3 +1015,36 @@ The Integrated Health Centres are part of NHS reform. They are paid for from the
 
 {:start="9"}
 9. The Act extends to the whole United Kingdom, except that Part 4 (alcohol) extends to England and Wales only. Minimum unit pricing applies in England only, because Wales and Scotland have their own laws. By convention, the devolved legislatures would be asked to consent to the provisions within their powers. The duty to open Integrated Health Centres applies to England only. The other governments may provide equivalent services, with funding from the UK Government if agreed. The Secretary of State has made a statement under section 19 of the Human Rights Act 1998 that the provisions are compatible with Convention rights. Article 8 (private life) supports decriminalisation and take-home. Article 2 (right to life) supports harm-reduction and Integrated Health Centre provisions.
+
+## Delegated powers
+
+"Affirmative" means both Houses must approve. "Negative" means the rules stand unless either House rejects them. The Secretary of State holds each power unless it says otherwise.
+
+- **Clause 5(6):** move a substance to a less strict band, on the Authority's recommendation. Affirmative.
+- **Clause 16:** restrict or suspend the supply of a Band 3 substance. Affirmative. In an urgent case the rules can start at once, but they lapse after 28 days unless both Houses approve them.
+- **Clause 34(7):** set the maximum civil penalty for sharing too much or for a first small sale. Affirmative.
+- **Clause 36:** set the minimum unit price for alcohol. Affirmative.
+- **Clause 42(2):** set the form, size and prominence of alcohol labels. Negative.
+- **Clause 43(3):** add a product to the advertising and packaging rules, or remove one, on the Authority's recommendation. Affirmative.
+- **Clause 47(3):** set the rules for plain packaging. The Authority holds this power. Negative.
+- **Clause 49(8):** move advertising enforcement from the Advertising Standards Authority to the Substance Regulation Authority. Affirmative.
+- **Clause 58(3):** set out how convictions are found and wiped, and how people are told. Negative.
+- **Clause 64(2):** bring the rest of the Act into force. No procedure.
+- **Clause 66(2):** change other laws in consequence of the Act. Affirmative if they are Acts, otherwise negative.
+
+The Authority also makes some decisions that do not go to Parliament for approval:
+
+- putting a new substance in Band 3, or moving a substance to a stricter band (clause 5). An emergency decision must be laid before Parliament within 7 days (clause 6);
+- limits on home growing (clause 10(3)), purchases (clause 21) and sharing (clause 28(2)); and
+- Band 3 prices (clause 15) and product standards (clause 23).
+
+## Existing law amended or repealed
+
+- **Misuse of Drugs Act 1971:** the main offences no longer apply to substances regulated by this Act (new section 9B). Possession stops being an offence on the day the Act is passed. Sections 2 and 3 are amended. Section 1 and Schedule 1, which set up the Advisory Council on the Misuse of Drugs, are repealed. The 1971 Act still applies to controlled drugs outside the three bands.
+- **Psychoactive Substances Act 2016:** Schedule 1 amended, so that substances regulated by this Act are exempt.
+- **Proceeds of Crime Act 2002:** Schedules 2, 4 and 5 amended, so that confiscation rules cover the new supply and production offences.
+- **Tobacco and Vapes Act 2026:** not amended, but the advertising and sponsorship rules in Part 6 are applied to alcohol, regulated drugs and other designated products.
+- **Licensing Act 2003:** not amended. The new alcohol rules apply on top of it.
+- **Human Rights Act 1998 and Freedom of Information Act 2000:** not amended, but they apply to the Advertising Standards Authority when it enforces this Act.
+
+Schedules 4 and 5 contain the amendments and repeals.
