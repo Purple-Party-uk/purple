@@ -1,1041 +1,1421 @@
 ---
 key: sex-work-bill
 title: Sex Work (Decriminalisation and Worker Protection) Bill
-summary: "Decriminalises sex work between adults and makes exploiting sex workers a crime."
-long_title: A Bill to decriminalise sex work between consenting adults; to provide for the disregard and deletion of historical convictions and cautions for offences relating to sex work that have been abolished; to prohibit financial discrimination against sex workers; to provide for the licensing of sex worker cooperative venues; to create offences of exploitative extraction from sex work; to define worker-owned content platforms for the purposes of levy exemption under the Finance Act and government investment eligibility; to make consequential amendments to existing legislation; and for connected purposes.
-policies: []
+summary: "The Bill decriminalises sex work between consenting adults, clears old soliciting records, stops banks shutting sex workers out, and targets people who exploit them."
+long_title: "A Bill to decriminalise sex work between consenting adults; to provide for the disregard of convictions and cautions for certain offences relating to sex work and the deletion of records of them; to prohibit financial discrimination against sex workers; to provide for sex workers to share premises and form cooperatives; to ban people convicted of trafficking or exploitation from running premises used for sex work; to create offences relating to exploitative extraction and serious overcharging; to limit what online platforms may take from performers' earnings; to provide for the recovery of amounts extracted or overcharged; to provide for the certification of worker-owned content platforms and the public funding of one of them; and for connected purposes."
+policies: ["sex-work"]
 parts:
-- title: Decriminalisation
-  clauses:
-  - num: '1'
-    title: Abolition of offences relating to sex work
-    text: |
-      (1) The following offences are abolished with effect from the commencement of this Act—
-
-      - (a) the offence of loitering or soliciting for the purposes of prostitution under section 1 of the Street Offences Act 1959;
-      - (b) the offence of soliciting under section 51A of the Sexual Offences Act 2003;
-      - (c) any offence under subordinate legislation relating to the offering or advertising of sexual services by the person who is to provide those services.
-
-      (2) No person may be prosecuted, convicted, or sentenced for an offence specified in subsection (1) in respect of conduct occurring on or after the commencement of this Act.
-
-      (3) Schedule 1 sets out the full list of offences abolished by this Part.
-  - num: '2'
-    title: Abolition of offences relating to purchase of sexual services
-    text: |
-      (1) The offence of paying for sexual services of a prostitute subjected to force under section 53A of the Sexual Offences Act 2003 is repealed.
-
-      (2) No offence is committed by a person who pays for, or offers to pay for, sexual services provided by a consenting adult, whether that adult is working alone, in a cooperative, or in any other lawful arrangement.
-
-      (3) Nothing in this section—
-
-      - (a) affects the law relating to trafficking in persons;
-      - (b) affects the law relating to sexual exploitation of persons under 18;
-      - (c) creates any obligation on any person to provide sexual services.
-  - num: '3'
-    title: Abolition of brothel-keeping offences
-    text: |
-      (1) The following offences are abolished with effect from the commencement of this Act—
-
-      - (a) the offence of keeping a brothel under section 33 of the Sexual Offences Act 1956;
-      - (b) the offence of keeping a brothel used for prostitution under section 33A of that Act;
-      - (c) the offence of a landlord letting premises for use as a brothel under section 34 of that Act;
-      - (d) the offence of a tenant permitting premises to be used as a brothel under section 35 of that Act.
-
-      (2) Premises used by two or more persons for the provision of sexual services by consenting adults are not, by reason only of that use, unlawful.
-
-      (3) Subsection (2) is subject to—
-
-      - (a) the licensing requirements under Part 4 where the premises are operated as a Sex Worker Cooperative;
-      - (b) the anti-extraction offences under Part 5;
-      - (c) the law relating to trafficking and the sexual exploitation of minors.
-  - num: '4'
-    title: 'Saving: trafficking and slavery offences'
-    text: |
-      (1) Nothing in this Part affects—
-
-      - (a) any offence under the Modern Slavery Act 2015;
-      - (b) any offence under the Sexual Offences Act 2003 relating to causing or inciting prostitution for gain where the person exploited is subject to force, threats, deception, or coercion;
-      - (c) any other offence involving force, threats, fraud, or coercion in connection with sexual activity.
-
-      (2) For the avoidance of doubt, the decriminalisation of sex work under this Part does not constitute evidence that a person was not trafficked or coerced, and does not affect the admissibility of any evidence in proceedings under the Modern Slavery Act 2015.
-  - num: '5'
-    title: 'Saving: offences involving persons under 18'
-    text: |
-      (1) Nothing in this Part affects any offence involving sexual activity with or by a person under the age of 18.
-
-      (2) The offences abolished by this Part apply only in respect of sexual services provided by and between persons aged 18 or over.
+  - title: "Decriminalisation"
+    clauses:
+      - title: "Abolition of offences relating to soliciting"
+        text: |
+          (1) The following offences are abolished—
 
-      (3) Where any doubt arises as to whether a person was aged 18 or over at the time of any conduct, the burden of proof lies on the person asserting that they were.
-- title: 'Historical Convictions: Disregard and Deletion'
-  clauses:
-  - num: '6'
-    title: Automatic disregard of qualifying convictions and cautions
-    text: |
-      (1) A conviction or caution for a qualifying offence is automatically disregarded by virtue of this section with effect from the commencement of this Part.
+          - (a) loitering or soliciting for the purposes of prostitution, under section 1 of the Street Offences Act 1959;
+          - (b) soliciting to obtain sexual services, under section 51A of the Sexual Offences Act 2003;
+          - (c) any offence under a byelaw, local Act or subordinate legislation, so far as it applies to a person offering or advertising sexual services that the person is to provide.
 
-      (2) A disregard under this section applies without any requirement for application by the person concerned.
+          (2) No proceedings may be started or continued against a person for an offence within subsection (1)(a) or (c), whenever the conduct took place.
+      - title: "Purchase of sexual services from adults"
+        text: |
+          (1) A person does not commit an offence by reason only of paying, or offering to pay, for sexual services provided by a consenting person aged 18 or over.
 
-      (3) A disregard under this section applies whether or not the person concerned is aware of it.
+          (2) Subsection (1) does not affect section 53A of the Sexual Offences Act 2003 (paying for sexual services of a prostitute subjected to force etc), as amended by section 38.
 
-      (4) "Qualifying offence" has the meaning given in section 7.
+          (3) Nothing in this Act requires any person to provide sexual services, or to continue providing them.
+      - title: "Abolition of brothel-keeping offences"
+        text: |
+          (1) The following offences under the Sexual Offences Act 1956 are abolished—
 
-      (5) A disregard under this section does not apply where the conviction or caution is excluded under section 8.
-  - num: '7'
-    title: Meaning of qualifying offence
-    text: |
-      (1) A "qualifying offence" is a conviction or caution for any offence listed in Schedule 2.
+          - (a) keeping a brothel, under section 33;
+          - (b) keeping a brothel used for prostitution, under section 33A;
+          - (c) letting premises for use as a brothel, under section 34;
+          - (d) permitting premises to be used as a brothel, under section 35;
+          - (e) permitting premises to be used for prostitution, under section 36.
 
-      (2) Schedule 2 lists—
+          (2) The use of premises by two or more persons aged 18 or over to provide sexual services is not unlawful by reason only of that use.
 
-      - (a) the offences abolished by Part 1 of this Act; and
-      - (b) any other offence under any enactment relating to the offering, provision, or advertisement of sexual services by the person who is to provide those services, where the conduct would not have been an offence had this Act been in force at the time.
+          (3) Subsection (2) is subject to Part 4 (shared premises and cooperatives) and Part 5 (exploitative extraction and overcharging).
+      - title: "Saving: trafficking, slavery and coercion"
+        text: |
+          (1) Nothing in this Act affects—
 
-      (3) The Secretary of State may by regulations amend Schedule 2 to add further offences.
+          - (a) any offence under the Modern Slavery Act 2015;
+          - (b) any offence under section 52 or 53 of the Sexual Offences Act 2003 (causing, inciting or controlling prostitution for gain), except as provided by section 38;
+          - (c) any other offence involving force, threats, fraud, deception or coercion in connection with sexual activity.
 
-      (4) Regulations under subsection (3) are subject to the affirmative procedure.
-  - num: '8'
-    title: Exclusions from disregard
-    text: |
-      (1) A conviction or caution is not a qualifying offence, and is not disregarded under section 6, if—
+          (2) The fact that conduct is no longer an offence because of this Part is not evidence that a person was not trafficked, exploited or coerced.
 
-      - (a) the same proceedings in which the conviction was obtained also resulted in a conviction for—
-        - (i) any offence under the Modern Slavery Act 2015;
-        - (ii) any offence relating to the sexual exploitation of a person under 18;
-        - (iii) any offence of causing or controlling prostitution for gain under the Sexual Offences Act 2003 where the person exploited was subject to force, threats, or coercion; or
-      - (b) the caution was given in circumstances where the conduct also involved the exploitation of another person by force, threats, deception, or coercion.
+          (3) This Part does not affect the admissibility of evidence in proceedings under the Modern Slavery Act 2015.
+      - title: "Saving: persons under 18"
+        text: |
+          (1) Nothing in this Act affects any offence involving sexual activity with, or the sexual exploitation of, a person under 18, including the offences in sections 47 to 50 of the Sexual Offences Act 2003.
 
-      (2) Where a conviction covers multiple counts and only some counts relate to qualifying offences, the disregard applies only to those counts relating to qualifying offences. The remainder of the conviction is unaffected.
+          (2) Nothing in this Act places on a defendant in criminal proceedings the burden of proving the age of any person.
+      - title: "Contracts for sexual services"
+        text: |
+          (1) A contract to provide, or to arrange the provision of, sexual services by a person aged 18 or over is not illegal or void on grounds of public policy or by reason only of its subject matter.
 
-      (3) Where there is a dispute as to whether a conviction or caution falls within subsection (1), the person concerned may apply to the Secretary of State under section 12 for a certificate of disregard, and the Secretary of State must determine the question under section 13.
-  - num: '9'
-    title: Effect of disregard
-    text: |
-      (1) Where a conviction or caution is disregarded under section 6—
+          (2) No contract or rule may be enforced so as to compel a person to provide sexual services.
 
-      - (a) the person is to be treated for all purposes in law as if they had never been convicted of or cautioned for the offence;
-      - (b) the conviction or caution is not to be disclosed by the person in response to any question about their criminal record, however framed;
-      - (c) a failure to disclose a disregarded conviction or caution does not give rise to any liability, civil or criminal;
-      - (d) any question asking whether a person has ever been convicted of or cautioned for an offence is to be treated as not referring to any disregarded conviction or caution.
+          (3) A person may refuse to provide, or to continue providing, sexual services at any time, whatever a contract or rule says.
 
-      (2) The effect of subsection (1) applies in particular in relation to—
+          (4) Subsection (3) does not prevent a client from recovering payment for services not provided.
 
-      - (a) Disclosure and Barring Service checks, including standard and enhanced DBS certificates;
-      - (b) applications for employment or voluntary work;
-      - (c) applications for housing, including social housing;
-      - (d) applications for credit or financial services;
-      - (e) immigration and nationality proceedings, in accordance with section 11;
-      - (f) any legal proceedings in which criminal record is relevant.
+          (5) A person's agreement to a contract for sexual services is not evidence that the person consented to any sexual activity.
+  - title: "Disregard and Deletion of Convictions and Cautions"
+    clauses:
+      - title: "Automatic disregard"
+        text: |
+          (1) A conviction or caution for an offence listed in Part 1 of Schedule 1 is disregarded by virtue of this section.
 
-      (3) A person who unlawfully discloses a disregarded conviction or caution commits an offence.
+          (2) Subsection (1)—
 
-      (4) A person convicted of an offence under subsection (3)—
+          - (a) applies without any application, and whether or not the person concerned knows of it;
+          - (b) applies whenever the conviction or caution was given;
+          - (c) is subject to section 9.
 
-      - (a) on indictment, is liable to a fine; and
-      - (b) summarily, is liable to a fine not exceeding the statutory maximum.
-  - num: '10'
-    title: Deletion of records
-    text: |
-      (1) The Secretary of State must, within 6 months of the commencement of this Part, take all steps reasonably practicable to ensure that—
+          (3) This Part does not apply to a conviction or caution that is disregarded under Chapter 4 of Part 5 of the Protection of Freedoms Act 2012.
+      - title: "Disregard on application"
+        text: |
+          (1) A person convicted of, or cautioned for, an offence listed in Part 2 of Schedule 1 may apply to the Secretary of State for the conviction or caution to be disregarded.
 
-      - (a) the Police National Computer is updated to remove all records of qualifying convictions and cautions that are disregarded under section 6;
-      - (b) the Disclosure and Barring Service database is updated accordingly;
-      - (c) records held by the National DNA Database, fingerprint databases, and any other biometric databases are deleted where the only basis for retention was a qualifying conviction or caution.
+          (2) The Secretary of State must grant the application if satisfied that—
 
-      (2) The Secretary of State must notify the Information Commissioner's Office of the deletions carried out under subsection (1).
+          - (a) the condition stated in Schedule 1 for that offence is met; and
+          - (b) section 9 does not exclude the conviction or caution.
 
-      (3) A person who believes that records relating to their disregarded conviction or caution have not been deleted may apply to the Secretary of State, who must investigate and take corrective action within 28 days.
+          (3) A conviction or caution is disregarded from the date on which the application is granted.
 
-      (4) The Secretary of State must publish an annual report for the first 5 years after commencement of this Part setting out—
+          (4) The Secretary of State may by regulations amend Schedule 1 to add an offence, or to change the condition stated for an offence.
+      - title: "Exclusions"
+        text: |
+          (1) A conviction or caution is not disregarded if, in the same proceedings or on the same occasion, the person was also convicted of or cautioned for—
 
-      - (a) the number of records deleted under subsection (1);
-      - (b) applications received under subsection (3) and action taken.
-  - num: '11'
-    title: 'Immigration and nationality: effect of disregard'
-    text: |
-      (1) A disregarded conviction or caution under section 6 has no effect in any immigration or nationality proceedings, including—
+          - (a) an offence under the Modern Slavery Act 2015;
+          - (b) an offence relating to the sexual exploitation of a person under 18; or
+          - (c) an offence under section 52 or 53 of the Sexual Offences Act 2003, where the person exploited was subject to force, threats, deception or coercion.
 
-      - (a) applications for leave to remain or indefinite leave to remain;
-      - (b) applications for naturalisation as a British citizen;
-      - (c) deportation proceedings;
-      - (d) any other proceedings under the Immigration Acts.
+          (2) A conviction or caution for an offence listed in Part 2 of Schedule 1 is also not disregarded if the conduct involved the exploitation of another person by force, threats, deception or coercion.
 
-      (2) A disregarded conviction or caution is not a "criminal conviction" for the purposes of any provision of the Immigration Rules or the Nationality and Borders Act 2022.
+          (3) Where a person was convicted of several offences in the same proceedings and subsection (1) does not apply, a disregard affects only the offences to which this Part applies.
+      - title: "Effect of disregard"
+        text: |
+          (1) A person whose conviction or caution is disregarded is to be treated for all purposes in law as if the person had not committed, been charged with, prosecuted for, convicted of, sentenced for or cautioned for the offence.
 
-      (3) A Home Office decision that treats a disregarded conviction or caution as relevant to immigration status is unlawful and may be challenged by judicial review.
+          (2) In particular—
 
-      (4) Any person who has been refused immigration status or deported where a qualifying conviction or caution was a material factor in that decision may apply to the Secretary of State to have their case reviewed, and the Secretary of State must determine such applications within 6 months.
-  - num: '12'
-    title: Application for certificate of disregard
-    text: |
-      (1) A person may apply to the Secretary of State for a certificate confirming that a specified conviction or caution is disregarded under section 6.
+          - (a) a question about a person's past, however framed, is to be treated as not referring to the disregarded conviction or caution;
+          - (b) the person incurs no liability by failing to disclose it;
+          - (c) a duty to disclose information does not extend to it.
 
-      (2) An application under subsection (1) may be made where—
+          (3) Subsections (1) and (2) apply in particular to—
 
-      - (a) the person requires confirmation for a specific purpose; or
-      - (b) the person disputes that an exclusion under section 8 applies to their conviction or caution.
+          - (a) certificates issued by the Disclosure and Barring Service;
+          - (b) applications for employment or voluntary work;
+          - (c) applications for housing, credit or financial services;
+          - (d) immigration and nationality decisions; and
+          - (e) legal proceedings.
 
-      (3) An application must be made in writing and must specify—
+          (4) This section does not affect the Royal prerogative of mercy.
+      - title: "Deletion of records"
+        text: |
+          (1) The Secretary of State must take all reasonably practicable steps to ensure that details of a disregarded conviction or caution are deleted from—
 
-      - (a) the offence in respect of which the certificate is sought;
-      - (b) the date of the conviction or caution;
-      - (c) the court or police force by which the conviction was recorded or the caution administered; and
-      - (d) the purpose for which the certificate is required, if applicable.
+          - (a) the Police National Computer and any system that replaces it;
+          - (b) records held by the Disclosure and Barring Service; and
+          - (c) other official records held by a police force, court or government department.
 
-      (4) The Secretary of State must determine an application within 60 days of receipt.
+          (2) Fingerprints, DNA samples and DNA profiles must be destroyed where a disregarded conviction or caution was the only basis for keeping them.
 
-      (5) A certificate issued under this section is conclusive evidence that the conviction or caution is disregarded for all purposes.
+          (3) The steps required by subsections (1) and (2) must be taken—
 
-      (6) No fee may be charged for an application under this section.
-  - num: '13'
-    title: Review by the Secretary of State
-    text: |
-      (1) Where a person applies under section 12(2)(b) on the ground that an exclusion under section 8 does not apply to their conviction or caution, the Secretary of State must—
+          - (a) within 6 months beginning with the day this Part comes into force, for a disregard under section 7;
+          - (b) within 28 days of the grant of the application, for a disregard under section 8.
 
-      - (a) obtain the relevant court records and police records;
-      - (b) consider written representations from the applicant; and
-      - (c) determine whether the exclusion under section 8 applies.
+          (4) Where a question whether a conviction or caution is excluded by section 9 has not been finally decided, the records needed to decide it—
 
-      (2) If the Secretary of State determines that the exclusion does not apply, a certificate of disregard must be issued and steps taken under section 10 to delete the relevant records.
+          - (a) must be kept until it is finally decided; and
+          - (b) may be used only to decide it.
 
-      (3) If the Secretary of State determines that the exclusion does apply, the applicant must be given written reasons and notified of their right to challenge the decision by judicial review.
+          (5) A person who believes that records have not been deleted as this section requires may apply to the Secretary of State, who must investigate and take any corrective action within 28 days.
 
-      (4) The Secretary of State must have regard to the principle that doubt should be resolved in favour of the applicant.
-- title: Financial Non-Discrimination
-  clauses:
-  - num: '14'
-    title: Prohibition on financial discrimination
-    text: |
-      (1) A financial institution must not refuse to provide, restrict, or withdraw a financial service to a person solely or principally on the grounds that the person's income derives wholly or partly from lawful sex work.
+          (6) For each of the first 5 years after this Part comes into force, the Secretary of State must publish a report stating—
 
-      (2) For the purposes of this section, "financial service" includes—
+          - (a) the number of records deleted;
+          - (b) the number of applications made under subsection (5) and section 8; and
+          - (c) the action taken on them.
+      - title: "Immigration and nationality"
+        text: |
+          (1) A disregarded conviction or caution has no effect for the purposes of—
 
-      - (a) the opening or maintenance of a bank or building society account;
-      - (b) the provision of payment processing services;
-      - (c) the provision of credit or lending facilities;
-      - (d) the provision of insurance;
-      - (e) any other service regulated by the Financial Conduct Authority.
+          - (a) any decision on leave to enter or remain in the United Kingdom;
+          - (b) any decision on British citizenship;
+          - (c) deportation or removal; or
+          - (d) any other decision or proceedings under the Immigration Acts or immigration rules.
 
-      (3) "Financial institution" means—
+          (2) A person may apply to the Secretary of State for a review of a decision made before this Part came into force if a conviction or caution that is now disregarded was a material factor in the decision.
 
-      - (a) a bank or building society authorised under the Financial Services and Markets Act 2000;
-      - (b) a payment institution authorised or registered under the Payment Services Regulations 2017;
-      - (c) any other person providing financial services regulated by the Financial Conduct Authority.
+          (3) The Secretary of State must decide an application under subsection (2) within 6 months, leaving the disregarded conviction or caution out of account.
+      - title: "Certificates"
+        text: |
+          (1) A person may apply to the Secretary of State for a certificate that a conviction or caution is disregarded.
 
-      (4) Nothing in this section—
+          (2) An application under this section or section 8 must be in writing and must state, so far as the applicant knows—
 
-      - (a) prevents a financial institution from refusing services on grounds of money laundering, fraud, or other criminal activity unrelated to the lawful nature of sex work;
-      - (b) requires a financial institution to provide services where the refusal is based on a ground that would apply equally to persons not engaged in sex work;
-      - (c) affects any obligation under the Proceeds of Crime Act 2002 or the Money Laundering Regulations 2017 in relation to genuinely unlawful activity.
-  - num: '15'
-    title: Enforcement by the Financial Conduct Authority
-    text: |
-      (1) The Financial Conduct Authority has responsibility for enforcing section 14.
+          - (a) the offence;
+          - (b) the date of the conviction or caution; and
+          - (c) the court or police force concerned.
 
-      (2) A financial institution that contravenes section 14 commits a breach of a requirement imposed by the Financial Services and Markets Act 2000 and is subject to the FCA's enforcement and disciplinary powers under that Act.
+          (3) A certificate is conclusive evidence that the conviction or caution is disregarded.
 
-      (3) Without limiting the generality of subsection (2), the FCA may—
+          (4) No fee may be charged for an application under this Part.
+      - title: "Determination of applications"
+        text: |
+          (1) This section applies to an application under section 8 or 13.
 
-      - (a) impose a financial penalty not exceeding 4% of the institution's annual UK revenue;
-      - (b) require the institution to restore service to an affected person;
-      - (c) publish details of the breach and any penalty imposed;
-      - (d) take such other action as the FCA considers appropriate.
+          (2) The Secretary of State must—
 
-      (4) The FCA must publish guidance on the application of section 14 within 6 months of the commencement of this Part.
+          - (a) obtain any relevant court and police records that are available;
+          - (b) consider any representations by the applicant; and
+          - (c) decide the application within 60 days of receiving it.
 
-      (5) The FCA must report annually to Parliament on—
+          (3) The Secretary of State must resolve any doubt in favour of the applicant.
 
-      - (a) the number of complaints received relating to section 14;
-      - (b) enforcement action taken;
-      - (c) financial penalties imposed.
-  - num: '16'
-    title: Remedies for financial discrimination
-    text: |
-      (1) A person who has suffered loss as a result of a contravention of section 14 may bring civil proceedings in the county court or High Court.
+          (4) If the application is refused, the Secretary of State must give the applicant written reasons and tell the applicant of the right to seek judicial review.
+      - title: "Unauthorised disclosure"
+        text: |
+          (1) A person commits an offence if—
 
-      (2) Remedies available in proceedings under subsection (1) include—
+          - (a) the person obtained information about a disregarded conviction or caution in the course of official duties or from official records;
+          - (b) the person discloses it without lawful authority or the consent of the person it concerns; and
+          - (c) the person knows, or is reckless as to whether, the conviction or caution is disregarded.
 
-      - (a) damages, including for financial loss and distress;
-      - (b) an injunction requiring restoration of service;
-      - (c) a declaration that the financial institution has contravened section 14.
+          (2) A person who commits an offence under this section is liable on summary conviction, or on conviction on indictment, to a fine.
+  - title: "Financial Non-Discrimination"
+    clauses:
+      - title: "Prohibition on financial discrimination"
+        text: |
+          (1) A financial institution must not refuse, restrict or withdraw a financial service solely or principally because a person's income derives wholly or partly from sex work that is lawful where it is carried out.
 
-      (3) Proceedings under this section must be brought within 3 years of the date on which the person became aware, or ought reasonably to have become aware, of the contravention.
+          (2) An operator of a payment system must not impose or enforce a rule that requires or encourages a financial institution to contravene subsection (1).
 
-      (4) The bringing of proceedings under this section does not prevent the FCA from taking enforcement action under section 15 in respect of the same conduct.
-  - num: '17'
-    title: Guidance
-    text: |
-      (1) The Secretary of State may issue guidance to financial institutions on compliance with this Part.
+          (3) "Financial service" includes—
 
-      (2) Guidance under subsection (1) is not legally binding but a financial institution's failure to follow it is admissible as evidence in FCA enforcement proceedings and civil proceedings under section 16.
+          - (a) a bank or building society account;
+          - (b) payment processing;
+          - (c) credit;
+          - (d) insurance; and
+          - (e) any other service regulated by the Financial Conduct Authority.
 
-      (3) Before issuing guidance under subsection (1), the Secretary of State must consult—
+          (4) "Financial institution" means—
 
-      - (a) the Financial Conduct Authority;
-      - (b) representatives of sex workers;
-      - (c) financial industry representatives.
-- title: Sex Worker Cooperative Framework
-  clauses:
-  - num: '18'
-    title: 'Sex Worker Cooperative: definition'
-    text: |
-      (1) A "Sex Worker Cooperative" is a body that—
+          - (a) a bank or building society authorised under the Financial Services and Markets Act 2000;
+          - (b) a payment institution authorised or registered under the Payment Services Regulations 2017;
+          - (c) an electronic money institution authorised or registered under the Electronic Money Regulations 2011; and
+          - (d) any other person providing a service regulated by the Financial Conduct Authority.
 
-      - (a) is established for the purpose of enabling its members to provide sexual services collectively from shared premises;
-      - (b) is owned and controlled exclusively by its active worker members in accordance with section 20;
-      - (c) holds a licence granted under section 19; and
-      - (d) meets the governance requirements set out in section 20 and the licensing standards in Schedule 3.
+          (5) "Operator" and "payment system" have the same meaning as in Part 5 of the Financial Services (Banking Reform) Act 2013.
 
-      (2) A body is not a Sex Worker Cooperative if—
+          (6) Nothing in this section—
 
-      - (a) any person who is not an active worker member holds any ownership interest, voting right, or entitlement to profit; or
-      - (b) it is controlled directly or indirectly by a person who is not an active worker member.
+          - (a) prevents a refusal on grounds of money laundering, fraud or other criminal activity;
+          - (b) prevents a refusal on a ground that is applied equally to persons who are not sex workers; or
+          - (c) affects any obligation under the Proceeds of Crime Act 2002 or the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017.
+      - title: "Reasons and burden of proof"
+        text: |
+          (1) A financial institution that refuses, restricts or withdraws a financial service must, if the person asks, give written reasons that are detailed enough for the person to understand the decision.
 
-      (3) "Active worker member" means a person who—
+          (2) Subsection (1) does not require a disclosure that would be unlawful.
 
-      - (a) is aged 18 or over;
-      - (b) personally provides sexual services as a substantial part of their work within the cooperative; and
-      - (c) has been accepted as a member in accordance with the cooperative's rules.
-  - num: '19'
-    title: Licensing of Sex Worker Cooperatives
-    text: |
-      (1) A Sex Worker Cooperative must hold a licence granted by the local authority for the area in which its premises are situated.
+          (3) In civil proceedings under section 19, if there are facts from which the court could decide, in the absence of any other explanation, that section 16 was contravened, the court must find that it was contravened unless the defendant proves otherwise.
 
-      (2) An application for a licence must be made to the relevant local authority and must include—
+          (4) In deciding whether subsection (3) applies, the court may draw an inference from a failure to give reasons, unless giving them would have been unlawful.
+      - title: "Enforcement by the Financial Conduct Authority"
+        text: |
+          (1) The Financial Conduct Authority must enforce section 16.
 
-      - (a) the address of the premises;
-      - (b) the names and addresses of all members;
-      - (c) the cooperative's rules, including governance arrangements;
-      - (d) a statement that all members are active worker members within the meaning of section 18(3);
-      - (e) such other information as the local authority may reasonably require.
+          (2) For that purpose, a contravention of section 16 or 17(1) by a financial institution is to be treated as a contravention of a requirement imposed by or under—
 
-      (3) A local authority must grant a licence unless satisfied that—
+          - (a) the Financial Services and Markets Act 2000;
+          - (b) the Payment Services Regulations 2017, for an institution within section 16(4)(b); or
+          - (c) the Electronic Money Regulations 2011, for an institution within section 16(4)(c).
 
-      - (a) the premises do not meet the minimum standards set out in Schedule 3;
-      - (b) the applicant has provided false or misleading information; or
-      - (c) one or more members are disqualified from membership by reason of a relevant conviction under subsection (5).
+          (3) The Financial Conduct Authority may in particular—
 
-      (4) A licence—
+          - (a) impose a penalty of up to 4% of the institution's annual revenue in the United Kingdom;
+          - (b) require the institution to restore a service; and
+          - (c) publish details of the contravention and any penalty.
 
-      - (a) is granted for a period of 3 years and may be renewed on application;
-      - (b) may be granted subject to conditions relating to the standards in Schedule 3;
-      - (c) is not transferable.
+          (4) A contravention of section 16(2) is enforceable by the body responsible for regulating payment systems under Part 5 of the Financial Services (Banking Reform) Act 2013, as if it were a failure to comply with a direction under that Part.
 
-      (5) A person is disqualified from membership of a licensed cooperative if they have been convicted of—
+          (5) The Financial Conduct Authority must—
 
-      - (a) any offence under the Modern Slavery Act 2015;
-      - (b) any offence relating to the sexual exploitation of a person under 18; or
-      - (c) any offence under Part 5 of this Act.
+          - (a) publish guidance on sections 16 and 17 within 6 months of this Part coming into force; and
+          - (b) report to Parliament each year on complaints received, action taken and penalties imposed.
+      - title: "Civil remedies"
+        text: |
+          (1) A person who suffers loss or distress because of a contravention of section 16 may bring proceedings in the county court or the High Court or, in Scotland, the sheriff court or the Court of Session.
 
-      (6) The Secretary of State must publish national minimum licensing standards within 6 months of commencement of this Part, having consulted local authorities and representatives of sex workers.
+          (2) The court may—
 
-      (7) Local authorities may charge a reasonable fee for the grant and renewal of a licence, not to exceed the costs of administering the licensing function.
-  - num: '20'
-    title: Governance requirements
-    text: |
-      (1) A Sex Worker Cooperative must adopt and comply with rules providing for—
+          - (a) award damages, including for distress;
+          - (b) order that a service be provided or restored; and
+          - (c) declare that section 16 was contravened.
 
-      - (a) one member, one vote on all significant decisions of the cooperative, including—
-        - (i) pricing of services;
-        - (ii) working hours and conditions;
-        - (iii) admission and expulsion of members;
-        - (iv) distribution of revenue and profit;
-        - (v) appointment and removal of any managers or officers;
-      - (b) equal entitlement of all members to share in the profits of the cooperative in proportion to their participation in its work, or in such other manner as members unanimously agree;
-      - (c) a right of any member to resign from the cooperative on reasonable notice without financial penalty; and
-      - (d) a prohibition on any member being required to perform any particular act or provide any particular service against their will.
+          (3) Proceedings must be brought within 3 years of the date on which the person knew, or ought reasonably to have known, of the contravention.
 
-      (2) No rule of a cooperative may—
+          (4) Proceedings under this section do not prevent action under section 18, and action under that section does not prevent proceedings.
+      - title: "Guidance to financial institutions"
+        text: |
+          (1) The Secretary of State may issue guidance to financial institutions on complying with this Part.
 
-      - (a) vest control of the cooperative in any person who is not an active worker member;
-      - (b) allow any person to take a share of revenue or profit by virtue of any role other than as an active worker member; or
-      - (c) impose financial penalties on members for exercising their right to refuse to provide services.
+          (2) Before doing so, the Secretary of State must consult—
 
-      (3) The cooperative must hold at least one general meeting of all members in each calendar year at which accounts are presented and members may raise any matter concerning the operation of the cooperative.
-  - num: '21'
-    title: Ancillary services at market rate
-    text: |
-      (1) A Sex Worker Cooperative may enter into contracts for ancillary services with persons who are not members of the cooperative.
+          - (a) the Financial Conduct Authority;
+          - (b) representatives of sex workers; and
+          - (c) representatives of the financial services industry.
 
-      (2) "Ancillary services" means services genuinely necessary for the operation of the cooperative's premises, including—
+          (3) A failure to follow the guidance is not itself a contravention of this Part, but is admissible as evidence in proceedings under it.
+  - title: "Shared Premises and Cooperatives"
+    clauses:
+      - title: "Shared premises"
+        text: |
+          (1) Any number of sex workers may provide sexual services from the same premises, without a licence and without forming a cooperative.
 
-      - (a) cleaning and maintenance;
-      - (b) security;
-      - (c) booking and scheduling software;
-      - (d) accountancy and legal services;
-      - (e) laundry; and
-      - (f) such other services as the Secretary of State may specify by regulations.
+          (2) Premises are "shared premises" if—
 
-      (3) The price paid for ancillary services must not exceed the market rate for equivalent services provided to comparable non-cooperative premises.
+          - (a) two or more sex workers provide sexual services there;
+          - (b) each of them keeps control of their own earnings; and
+          - (c) the premises are run only by sex workers who provide sexual services there, or by a sex worker cooperative.
 
-      (4) "Market rate" means the rate that would be charged by an arm's length supplier in the open market, as determined by independent valuation where disputed.
+          (3) Sex workers using shared premises may share the cost of rent, utilities, cleaning, security, reception and other services.
 
-      (5) A contract for ancillary services that requires payment above market rate is void to the extent of the excess.
+          (4) Premises do not stop being shared premises by reason only that other people supply support work or ancillary services there, or that a hired manager works there.
+      - title: "Sex worker cooperatives"
+        text: |
+          (1) A "sex worker cooperative" is a body that—
 
-      (6) Where a cooperative considers that it may be paying above market rate for any ancillary service, it may apply to the local authority for an independent valuation at the authority's expense.
+          - (a) is established to enable its members to provide sexual services from shared premises;
+          - (b) is owned and controlled only by its active worker members; and
+          - (c) has rules that comply with section 25.
 
-      (7) A person who enters into or enforces a contract for ancillary services knowing that the price exceeds market rate commits an offence under section 27.
-  - num: '22'
-    title: Employment within cooperatives
-    text: |
-      (1) A Sex Worker Cooperative may employ persons who are not active worker members to perform support functions that do not include the provision of sexual services.
+          (2) A body is not a sex worker cooperative if a person who is not an active worker member—
 
-      (2) Support functions include—
+          - (a) holds an ownership interest, a voting right or an entitlement to profit; or
+          - (b) controls it, directly or indirectly.
 
-      - (a) reception and administration;
-      - (b) security; and
-      - (c) cleaning and maintenance.
+          (3) An "active worker member" is a person aged 18 or over who has been accepted as a member under the body's rules and who—
 
-      (3) Persons employed under subsection (1) must be—
+          - (a) personally provides sexual services as a substantial part of their work within the cooperative;
+          - (b) intends to do so once the cooperative begins to operate; or
+          - (c) has done so, and is absent for no more than 12 months because of illness, disability, pregnancy, parental leave or caring responsibilities.
+      - title: "Who may run premises"
+        text: |
+          (1) A person is barred from running premises used for sex work if the person has been convicted of an offence listed in Schedule 2.
 
-      - (a) paid at least the national living wage;
-      - (b) employed under a contract of employment with full employment rights; and
-      - (c) not required to participate in or facilitate the provision of sexual services beyond administrative functions.
+          (2) A person "runs" premises if the person, alone or with others—
 
-      (4) A Sex Worker Cooperative may not employ any person as a manager, director, or officer whose functions include control over—
+          - (a) owns or controls a business that provides the premises to sex workers; or
+          - (b) manages the premises, or the work of people who provide sexual services there.
 
-      - (a) the prices charged by members for sexual services;
-      - (b) the allocation of work between members; or
-      - (c) the terms on which members may work.
-  - num: '23'
-    title: Publication requirements
-    text: |
-      (1) A Sex Worker Cooperative must publish annually—
+          (3) A person does not run premises by reason only of—
 
-      - (a) its total revenue for the year;
-      - (b) total payments to members;
-      - (c) total expenditure on ancillary services, identifying each category;
-      - (d) the number of active worker members; and
-      - (e) a statement that governance requirements under section 20 have been complied with.
+          - (a) providing sexual services there, without managing anyone else's work;
+          - (b) being employed there in a role that does not involve management;
+          - (c) being the landlord, if the landlord takes no part in the business carried on there; or
+          - (d) supplying an online service, such as web hosting, advertising or a content platform, to a sex worker or sex worker cooperative.
 
-      (2) Publication under subsection (1) must be made available to the licensing local authority and to members on request.
+          (4) A barred person may apply to the Crown Court to lift the bar, no earlier than 5 years after completing the sentence.
 
-      (3) A cooperative is not required to publish the names of its members or any information that would identify individual members.
+          (5) The court may lift the bar only if satisfied that the person is no longer a risk to people who provide sexual services.
 
-      (4) The local authority may inspect the accounts and records of a cooperative at any time on reasonable notice for the purpose of verifying compliance with this Part.
-  - num: '24'
-    title: Suspension and revocation of licences
-    text: |
-      (1) A local authority may suspend or revoke a licence granted under section 19 where satisfied that—
+          (6) A person who is not barred may run premises from which another person provides sexual services only if the person is—
 
-      - (a) the cooperative is no longer complying with the governance requirements under section 20;
-      - (b) the cooperative is paying above market rate for ancillary services in contravention of section 21;
-      - (c) a member or employee of the cooperative has been convicted of an offence under Part 5;
-      - (d) the cooperative has provided false or misleading information to the local authority; or
-      - (e) the premises no longer meet the minimum standards in Schedule 3.
+          - (a) a sex worker who provides sexual services there, or who has done so and is absent for a reason and period mentioned in section 22(3)(c);
+          - (b) a sex worker cooperative, or an active worker member acting under its rules; or
+          - (c) a hired manager.
 
-      (2) Before suspending or revoking a licence, the local authority must—
+          (7) A person within subsection (6)(a) or (b) may not run premises on behalf of, or for the profit of, a person who is not within either of those paragraphs.
 
-      - (a) give the cooperative written notice of the proposed action and the grounds for it;
-      - (b) allow the cooperative at least 28 days to make representations; and
-      - (c) consider any representations made.
+          (8) A "hired manager" is a person who does the work of a hired manager within the meaning of section 53(1C) of the Sexual Offences Act 2003.
+      - title: "Running premises unlawfully"
+        text: |
+          (1) A person commits an offence if the person runs premises from which another person provides sexual services, knowing that, or being reckless as to whether, another person does so there, and—
 
-      (3) A cooperative may appeal a decision to suspend or revoke its licence to a magistrates' court within 21 days of the decision.
+          - (a) the person is barred under section 23; or
+          - (b) section 23(6) and (7) do not allow the person to run them.
 
-      (4) A suspension or revocation does not take effect until any appeal under subsection (3) has been determined or the time for appeal has expired, whichever is earlier.
-- title: Anti-Extraction Offences
-  clauses:
-  - num: '25'
-    title: Offence of exploitative extraction from sex work
-    text: |
-      (1) A person commits an offence if they—
+          (2) A person commits an offence if the person—
 
-      - (a) receive, or are entitled to receive, a financial benefit derived from another person's sex work; and
-      - (b) the receipt does not fall within a permitted category in section 26 and Schedule 4.
+          - (a) runs premises from which another person provides sexual services; and
+          - (b) employs or allows someone to manage them, knowing that, or being reckless as to whether, that person is barred under section 23.
 
-      (2) For the purposes of this section—
+          (3) A person who commits an offence under this section is liable—
 
-      - (a) "financial benefit" includes money, money's worth, a share of revenue or profit, a reduction in debt, and any other economic advantage; and
-      - (b) "sex work" means the provision of sexual services for payment by a person aged 18 or over acting of their own free will.
+          - (a) on summary conviction, to imprisonment for a term not exceeding the general limit in a magistrates' court, or a fine, or both;
+          - (b) on conviction on indictment, to imprisonment for a term not exceeding 7 years, or a fine, or both.
+      - title: "Governance of cooperatives"
+        text: |
+          (1) The rules of a sex worker cooperative must provide for—
 
-      (3) It is a defence for a person charged with an offence under this section to prove on the balance of probabilities that they did not know and had no reasonable grounds to believe that the financial benefit they received was derived from sex work.
-  - num: '26'
-    title: Permitted categories of financial benefit
-    text: |
-      (1) The following categories of financial benefit derived from sex work do not constitute an offence under section 25—
+          - (a) one member, one vote on all significant decisions, including—
+            - (i) prices;
+            - (ii) working hours and conditions;
+            - (iii) admission and expulsion of members;
+            - (iv) distribution of revenue and profit;
+            - (v) appointment and removal of managers and officers;
+          - (b) profits to be shared in proportion to members' participation in the cooperative's work, or in another way that members unanimously agree;
+          - (c) a member's right to leave on reasonable notice without financial penalty; and
+          - (d) a member's right to refuse any client, act or service.
 
-      - (a) a sex worker retaining the whole or any part of their own earnings from sex work;
-      - (b) a member of a licensed Sex Worker Cooperative receiving a share of revenue distributed in accordance with the cooperative's rules under section 20;
-      - (c) a person employed by a Sex Worker Cooperative under section 22 receiving wages for support functions at no more than market rate;
-      - (d) a person providing ancillary services to a Sex Worker Cooperative under section 21 at no more than market rate;
-      - (e) a person providing ancillary services to an individual sex worker at no more than market rate; and
-      - (f) a certified worker-owned content platform under section 32 receiving fees from content creators that are applied in accordance with section 31.
+          (2) The rules must not—
 
-      (2) The permitted categories in subsection (1) are set out in full in Schedule 4, which also provides examples of conduct that does and does not fall within each category.
+          - (a) give control to a person who is not an active worker member;
+          - (b) allow a person to take a share of revenue or profit other than as an active worker member; or
+          - (c) penalise a member for refusing a client, act or service.
 
-      (3) The Secretary of State may by regulations amend Schedule 4 to add, remove, or modify permitted categories.
+          (3) The cooperative must hold a general meeting of all members at least once in each calendar year, at which accounts are presented.
+      - title: "Ancillary services"
+        text: |
+          (1) A sex worker cooperative may contract with persons who are not members for ancillary services.
 
-      (4) Regulations under subsection (3) are subject to the affirmative procedure.
-  - num: '27'
-    title: Exploitation through ancillary services
-    text: |
-      (1) A person commits an offence under this section if they—
+          (2) "Ancillary services" means goods, services or premises reasonably required for the work of a sex worker or sex worker cooperative, including—
 
-      - (a) provide ancillary services to a sex worker or Sex Worker Cooperative;
-      - (b) charge a price that exceeds market rate; and
-      - (c) knew or ought reasonably to have known at the time of contracting that—
-        - (i) the services were being provided in connection with sex work; and
-        - (ii) the price exceeded market rate.
+          - (a) premises;
+          - (b) cleaning, maintenance and laundry;
+          - (c) security;
+          - (d) reception, booking and scheduling;
+          - (e) accountancy and legal services;
+          - (f) advertising, web hosting and software; and
+          - (g) anything else specified in regulations made by the Secretary of State.
 
-      (2) It is a defence for a person charged under this section to prove on the balance of probabilities that the excess above market rate was due to a documented increase in the cost of providing the service that arose after the contract was entered into.
+          (3) Sections 33 and 34 make provision about overcharging for ancillary services.
 
-      (3) For the purposes of this section, "market rate" has the meaning given in section 21(4).
-  - num: '28'
-    title: Penalties
-    text: |
-      (1) A person convicted of an offence under section 25 on indictment is liable to imprisonment for a term not exceeding 14 years, or a fine, or both.
+          (4) A sex worker or sex worker cooperative that considers that it may be overcharged may ask the local authority for an independent valuation of the comparable range, and the local authority must obtain one unless the request is unreasonable.
 
-      (2) A person convicted of an offence under section 25 summarily is liable to imprisonment for a term not exceeding 12 months, or a fine not exceeding the statutory maximum, or both.
+          (5) The first valuation that a person asks for in any period of 12 months is free. The authority may charge for any other, up to what it cost to obtain. The Secretary of State must repay local authorities the cost of free valuations.
+      - title: "Employment by cooperatives"
+        text: |
+          (1) A sex worker cooperative may employ persons who are not active worker members in support roles, including reception, administration, security, cleaning and maintenance.
 
-      (3) A person convicted of an offence under section 27 on indictment is liable to imprisonment for a term not exceeding 5 years, or a fine, or both.
+          (2) A person employed under this section must not be required to provide, or take part in, sexual services.
 
-      (4) A person convicted of an offence under section 27 summarily is liable to imprisonment for a term not exceeding 12 months, or a fine not exceeding the statutory maximum, or both.
+          (3) A sex worker cooperative must not employ a person who is not an active worker member in a role that includes control over—
 
-      (5) The court may, in addition to any penalty under subsections (1) to (4), make a confiscation order under the Proceeds of Crime Act 2002 in respect of any benefit derived from the offence.
-  - num: '29'
-    title: Civil recovery
-    text: |
-      (1) A sex worker who has suffered loss as a result of exploitative extraction may bring civil proceedings to recover that loss independently of any criminal proceedings.
+          - (a) the prices members charge;
+          - (b) how work is allocated between members; or
+          - (c) the terms on which members work.
 
-      (2) In civil proceedings under this section the claimant need only prove their case on the balance of probabilities.
+          (4) Subsection (3)(b) does not prevent a hired manager from setting a rota, if the members have voted to allow it. The rota must keep to the working hours and conditions that the members have agreed, and the members may withdraw their permission by a vote at any time.
 
-      (3) Remedies available include—
+          (5) Nothing in this section limits any right of an employee under any other enactment.
+      - title: "Accounts of cooperatives"
+        text: |
+          (1) A sex worker cooperative must each year give its members a statement of—
 
-      - (a) damages equivalent to the total amount extracted;
-      - (b) additional damages not exceeding twice the amount extracted where the court is satisfied the extraction was deliberate; and
-      - (c) an injunction restraining further extraction.
+          - (a) its total revenue;
+          - (b) total payments to members;
+          - (c) spending on ancillary services, by category; and
+          - (d) the number of active worker members.
 
-      (4) Proceedings under this section must be brought within 6 years of the date on which the extraction occurred, or within 3 years of the date on which the claimant first knew or ought reasonably to have known of the extraction, whichever is later.
+          (2) A statement given to anyone who is not a member must leave out anything that could identify a member.
+      - title: "Confidentiality"
+        text: |
+          (1) Information obtained under this Part that identifies, or could identify, a person as a sex worker must not be disclosed except—
 
-      (5) Legal aid is available for proceedings under this section to persons who satisfy the means and merits criteria under the Legal Aid, Sentencing and Punishment of Offenders Act 2012, and the Lord Chancellor must have regard to the particular vulnerability of claimants in this context when setting eligibility criteria.
-  - num: '30'
-    title: Corporate liability
-    text: |
-      (1) Where an offence under this Part is committed by a body corporate and it is proved that the offence was committed with the consent or connivance of a director, manager, secretary, or other similar officer, that person as well as the body corporate commits the offence and is liable to be proceeded against accordingly.
+          - (a) with that person's consent;
+          - (b) so far as necessary for a function under this Part;
+          - (c) for the prevention, investigation or prosecution of a serious offence; or
+          - (d) under a court order.
 
-      (2) Where the affairs of a body corporate are managed by its members, subsection (1) applies in relation to acts or omissions of a member in connection with that management.
-- title: Worker-Owned Content Platforms
-  clauses:
-  - num: '31'
-    title: Definition and governance standards
-    text: |
-      (1) A "worker-owned content platform" is a platform that—
+          (2) A person who knowingly or recklessly discloses information in contravention of this section commits an offence, and is liable on summary conviction, or on conviction on indictment, to a fine.
 
-      - (a) operates in the United Kingdom;
-      - (b) enables persons to upload, distribute, or monetise content of a sexual nature; and
-      - (c) is owned and controlled exclusively by its active content creator members in accordance with this section.
+          (3) Information to which subsection (1) applies is exempt information for the purposes of the Freedom of Information Act 2000.
+      - title: "Other laws that apply to premises"
+        text: |
+          (1) The law on health and safety at work, fire safety, planning, building standards and housing applies to premises used for sex work as it applies to other premises used for business.
 
-      (2) "Active content creator member" means a person who—
+          (2) A public authority must not use its powers under that law to treat premises less favourably by reason only that they are used for sex work.
 
-      - (a) is aged 18 or over;
-      - (b) personally creates and uploads content to the platform as a substantial part of their use of it; and
-      - (c) holds a membership interest in the platform in accordance with its rules.
+          (3) The Secretary of State must publish guidance on safe working in premises used for sex work, after consulting sex workers and the organisations that represent them, local authorities and the Health and Safety Executive.
+  - title: "Exploitative Extraction and Overcharging"
+    clauses:
+      - title: "Offence of exploitative extraction"
+        text: |
+          (1) A person (D) commits an offence if—
 
-      (3) A platform is not a worker-owned content platform if—
+          - (a) D obtains a financial benefit from the provision of sexual services by another person (W);
+          - (b) D obtains it by exploitative conduct; and
+          - (c) D knows that, or is reckless as to whether, paragraphs (a) and (b) apply.
 
-      - (a) any person who is not an active content creator member holds any ownership interest, voting right, or entitlement to net revenue; or
-      - (b) it is controlled directly or indirectly by a person who is not an active content creator member.
+          (2) "Exploitative conduct" means—
 
-      (4) A worker-owned content platform must adopt and comply with rules providing for—
+          - (a) using force, threats, coercion or deception;
+          - (b) abusing W's vulnerability or W's dependence on D; or
+          - (c) requiring or taking a share of W's earnings.
 
-      - (a) one member, one vote on all significant decisions, including platform fees, content moderation policy, distribution of net revenue, and admission and expulsion of members;
-      - (b) all net revenue, after deduction of verified operating costs, to be distributed to active content creator members in proportion to their contribution or in such other manner as members unanimously agree;
-      - (c) operating costs to be independently verified annually; and
-      - (d) a right of any member to leave the platform and take their content with them on reasonable notice.
+          (3) Subsection (2)(c) does not apply to a payment for goods, services or premises supplied on terms comparable to those offered to customers who are not sex workers.
 
-      (5) A worker-owned content platform must meet the minimum governance requirements in Part 1 of Schedule 5 and the annual reporting requirements in Part 2 of that Schedule.
+          (4) A payment for finding, arranging or managing clients for W is not within subsection (3).
 
-      (6) "Net revenue" means total platform revenue less—
+          (5) "Financial benefit" includes money, money's worth, a share of revenue or profit, a reduction in debt and any other economic advantage.
 
-      - (a) verified costs of hosting, bandwidth, and technical infrastructure;
-      - (b) verified costs of payment processing;
-      - (c) verified staff costs for persons employed in technical and administrative roles who are not active content creator members; and
-      - (d) such other costs as the Secretary of State may specify by regulations, subject to the affirmative procedure.
+          (6) For the purposes of this section it does not matter whether W is aged 18 or over, or whether W consented to the provision of the services or to the exploitative conduct.
+      - title: "Conduct that is not exploitative extraction"
+        text: |
+          (1) A person does not commit an offence under section 31 by reason only of—
 
-      (7) A worker-owned content platform is subject to all requirements of the Online Safety Act 2023 and any other legislation applying to online platforms on the same basis as any other platform operating in the United Kingdom. This Part creates no additional regulatory requirements and confers no exemptions from existing requirements.
+          - (a) receiving a share of a sex worker cooperative's revenue or profit as an active worker member, under its rules;
+          - (b) sharing the cost of premises or services with other sex workers;
+          - (c) receiving wages for support work, or for the work of a hired manager, at a rate that does not depend on W's earnings;
+          - (d) receiving a gift, maintenance or household support from W;
+          - (e) receiving tax, or a payment required by an enactment or a court order; or
+          - (f) charging a price to which section 33 or 34 applies.
 
-      (8) The Secretary of State must publish governance standards consistent with this section and Schedule 5 to assist worker groups seeking to establish platforms under the Worker-Owned Adult Content Platform Investment Programme or otherwise.
-  - num: '32'
-    title: Certification for levy exemption and investment eligibility
-    text: |
-      (1) A platform that satisfies the Secretary of State that it meets the definition in section 31 is a "certified worker-owned content platform" for the purposes of—
+          (2) Section 31(2)(c) does not apply to a fee or share of revenue taken by the operator of an online platform for hosting or distributing content made by W. Schedule 6 limits those fees.
 
-      - (a) exemption from the Content Extraction Levy under the Finance Act; and
-      - (b) eligibility for investment under the Worker-Owned Adult Content Platform Investment Programme established under the Sovereign Wealth Fund Act.
+          (3) In subsection (2), "hosting or distributing content" includes live transmission. It does not include finding, arranging or managing clients for sexual services that W provides in person.
 
-      (2) The Secretary of State must maintain a public register of certified platforms.
+          (4) Subsection (1) does not apply where the person uses conduct within section 31(2)(a) or (b).
+      - title: "Offence of serious overcharging"
+        text: |
+          (1) A person (D) commits an offence if—
 
-      (3) Certification must be renewed annually, accompanied by independently verified accounts for the preceding year demonstrating continued compliance with section 31, including the requirements of Schedule 5.
+          - (a) D supplies ancillary services to a sex worker or sex worker cooperative;
+          - (b) the price grossly exceeds the comparable range;
+          - (c) D knows that it does; and
+          - (d) D charges that price because the customer is a sex worker or sex worker cooperative, or by taking advantage of the customer's reduced ability to obtain the supply elsewhere.
 
-      (4) The Secretary of State may revoke certification where satisfied that a platform no longer meets the requirements of section 31. Revocation takes effect 28 days after notice, during which the platform may make representations. A platform may appeal revocation to the First-tier Tribunal within 21 days.
+          (2) The "comparable range" is the range of prices charged in the open market, by suppliers dealing at arm's length, for comparable supplies to customers who are not sex workers.
 
-      (5) The Secretary of State must notify HMRC of all certifications and revocations. A platform's levy exemption takes effect from the date of certification and ceases on the date of revocation.
+          (3) In deciding what is comparable, account must be taken of any genuine difference in the cost or risk of making the supply.
 
-      (6) A platform that falsely represents itself as a certified worker-owned content platform commits an offence. A person convicted of that offence—
+          (4) No offence is committed if the price—
 
-      - (a) on indictment, is liable to imprisonment not exceeding 7 years, or a fine, or both; and
-      - (b) summarily, is liable to imprisonment not exceeding 12 months, or a fine not exceeding the statutory maximum, or both.
-- title: Consequential Amendments and Repeals
-  clauses:
-  - num: '33'
-    title: Amendments to the Sexual Offences Act 2003
-    text: |
-      (1) The Sexual Offences Act 2003 is amended as follows.
+          - (a) was set by a court or tribunal; or
+          - (b) was within the comparable range stated in an independent valuation obtained before the contract was made.
 
-      (2) Section 51A (soliciting) is repealed.
+          (5) Proceedings for an offence under this section may be brought only by or with the consent of the Director of Public Prosecutions.
+      - title: "Recovery of overcharges"
+        text: |
+          (1) If the price of ancillary services supplied to a sex worker or sex worker cooperative exceeds the upper end of the comparable range, the excess—
 
-      (3) Section 53A (paying for sexual services of a prostitute subjected to force) is repealed.
+          - (a) is not payable; and
+          - (b) if paid, may be recovered by the person who paid it.
 
-      (4) In section 52 (causing or inciting prostitution for gain), after subsection (1) insert—
+          (2) It does not matter whether the supplier knew that the price exceeded the comparable range.
 
-      > "(1A) An offence under this section is not committed by reason only of a person—
-      >
-      > - (a) participating in a Sex Worker Cooperative licensed under the Sex Work (Decriminalisation and Worker Protection) Act 2026; or
-      > - (b) providing ancillary services at market rate to a sex worker or Sex Worker Cooperative within the meaning of that Act."
+          (3) Proceedings must be brought within 6 years of the payment.
 
-      (5) In section 53 (controlling prostitution for gain), after subsection (1) insert—
+          (4) "Comparable range" has the meaning given in section 33(2) and (3).
+      - title: "Penalties"
+        text: |
+          (1) A person who commits an offence under section 31 is liable—
 
-      > "(1A) An offence under this section is not committed by reason only of a person—
-      >
-      > - (a) participating as an active worker member in a Sex Worker Cooperative licensed under the Sex Work (Decriminalisation and Worker Protection) Act 2026; or
-      > - (b) exercising governance rights within such a cooperative in accordance with its rules."
-  - num: '34'
-    title: Amendments to the Sexual Offences Act 1956
-    text: |
-      (1) The following sections of the Sexual Offences Act 1956 are repealed—
+          - (a) on summary conviction, to imprisonment for a term not exceeding the general limit in a magistrates' court, or a fine, or both;
+          - (b) on conviction on indictment, to imprisonment for a term not exceeding 14 years, or a fine, or both.
 
-      - (a) section 33 (keeping a brothel);
-      - (b) section 33A (keeping a brothel used for prostitution);
-      - (c) section 34 (landlord letting premises for use as a brothel); and
-      - (d) section 35 (tenant permitting premises to be used as a brothel).
-  - num: '35'
-    title: Amendments to the Street Offences Act 1959
-    text: |
-      (1) Section 1 of the Street Offences Act 1959 (loitering or soliciting) is repealed.
-  - num: '36'
-    title: Amendments to the Policing and Crime Act 2009
-    text: |
-      (1) Section 19 of the Policing and Crime Act 2009 (paying for sexual services) is repealed.
+          (2) A person who commits an offence under section 33 is liable—
 
-      (2) Sections 21 and 22 of that Act (closure orders in relation to premises associated with prostitution) are repealed.
-  - num: '37'
-    title: Amendments to the Modern Slavery Act 2015
-    text: |
-      (1) In section 3 of the Modern Slavery Act 2015 (meaning of exploitation), after subsection (3) insert—
+          - (a) on summary conviction, to imprisonment for a term not exceeding the general limit in a magistrates' court, or a fine, or both;
+          - (b) on conviction on indictment, to imprisonment for a term not exceeding 2 years, or a fine, or both.
+      - title: "Civil recovery for exploitative extraction"
+        text: |
+          (1) A person who has suffered loss because of conduct within section 31(1)(a) and (b) may bring civil proceedings against the person responsible, whether or not anyone has been prosecuted.
 
-      > "(3A) For the avoidance of doubt, the provision of sexual services by a person who is not subject to force, threats, fraud, coercion, or any scheme or arrangement which places them in a position of vulnerability does not constitute exploitation for the purposes of this Act."
-  - num: '38'
-    title: Further consequential amendments
-    text: |
-      (1) Schedule 6 contains further consequential amendments to primary and secondary legislation.
+          (2) Subsection (1) applies whether or not the claimant—
 
-      (2) The Secretary of State may by regulations make such further amendments to any enactment as appear necessary or expedient in consequence of this Act.
+          - (a) was aged 18 or over; or
+          - (b) provided the sexual services of their own free will.
 
-      (3) Regulations under subsection (2) that amend primary legislation are subject to the affirmative procedure.
+          (3) The court may—
 
-      (4) Other regulations under subsection (2) are subject to the negative procedure.
-  - num: '39'
-    title: Repeals
-    text: |
-      Schedule 7 contains repeals.
-- title: Interpretation, Commencement and Extent
-  clauses:
-  - num: '40'
-    title: Definitions
-    text: |
-      (1) In this Act—
+          - (a) award damages equal to the amount extracted;
+          - (b) award additional damages of up to twice that amount, if satisfied that the extraction was deliberate; and
+          - (c) grant an injunction.
 
-      **"active content creator member"** has the meaning given in section 31(2);
+          (4) Proceedings must be brought within whichever of these periods ends later—
 
-      **"active worker member"** has the meaning given in section 18(3);
+          - (a) 6 years beginning with the date of the extraction;
+          - (b) 3 years beginning with the date on which the claimant first knew, or ought reasonably to have known, of it.
 
-      **"ancillary services"** has the meaning given in section 21(2);
+          (5) Neither period begins until the claimant is 18.
 
-      **"certified worker-owned content platform"** has the meaning given in section 32(1);
+          (6) Paragraph 4 of Schedule 4 makes civil legal aid available for proceedings under this section.
+      - title: "Offences by bodies corporate"
+        text: |
+          (1) If an offence under this Act committed by a body corporate is proved to have been committed with the consent or connivance of a director, manager, secretary or similar officer, that person also commits the offence.
 
-      **"disregarded conviction or caution"** means a conviction or caution disregarded under section 6;
+          (2) If the affairs of a body corporate are managed by its members, subsection (1) applies to a member's acts or omissions in managing it.
+  - title: "Amendment of the Sexual Offences Act 2003"
+    clauses:
+      - title: "Amendment of the Sexual Offences Act 2003"
+        text: |
+          (1) The Sexual Offences Act 2003 is amended as follows.
 
-      **"financial benefit"** has the meaning given in section 25(2)(a);
+          (2) In section 52 (causing or inciting prostitution for gain), after subsection (1) insert—
 
-      **"financial institution"** has the meaning given in section 14(3);
+          > "(1A) A person does not commit an offence under this section by reason only of an activity within section 53(1A)."
 
-      **"financial service"** has the meaning given in section 14(2);
+          (3) In section 53 (controlling prostitution for gain), after subsection (1) insert—
 
-      **"market rate"** means the rate that would be charged by an arm's length supplier in the open market for equivalent services, as determined by independent valuation where disputed;
+          > "(1A) A person does not commit an offence under this section by reason only of—
+          >
+          > - (a) working from shared premises, or sharing their costs;
+          > - (b) taking part in the running of a sex worker cooperative as an active worker member, in accordance with its rules;
+          > - (c) carrying out support work for a sex worker or a sex worker cooperative as an employee or contractor;
+          > - (d) supplying ancillary services, unless the supply is an offence under section 33 of the Sex Work (Decriminalisation and Worker Protection) Act 2027; or
+          > - (e) doing the work of a hired manager.
+          >
+          > (1B) Subsection (1A) does not apply if the person uses force, threats, coercion or deception, or if the person whose activities are controlled is under 18.
+          >
+          > (1C) A person does the work of a hired manager if—
+          >
+          > - (a) the person is employed or engaged by sex workers who provide sexual services at the premises, or by a sex worker cooperative, under a written contract, in the specific role of managing premises used for sex work or the work done there;
+          > - (b) what the person does is within that role;
+          > - (c) the person's pay does not depend on the earnings of anyone who provides sexual services;
+          > - (d) the person does not engage in exploitative conduct, as defined in section 31(2) to (4) of that Act (whether or not that section is in force); and
+          > - (e) the person is not barred from running premises under section 23 of that Act.
+          >
+          > (1D) Expressions used in subsection (1A) and in that Act have the same meaning as in that Act."
 
-      **"net revenue"** has the meaning given in section 31(6);
+          (4) In section 53A (paying for sexual services of a prostitute subjected to force etc)—
 
-      **"qualifying offence"** has the meaning given in section 7;
+          - (a) in subsection (1), after paragraph (c) insert "and (d) A knows, or has reasonable grounds to suspect, that C has engaged in exploitative conduct";
+          - (b) in subsection (2), omit paragraph (b).
 
-      **"Sex Worker Cooperative"** has the meaning given in section 18(1);
+          (5) In section 136A (closure orders: meaning of specified offences), after subsection (2) insert—
 
-      **"sex work"** means the provision of sexual services for payment by a person aged 18 or over acting of their own free will, and "sex worker" is to be construed accordingly;
+          > "(2A) An offence under section 52 or 53 is a specified prostitution offence only if it involves—
+          >
+          > - (a) force, threats, coercion, deception or the abuse of a person's vulnerability; or
+          > - (b) a person under 18."
+  - title: "Worker-Owned Platforms and Premises"
+    clauses:
+      - title: "Meaning of worker-owned content platform"
+        text: |
+          (1) A "worker-owned content platform" is an online platform that—
 
-      **"worker-owned content platform"** has the meaning given in section 31(1).
+          - (a) operates in the United Kingdom;
+          - (b) enables persons to upload, distribute or earn money from content of a sexual nature; and
+          - (c) is owned and controlled only by its active content creator members.
 
-      (2) References to a person "acting of their own free will" do not include a person acting under force, threats, deception, or coercion within the meaning of the Modern Slavery Act 2015.
-  - num: '41'
-    title: Commencement
-    text: |
-      (1) Parts 1, 2, 3, and 8 come into force on the day this Act receives Royal Assent.
+          (2) An "active content creator member" is a person aged 18 or over who—
 
-      (2) Parts 4, 5, and 6 come into force on such day as the Secretary of State may by regulations appoint, being no later than 12 months after Royal Assent.
+          - (a) personally creates content and uploads it to the platform as a substantial part of their use of it; and
+          - (b) holds a membership interest under the platform's rules.
 
-      (3) Part 7 comes into force on the same day as Parts 1 and 2.
+          (3) A platform is not a worker-owned content platform if a person who is not an active content creator member—
 
-      (4) Regulations under subsection (2) may appoint different days for different provisions.
-  - num: '42'
-    title: Transitional arrangements
-    text: |
-      (1) During the period between the commencement of Part 1 and the commencement of Part 4—
+          - (a) holds an ownership interest, a voting right or an entitlement to net revenue; or
+          - (b) controls it, directly or indirectly.
 
-      - (a) the offences abolished by Part 1 do not apply; and
-      - (b) persons operating premises for the provision of sexual services by consenting adults are not yet required to hold a licence under Part 4.
+          (4) The platform's rules must provide for—
 
-      (2) The Secretary of State must, within 6 months of commencement of Part 4, publish guidance for sex workers and cooperatives on compliance with Parts 4, 5, and 6.
+          - (a) one member, one vote on all significant decisions, including fees, content moderation, distribution of net revenue, and admission and expulsion of members;
+          - (b) all net revenue to be distributed to active content creator members in proportion to their contribution, or in another way that members unanimously agree;
+          - (c) operating costs to be independently verified each year; and
+          - (d) a member's right to leave on reasonable notice and take their content with them.
 
-      (3) A person who, before the commencement of Part 5, received a financial benefit from sex work that would have constituted an offence under section 25 may not be prosecuted under that section for conduct occurring before commencement.
+          (5) The platform must meet the requirements of Schedule 3.
 
-      (4) The disregard of convictions and cautions under Part 2 takes effect automatically on Royal Assent and does not require any action by the person concerned. The deletion of records under section 10 must be completed within 6 months of Royal Assent.
-  - num: '43'
-    title: Extent
-    text: |
-      (1) This Act extends to England and Wales, Scotland, and Northern Ireland.
+          (6) "Net revenue" means total platform revenue less the verified costs of—
 
-      (2) The provisions of this Act relating to sexual offences, licensing, and criminal law (Parts 1, 2, 4, 5, and 7) extend to England and Wales only, as sexual offences and licensing law are devolved matters in Scotland and Northern Ireland.
+          - (a) hosting, bandwidth and technical infrastructure;
+          - (b) payment processing;
+          - (c) staff who are not active content creator members; and
+          - (d) anything else specified in regulations made by the Secretary of State.
 
-      (3) The following provisions extend to the whole of the United Kingdom—
+          (7) This Part does not affect the application of the Online Safety Act 2023, or of any other enactment, to a platform.
+      - title: "Certification"
+        text: |
+          (1) The Secretary of State must certify a platform that applies for certification and shows that it is a worker-owned content platform.
 
-      - (a) Part 3 (financial non-discrimination), as financial services regulation is a reserved matter;
-      - (b) Part 6 (worker-owned content platforms), as online regulation and levy exemption are reserved matters; and
-      - (c) Part 8 (interpretation, commencement, and extent).
+          (2) Certification has effect for the purposes of—
 
-      (4) The legislative consent of the Scottish Parliament is required for any provision of this Act that would modify the legislative competence of the Scottish Parliament or the executive competence of the Scottish Ministers.
+          - (a) any enactment that charges a tax or levy on revenue from sexual content and exempts platforms certified under this section; and
+          - (b) any public investment programme that is open to platforms certified under this section.
 
-      (5) The legislative consent of the Northern Ireland Assembly is required for any provision of this Act that would, if contained in an Act of that Assembly, be within its legislative competence.
+          (3) The Secretary of State must keep a public register of certified platforms.
 
-      (6) The Scottish Government and Northern Ireland Executive are invited to introduce equivalent legislation in their respective jurisdictions to extend the decriminalisation provisions and historical conviction disregard in Parts 1 and 2 to those nations, so that the full policy framework applies consistently across the United Kingdom.
-  - num: '44'
-    title: Short title
-    text: |
-      This Act may be cited as the Sex Work (Decriminalisation and Worker Protection) Act 2026.
+          (4) Certification lasts for one year. An application to renew it must include independently verified accounts for the preceding year.
+
+          (5) The Secretary of State may revoke certification if satisfied that the platform is no longer a worker-owned content platform.
+
+          (6) Revocation takes effect 28 days after notice is given or, if an appeal is brought, when the appeal is determined or withdrawn.
+
+          (7) The platform may make representations within 14 days of the notice, and may appeal to the First-tier Tribunal within 28 days of it.
+
+          (8) The Secretary of State must tell His Majesty's Revenue and Customs of each certification and revocation while an enactment within subsection (2)(a) is in force.
+      - title: "False claims of certification"
+        text: |
+          (1) A person commits an offence if, in the course of operating a platform, the person knowingly or recklessly claims that the platform is certified under section 40 when it is not.
+
+          (2) A person who commits an offence under this section is liable—
+
+          - (a) on summary conviction in England and Wales, to imprisonment for a term not exceeding the general limit in a magistrates' court, or a fine, or both;
+          - (b) on summary conviction in Scotland, to imprisonment for a term not exceeding 12 months, or a fine not exceeding the statutory maximum, or both;
+          - (c) on summary conviction in Northern Ireland, to imprisonment for a term not exceeding 6 months, or a fine not exceeding the statutory maximum, or both;
+          - (d) on conviction on indictment, to imprisonment for a term not exceeding 7 years, or a fine, or both.
+      - title: "Public funding for a worker-owned content platform"
+        text: |
+          (1) The Secretary of State must make arrangements to fund the setting up of one worker-owned content platform.
+
+          (2) The recipient must be chosen by open competition, and must be a body that—
+
+          - (a) is within paragraph 1 of Schedule 3; and
+          - (b) is owned and controlled by its active content creator members before it receives any payment.
+
+          (3) Until the platform opens, a person aged 18 or over who has agreed to provide content for it is to be treated as an active content creator member.
+
+          (4) Funding must be paid in stages, each depending on progress agreed in advance, and must end no later than 3 years after the first payment.
+
+          (5) The Secretary of State must also arrange for expert advice and support, independent of the Secretary of State, to be offered to—
+
+          - (a) bodies that wish to apply for the funding, before the competition closes; and
+          - (b) the recipient, until the funding ends.
+
+          That advice and support must cover technology and security, online safety, law and data protection, finance and payments, and the running of cooperatives. The recipient is not required to follow it.
+
+          (6) The terms of the funding must require the recipient to—
+
+          - (a) involve people who do sex work in designing the platform;
+          - (b) check the age and identity of everyone who appears in content, without showing their legal names to customers;
+          - (c) give performers ways to block and report customers, and to share safety warnings with each other so far as data protection law allows;
+          - (d) remove quickly any content that was shared without consent;
+          - (e) apply for certification under section 40 when the platform opens; and
+          - (f) send the Secretary of State independently verified accounts each year, containing nothing that identifies a performer or customer.
+
+          (7) The recipient may also provide a service on which sex workers advertise. That service must—
+
+          - (a) charge a set price and not a share of earnings; and
+          - (b) be separate from the service that hosts content.
+
+          (8) The Secretary of State may not, by the terms of the funding or otherwise—
+
+          - (a) own or control the platform, or direct what lawful content it carries or whom it admits; or
+          - (b) obtain information that identifies a performer or customer. This does not limit any other enactment under which information must be disclosed.
+
+          (9) If the platform closes, is sold or stops being certified within 10 years of the first payment, the recipient must—
+
+          - (a) repay any money that it has not spent; and
+          - (b) transfer what was bought or made with the funding to another worker-owned content platform chosen by the Secretary of State or, if there is none, repay its value.
+
+          (10) Subsection (9) does not apply to a performer's own content or earnings.
+
+          (11) The total spent under this section, including on advice and support, must not exceed £50 million.
+
+          (12) The Secretary of State must report to Parliament each year on what has been spent and what it has achieved, until the funding ends.
+      - title: "Fund for premises run by sex workers"
+        text: |
+          (1) The Secretary of State must set up a fund to help sex workers take over premises used for sex work from other people, or set up premises of their own.
+
+          (2) The fund may support only—
+
+          - (a) a sex worker cooperative; or
+          - (b) two or more sex workers who will run the premises themselves and provide sexual services there.
+
+          (3) Support is a single award, of which—
+
+          - (a) no more than 20% is a grant; and
+          - (b) the rest is a loan, repayable over a period of 10 to 20 years.
+
+          (4) The interest rate on a loan must be fixed for the life of the loan. It must be no higher than the Secretary of State reasonably considers necessary to recover the cost of lending, including expected losses.
+
+          (5) An award may be used for—
+
+          - (a) buying or leasing premises, or taking over a lease;
+          - (b) equipment, repairs and safety measures; and
+          - (c) the costs of starting to operate.
+
+          (6) If an award is used to pay a person who ran the premises before, or a person connected with them—
+
+          - (a) the payment must not be more than an independent valuation of the lease, property or equipment bought;
+          - (b) nothing may be paid for goodwill, a name, a list of clients or expected profits; and
+          - (c) no payment may be made if the person is barred under section 23, or is being investigated or prosecuted for an offence listed in Schedule 2.
+
+          (7) Nothing in this section requires a person to sell, or affects any power to recover the proceeds of crime.
+
+          (8) The Secretary of State must arrange for business advice and services, independent of the Secretary of State, to be offered to applicants and to recipients until their loans are repaid. They must cover finance, law, tax, safety, the running of cooperatives, and how to recognise and report trafficking and exploitation.
+
+          (9) A recipient must send independently checked accounts to the fund each year, containing nothing that identifies a client.
+
+          (10) If premises stop being run by people allowed to run them under section 23 before the loan is repaid, the rest of the loan must be repaid at once. If that happens within 10 years of the award, the grant must be repaid as well.
+
+          (11) Section 29 applies to information obtained under this section as it applies to information obtained under Part 4.
+
+          (12) The total that the Secretary of State pays into the fund, including for advice and services, must not exceed £50 million. Repayments and interest must be kept in the fund and used for further awards, advice and services under this section. They do not count towards the £50 million.
+
+          (13) The fund must be open to applications at least 6 months before section 24 comes into force.
+
+          (14) The Secretary of State must report to Parliament each year on what has been paid out, repaid and lost, for as long as the fund is open or any loan is outstanding. The report must say whether the grant share and the interest rate should change to keep the fund going.
+  - title: "General"
+    clauses:
+      - title: "Review of this Act"
+        text: |
+          (1) The Secretary of State must appoint an independent person to review how this Act is working.
+
+          (2) The review must begin no later than 5 years after Part 5 comes into force, and must cover—
+
+          - (a) the safety, health and earnings of sex workers;
+          - (b) exploitation and trafficking;
+          - (c) premises used for sex work, including how safe they are, who runs them, how well the rules in section 23 work and whether any form of licensing is needed;
+          - (d) banking; and
+          - (e) the limits on platform fees, the platform funded under section 42 and the fund under section 43.
+
+          (3) The reviewer must consult sex workers and the organisations that represent them, local authorities and the police.
+
+          (4) The reviewer must report within 12 months of starting, and the Secretary of State must lay the report before Parliament.
+
+          (5) The Secretary of State must publish a response within 6 months of receiving the report, stating whether the law should change.
+      - title: "Regulations"
+        text: |
+          (1) Regulations under this Act are to be made by statutory instrument.
+
+          (2) A statutory instrument containing any of the following may not be made unless a draft has been laid before, and approved by a resolution of, each House of Parliament—
+
+          - (a) regulations under section 8(4), 26(2)(g) or 39(6)(d);
+          - (b) regulations under paragraph 1(c) of Schedule 3 or paragraph 3 of Schedule 6;
+          - (c) regulations under section 47(2) that amend or repeal an Act.
+
+          (3) Any other statutory instrument containing regulations under this Act, except regulations under section 50 (commencement), is subject to annulment in pursuance of a resolution of either House of Parliament.
+      - title: "Interpretation"
+        text: |
+          (1) In this Act—
+
+          **"active content creator member"** has the meaning given in section 39(2);
+
+          **"active worker member"** has the meaning given in section 22(3);
+
+          **"ancillary services"** has the meaning given in section 26(2);
+
+          **"comparable range"** has the meaning given in section 33(2) and (3);
+
+          **"disregarded"**, in relation to a conviction or caution, means disregarded under section 7 or 8;
+
+          **"financial institution"** and **"financial service"** have the meanings given in section 16;
+
+          **"net revenue"** has the meaning given in section 39(6);
+
+          **"sex work"** means the provision of sexual services for payment by a person aged 18 or over, and **"sex worker"** is to be read accordingly;
+
+          **"sex worker cooperative"** has the meaning given in section 22;
+
+          **"sexual services"** means—
+
+          - (a) sexual activity with, or in the presence of, a client;
+          - (b) sexual activity performed for a client by live transmission; and
+          - (c) making and supplying content of a sexual nature in which the person supplying it appears;
+
+          **"shared premises"** has the meaning given in section 21;
+
+          **"worker-owned content platform"** has the meaning given in section 39.
+
+          (2) References to an offence listed in Schedule 1 include attempting, conspiring, encouraging, assisting or inciting its commission.
+
+          (3) A conviction includes a finding that a person did the act charged, and a caution includes a reprimand or warning.
+      - title: "Consequential amendments and repeals"
+        text: |
+          (1) Schedule 4 contains consequential amendments, and Schedule 5 contains repeals.
+
+          (2) The Secretary of State may by regulations make further provision that is consequential on this Act, including provision amending or repealing an Act.
+      - title: "Transitional provision"
+        text: |
+          (1) The abolition of an offence by section 1(1)(b) or 3 does not affect liability for conduct before the abolition took effect.
+
+          (2) Sections 31 and 33 do not apply to conduct before Part 5 comes into force.
+
+          (3) Section 34 applies to a payment made after Part 5 comes into force, whenever the contract was made. Schedule 6 applies to accounting years that begin after Part 5 comes into force.
+
+          (4) Section 24 applies only to premises run after it comes into force, but a conviction can lead to a bar under section 23 whether it was before or after this Act was passed.
+
+          (5) The Secretary of State must publish guidance for sex workers and cooperatives on Parts 4 and 5 before those Parts come fully into force.
+      - title: "Extent"
+        text: |
+          (1) This Act extends to England and Wales only, except as provided by subsection (2).
+
+          (2) The following extend to England and Wales, Scotland and Northern Ireland—
+
+          - (a) section 12, and section 10 so far as it applies to immigration and nationality decisions;
+          - (b) Part 3 (financial non-discrimination);
+          - (c) Part 7 (worker-owned platforms and premises), except section 43, and Schedule 3;
+          - (d) Schedule 6 (platform fees), and section 37 so far as it applies to an offence under that Schedule; and
+          - (e) this Part, except section 47(1) and Schedules 4 and 5.
+      - title: "Commencement"
+        text: |
+          (1) The following come into force on the day on which this Act is passed—
+
+          - (a) sections 1, 2, 4, 5 and 6;
+          - (b) section 3, so far as it applies to shared premises;
+          - (c) Parts 2 and 3;
+          - (d) sections 21, 22 and 26(2);
+          - (e) Part 6 and section 43;
+          - (f) this Part, except section 47(1); and
+          - (g) section 47(1) and Schedules 4 and 5, so far as they relate to provisions in force on that day.
+
+          (2) The rest of this Act comes into force on such day as the Secretary of State may by regulations appoint.
+
+          (3) The day appointed must be no later than 12 months after the day on which this Act is passed.
+
+          (4) Section 3, so far as it is not already in force, section 24, Part 5 and Schedule 6 must be brought into force on the same day.
+
+          (5) Regulations under this section may appoint different days for different purposes, subject to subsection (4).
+      - title: "Short title"
+        text: |
+          This Act may be cited as the Sex Work (Decriminalisation and Worker Protection) Act 2027.
 schedules:
-- title: Offences abolished
-  text: |
-    *Section 1*
+  - title: "Offences to which Part 2 applies"
+    text: |
+      *Sections 7 and 8*
 
-    The following offences are abolished by this Act—
+      **Part 1 — Automatic disregard**
 
-    1. Loitering or soliciting for the purposes of prostitution: section 1, Street Offences Act 1959.
+      1. An offence under section 1 of the Street Offences Act 1959 (loitering or soliciting for the purposes of prostitution).
 
-    2. Soliciting by a person in a street or public place: section 51A, Sexual Offences Act 2003.
+      **Part 2 — Disregard on application**
 
-    3. Paying for sexual services of a prostitute subjected to force: section 53A, Sexual Offences Act 2003.
+      {:start="2"}
+      2. An offence under section 33, 33A, 35 or 36 of the Sexual Offences Act 1956. The condition is that the person was a sex worker who provided sexual services from the premises.
 
-    4. Keeping a brothel: section 33, Sexual Offences Act 1956.
+      3. An offence under a byelaw, local Act or subordinate legislation relating to offering or advertising sexual services. The condition is that the services were to be provided by the person convicted or cautioned.
 
-    5. Keeping a brothel used for prostitution: section 33A, Sexual Offences Act 1956.
+      4. Any other offence, including one under a repealed enactment, of offering, advertising or providing sexual services. The conditions are that the services were to be provided by the person convicted or cautioned, and that the conduct would not be an offence if it took place after this Act came fully into force.
+  - title: "Offences that bar a person from running premises"
+    text: |
+      *Section 23*
 
-    6. Landlord letting premises for use as a brothel: section 34, Sexual Offences Act 1956.
+      1. An offence under section 1, 2 or 4 of the Modern Slavery Act 2015 (slavery, human trafficking and related offences).
 
-    7. Tenant permitting premises to be used as a brothel: section 35, Sexual Offences Act 1956.
+      2. An offence under sections 57 to 59A of the Sexual Offences Act 2003 (trafficking for sexual exploitation) before those sections were repealed.
 
-    8. Paying for sexual services: section 19, Policing and Crime Act 2009.
+      3. An offence under sections 47 to 50 of the Sexual Offences Act 2003 (sexual exploitation of children).
 
-    9. Any offence under a byelaw, local Act, or subordinate legislation relating to soliciting or loitering for the purposes of prostitution.
-- title: Qualifying offences for the purposes of Part 2
-  text: |
-    *Section 7*
+      4. An offence under section 52 or 53 of the Sexual Offences Act 2003 (causing, inciting or controlling prostitution for gain), where the person exploited was under 18 or was subject to force, threats, deception or coercion.
 
-    **Part 1 — Offences automatically qualifying for disregard**
+      5. An offence under section 31 of this Act (exploitative extraction).
 
-    The following offences are qualifying offences for the purposes of section 7—
+      6. An offence under section 24 of this Act (running premises unlawfully).
 
-    1. Loitering or soliciting for the purposes of prostitution: section 1, Street Offences Act 1959.
+      7. An offence under the law of another country that would be an offence within paragraphs 1 to 5 if done in England and Wales.
+  - title: "Worker-owned content platforms: requirements"
+    text: |
+      *Section 39(5)*
 
-    2. Soliciting by a person in a street or public place: section 51A, Sexual Offences Act 2003.
+      **Part 1 — Governance**
 
-    3. Paying for sexual services of a prostitute subjected to force: section 53A, Sexual Offences Act 2003 — where the person convicted was the person providing the sexual services, not the person paying.
+      1. The platform must be operated by—
 
-    4. Keeping a brothel: section 33, Sexual Offences Act 1956 — where the person convicted was themselves a sex worker working from the premises.
+      - (a) a co-operative society registered under the Co-operative and Community Benefit Societies Act 2014;
+      - (b) a company limited by guarantee whose members are all active content creator members; or
+      - (c) a body of another kind specified in regulations made by the Secretary of State.
 
-    5. Keeping a brothel used for prostitution: section 33A, Sexual Offences Act 1956 — where the person convicted was themselves a sex worker working from the premises.
+      {:start="2"}
+      2. The Secretary of State may specify a kind of body under paragraph 1(c) only if satisfied that it ensures ownership and control by active content creator members.
 
-    6. Paying for sexual services: section 19, Policing and Crime Act 2009.
+      3. The rules must provide that—
 
-    7. Any offence under a byelaw, local Act, or subordinate legislation relating to soliciting or loitering for the purposes of prostitution.
+      - (a) no member has more than one vote;
+      - (b) only active content creator members may hold shares, membership interests or voting rights;
+      - (c) the platform may not be sold or transferred to anyone else unless at least 75% of all members vote for it; and
+      - (d) on dissolution, any surplus goes to the current members or to a successor worker-owned body.
 
-    8. Any offence under any enactment that has been repealed, whose essence was the offering, advertising, or provision of sexual services by the person who was to provide those services, where the conduct would not have been an offence had this Act been in force at the time.
+      {:start="4"}
+      4. Operating costs deducted in calculating net revenue must be—
 
-    **Part 2 — Notes**
+      - (a) necessary for operating the platform;
+      - (b) paid to suppliers dealing at arm's length, at open market prices; and
+      - (c) verified each year by a qualified auditor.
 
-    1. An offence under paragraph 4 or 5 of Part 1 only qualifies where the person convicted was a sex worker themselves working from the premises. A person convicted of keeping a brothel solely for the purpose of exploiting other workers does not qualify under this Schedule.
+      **Part 2 — Annual reporting**
 
-    2. Where there is doubt as to the capacity in which a person was convicted under paragraph 4 or 5, the person may apply for a certificate of disregard under section 12. The Secretary of State must apply the principle in section 13(4) that doubt is to be resolved in favour of the applicant.
+      {:start="5"}
+      5. A certified platform must each year send the Secretary of State—
 
-    3. A conviction for an offence under paragraph 3 qualifies only where the convicted person was the person providing the sexual services. A conviction where the person convicted was paying for services does not qualify.
-- title: Licensing standards for Sex Worker Cooperatives
-  text: |
-    *Section 19*
+      - (a) independently verified accounts;
+      - (b) its total revenue;
+      - (c) its operating costs, by category;
+      - (d) the net revenue distributed to members;
+      - (e) the number of active content creator members; and
+      - (f) a statement of whether it still meets the requirements of section 39 and this Schedule.
 
-    **Part 1 — Premises standards**
+      {:start="6"}
+      6. The Secretary of State may publish summaries of this information, but not anything that identifies a member.
+  - title: "Consequential amendments"
+    text: |
+      *Section 47(1)*
 
-    1. Premises must comply with all applicable building regulations and fire safety requirements.
+      **Part 1 — Equality and housing**
 
-    2. Premises must have adequate private spaces for the provision of services, including working rooms that can be secured from the inside.
+      1. In Schedule 9 to the Equality Act 2010 (work: exceptions), after paragraph 1 insert—
 
-    3. Premises must have sanitary facilities meeting the standards applicable to commercial premises under the Health and Safety at Work etc. Act 1974.
+      > "1A (1) A person does not contravene this Act by treating a sex worker differently in connection with the provision of sexual services, so far as that is a proportionate means of protecting the health or safety of the sex worker or a client.
+      >
+      > (2) This paragraph does not permit discrimination in membership of, or employment by, a sex worker cooperative.
+      >
+      > (3) "Sex worker", "sexual services" and "sex worker cooperative" have the same meaning as in the Sex Work (Decriminalisation and Worker Protection) Act 2027."
 
-    4. Premises must have a clear procedure for summoning assistance in the event of an emergency, known to all members.
+      {:start="2"}
+      2. Premises are not a house in multiple occupation for the purposes of section 254 of the Housing Act 2004 by reason only of their use as shared premises.
 
-    5. Premises must be capable of being locked and secured against unauthorised entry.
+      **Part 2 — Crime and legal aid**
 
-    **Part 2 — Health and safety standards**
+      {:start="3"}
+      3. In paragraph 8 of Schedule 2 to the Proceeds of Crime Act 2002 (lifestyle offences: prostitution and child sex), after sub-paragraph (2) insert—
 
-    1. A cooperative must maintain a first aid kit accessible to all members.
+      > "(3) An offence under section 24 (running premises unlawfully) or 31 (exploitative extraction) of the Sex Work (Decriminalisation and Worker Protection) Act 2027."
 
-    2. A cooperative must have a written policy on sexual health, including access to sexual health resources and support for members who request it.
+      {:start="4"}
+      4. Civil legal services provided in relation to proceedings under section 36 are to be treated as described in Part 1 of Schedule 1 to the Legal Aid, Sentencing and Punishment of Offenders Act 2012. This does not affect the means and merits tests under that Act.
+  - title: "Repeals"
+    text: |
+      *Section 47(1)*
 
-    3. A cooperative must not require any member to work whilst unwell.
+      **Part 1 — Repeals**
 
-    4. A cooperative must maintain records of any incident involving violence or threatened violence on the premises and must report such incidents to the police unless the affected member specifically objects.
+      1. In the Street Offences Act 1959, sections 1 and 1A and the Schedule.
 
-    **Part 3 — Welfare standards**
+      2. In the Sexual Offences Act 1956, sections 33 to 36.
 
-    1. A cooperative must have a written policy on member welfare, including a process for raising concerns confidentially.
+      3. In the Sexual Offences Act 2003, section 51A.
 
-    2. A cooperative must ensure that no member is pressured by other members or by any third party to provide any particular service or to work at any particular time.
+      4. In the Policing and Crime Act 2009, sections 16, 17 and 19.
+  - title: "Platform fees"
+    text: |
+      *Section 32(2)*
 
-    3. A cooperative must provide all new members with written information about—
-       - (a) their rights as a member;
-       - (b) their right to refuse any service or client; and
-       - (c) relevant support services and organisations.
+      **Part 1 — The limit on fees**
 
-    4. A cooperative must conduct an annual welfare review with each member.
+      1. (1) This Schedule applies to the operator of an online platform that takes a fee or a share of revenue for hosting or distributing content of a sexual nature made by a person ("a performer") who is habitually resident in the United Kingdom.
 
-    **Part 4 — Local authority inspection**
+         (2) It applies wherever the operator is based.
 
-    1. The licensing local authority may inspect the premises of a cooperative at any time on reasonable notice for the purpose of verifying compliance with this Schedule.
+         (3) It does not apply to a platform that is certified under section 40.
 
-    2. An inspection must not be carried out in a manner that unnecessarily disrupts the operation of the cooperative or exposes members to identification.
+      2. (1) The total that the operator takes from performers' earnings in an accounting year must not exceed the permitted amount.
 
-    3. Inspectors must be trained in working with sex workers and must comply with any guidance issued by the Secretary of State on conducting inspections sensitively.
-- title: Permitted categories of financial benefit
-  text: |
-    *Section 26*
+         (2) The permitted amount is the operator's relevant costs for that year plus the permitted margin.
 
-    **Part 1 — The permitted categories**
+         (3) "Relevant costs" are costs that are—
 
-    **Category A — Worker's own earnings**
+         - (a) necessary for hosting, distributing or taking payment for performers' content, including the costs of moderation, age checks and complying with the law;
+         - (b) fairly attributable to content made by the performers to whom this Schedule applies; and
+         - (c) no higher than the open market price, whoever is paid.
 
-    A sex worker retaining the whole or any part of their own earnings from sex work. This includes earnings retained after deducting reasonable personal business expenses.
+         (4) Relevant costs do not include dividends or other payments to owners as owners, or any tax or levy on profits or revenue.
 
-    *Example: A sex worker charges a client £200. They retain the full £200. Category A applies.*
+      3. (1) The permitted margin is 2.5% of relevant costs.
 
-    **Category B — Cooperative revenue sharing**
+         (2) The Secretary of State may by regulations change the percentage in sub-paragraph (1).
 
-    A member of a licensed Sex Worker Cooperative receiving a share of the cooperative's revenue distributed in accordance with its rules under section 20. The share must be calculated by reference to the member's participation in the cooperative's work.
+         (3) The percentage must be no more than the Secretary of State considers a reasonable return for running an efficient platform.
 
-    *Example: Four members of a cooperative share revenue at the end of the month in proportion to the hours each worked. Category B applies.*
+         (4) Before making the regulations the Secretary of State must consult OFCOM, performers and platform operators.
 
-    *Example: One member receives 40% of all revenue because they "manage" the cooperative without performing sex work. Category B does not apply. The offence under section 25 is committed.*
+      **Part 2 — Accounts and repayment**
 
-    **Category C — Cooperative employment**
+      {:start="4"}
+      4. (1) The operator must publish its fees.
 
-    Wages paid to a person employed by a cooperative under section 22 for genuine support functions at no more than market rate.
+         (2) Within 6 months of the end of each accounting year the operator must publish, and send to OFCOM, a statement verified by an independent auditor of—
 
-    *Example: A receptionist employed by a cooperative at the national living wage receives their monthly wages. Category C applies.*
+         - (a) the total taken from performers' earnings;
+         - (b) its relevant costs, by category;
+         - (c) the permitted amount; and
+         - (d) any excess.
 
-    **Category D — Ancillary services to a cooperative**
+         (3) The statement must not identify a performer.
 
-    Payment for ancillary services provided to a Sex Worker Cooperative under section 21 at no more than market rate, independently verified where disputed.
+      5. (1) The operator must repay any excess to performers within 3 months of the date by which the statement is due.
 
-    *Example: A cleaning company charges a cooperative £150 per week for cleaning services. The market rate for equivalent cleaning is £120–£180 per week. Category D applies.*
+         (2) Each performer's share is in proportion to the fees taken from that performer's earnings in the year.
 
-    *Example: A landlord charges a cooperative £2,000 per week for premises worth £400 per week on the open market. Category D does not apply. The offence under section 27 is committed.*
+         (3) A performer may recover an unpaid share as a debt, within 6 years of the date by which it was due.
 
-    **Category E — Ancillary services to an individual worker**
+         (4) A term of a contract that waives or limits a right under this Schedule has no effect.
 
-    Payment for ancillary services provided to an individual sex worker at no more than market rate.
+      6. (1) If an operator does not comply with paragraph 4 or 5, the court may, on the application of OFCOM or a performer, order it to comply.
 
-    *Example: An accountant charges a sex worker £500 per year to prepare their tax return, the same rate charged to other self-employed clients. Category E applies.*
+         (2) If no verified statement has been published, OFCOM or a court may estimate the permitted amount and any excess from the information that it has.
 
-    **Category F — Worker-owned platform fees**
+         (3) "The court" means the High Court or, in Scotland, the Court of Session.
 
-    Fees received by a certified worker-owned content platform under section 32, where those fees are applied in accordance with the platform's governance rules and distributed to active content creator members as net revenue.
+      **Part 3 — Penalties and restriction orders**
 
-    **Part 2 — Conduct not within any permitted category**
+      {:start="7"}
+      7. (1) OFCOM may require an operator to pay a penalty if satisfied that it has not complied with paragraph 4 or 5.
 
-    The following are examples of conduct that does not fall within any permitted category—
+         (2) The penalty must be appropriate and proportionate, and no more than 10% of the operator's worldwide revenue in its most recent complete accounting year.
 
-    1. An agent or manager taking a percentage of a sex worker's earnings in exchange for arranging bookings or clients.
+         (3) If the operator belongs to a group, the worldwide revenue is that of the whole group, and each member of the group is liable for the penalty.
 
-    2. A landlord charging above market rate for premises used for sex work.
+         (4) Before imposing a penalty OFCOM must give the operator notice of its reasons and the proposed amount, and at least 28 days to respond.
 
-    3. A person taking a share of a sex worker's earnings in exchange for "protection."
+         (5) The operator may appeal to the Upper Tribunal within 28 days of the decision.
 
-    4. A corporate platform retaining net revenue from sex worker-created content for the benefit of shareholders.
+         (6) A penalty is recoverable as a civil debt and must be paid into the Consolidated Fund.
 
-    5. A person requiring a sex worker to hand over a portion of their earnings as a condition of working in a particular location.
+         (7) Paying a penalty does not remove the duty to repay performers.
 
-    6. A person posing as a service provider but providing no genuine service of value.
-- title: 'Worker-owned content platform: governance requirements'
-  text: |
-    *Sections 31 and 32*
+         (8) A penalty may not be imposed for conduct for which the operator has been convicted under this Schedule.
 
-    **Part 1 — Minimum governance requirements**
+      8. (1) OFCOM may apply to the court for a restriction order if an operator—
 
-    1. The platform must be incorporated as—
-       - (a) a cooperative society registered under the Co-operative and Community Benefit Societies Act 2014;
-       - (b) a company limited by guarantee where all guarantee members are active content creator members; or
-       - (c) such other structure as the Secretary of State may approve by regulations, being a structure that ensures genuine worker ownership and control.
+         - (a) has failed to comply with paragraph 4 or 5, or to pay a penalty under paragraph 7; and
+         - (b) is still failing to comply after OFCOM has given it at least 28 days' written notice that it intends to apply.
 
-    2. The platform's articles or rules must provide that—
-       - (a) each active content creator member has one vote, and no member may hold more than one vote by any means;
-       - (b) no person who is not an active content creator member may hold shares, membership interests, or voting rights;
-       - (c) the platform may not be sold or transferred to any person who is not an active content creator member without a vote of at least 75% of all members; and
-       - (d) on dissolution, any surplus assets are distributed to current members or to a successor worker-owned body, and not to any external investor.
+         (2) A restriction order may require a person who provides any of the following to stop providing it to the platform, so far as the platform is used by people in the United Kingdom—
 
-    3. Operating costs deducted before distribution of net revenue to members must be—
-       - (a) genuinely necessary for the operation of the platform;
-       - (b) paid to arm's length suppliers at market rate; and
-       - (c) independently verified annually by a qualified auditor.
+         - (a) payment services;
+         - (b) advertising services;
+         - (c) search results that promote the platform; or
+         - (d) internet access to the platform.
 
-    **Part 2 — Annual reporting**
+         (3) If the operator has not paid a penalty under paragraph 7, and the time for appealing has ended or any appeal has failed, the court must make an order requiring every provider of internet access to the public in the United Kingdom to block access to the platform. The court may refuse only if satisfied that the order would be disproportionate.
 
-    1. A certified worker-owned content platform must submit to the Secretary of State annually—
-       - (a) independently verified accounts;
-       - (b) total revenue for the year;
-       - (c) total operating costs, itemised by category;
-       - (d) total net revenue distributed to members;
-       - (e) the number of active content creator members; and
-       - (f) a statement that governance requirements continue to be met.
+         (4) In any other case the court may make a restriction order only if satisfied that—
 
-    2. The Secretary of State may publish summaries of the information submitted under paragraph 1 but must not publish information that identifies individual members.
-- title: Consequential amendments
-  text: |
-    *Section 38*
+         - (a) other steps have failed or are unlikely to work; and
+         - (b) the order is proportionate, having regard to its effect on performers and on the person who must comply with it.
 
-    **Equality Act 2010**
+         (5) The order must give performers a reasonable time to withdraw their earnings and copy their content before it takes effect, and must state when it ends.
 
-    1. In Schedule 9 to the Equality Act 2010 (work: exceptions), after paragraph 1 insert—
+         (6) The operator, a performer or a person who must comply with the order may apply to the court to vary or end it.
 
-    > "1A Sex work
-    >
-    > (1) It is not a contravention of this Act to treat a person differently in connection with the lawful provision of sexual services where the treatment is reasonably necessary for the protection of the health or safety of that person or of clients.
-    >
-    > (2) This paragraph does not permit discrimination on grounds of a protected characteristic in relation to membership of a Sex Worker Cooperative or employment in any capacity by such a cooperative."
+         (7) The court must end the order if satisfied that the operator has complied.
 
-    **Housing Act 2004**
+         (8) "The court" has the meaning given in paragraph 6(3).
 
-    {:start="2"}
-    2. In section 254 of the Housing Act 2004 (meaning of HMO), after subsection (6) insert—
+         (9) In this Schedule "OFCOM" means the Office of Communications.
 
-    > "(6A) Premises licensed as a Sex Worker Cooperative under the Sex Work (Decriminalisation and Worker Protection) Act 2026 are not a house in multiple occupation by reason only of their use for the provision of sexual services."
+      **Part 4 — Offences**
 
-    **Licensing Act 2003**
+      {:start="9"}
+      9. (1) An operator commits an offence if—
 
-    {:start="3"}
-    3. After section 4 of the Licensing Act 2003 (general duties of licensing authorities), insert—
+         - (a) the total that it takes in an accounting year grossly exceeds the permitted amount;
+         - (b) it knows that it does; and
+         - (c) it has not repaid the excess by the date required by paragraph 5(1).
 
-    > "4A Sex Worker Cooperatives
-    >
-    > A licensing authority exercising its functions under this Act in relation to premises that are also licensed as a Sex Worker Cooperative under the Sex Work (Decriminalisation and Worker Protection) Act 2026 must have regard to the national minimum licensing standards published by the Secretary of State under section 19(6) of that Act."
-- title: Repeals
-  text: |
-    *Section 39*
+         (2) Proceedings for an offence under this paragraph may be brought in England and Wales only by or with the consent of the Director of Public Prosecutions, and in Northern Ireland only by or with the consent of the Director of Public Prosecutions for Northern Ireland.
 
-    | Enactment | Extent of repeal |
-    |-----------|-----------------|
-    | Sexual Offences Act 1956 | Sections 33, 33A, 34, and 35 |
-    | Street Offences Act 1959 | Section 1 |
-    | Sexual Offences Act 2003 | Section 51A; section 53A |
-    | Policing and Crime Act 2009 | Sections 19, 21, and 22 |
+      10. A person commits an offence by knowingly or recklessly including false or misleading information in a statement under paragraph 4.
+
+      11. A person who commits an offence under this Schedule is liable—
+
+         - (a) on summary conviction in England and Wales, to imprisonment for a term not exceeding the general limit in a magistrates' court, or a fine, or both;
+         - (b) on summary conviction in Scotland, to imprisonment for a term not exceeding 12 months, or a fine not exceeding the statutory maximum, or both;
+         - (c) on summary conviction in Northern Ireland, to imprisonment for a term not exceeding 6 months, or a fine not exceeding the statutory maximum, or both;
+         - (d) on conviction on indictment, to imprisonment for a term not exceeding 2 years, or a fine, or both.
+  - title: "Offences abolished"
+    text: |
+      *Section 1*
+
+      The following offences are abolished by this Act—
+
+      1. Loitering or soliciting for the purposes of prostitution: section 1, Street Offences Act 1959.
+
+      2. Soliciting by a person in a street or public place: section 51A, Sexual Offences Act 2003.
+
+      3. Paying for sexual services of a prostitute subjected to force: section 53A, Sexual Offences Act 2003.
+
+      4. Keeping a brothel: section 33, Sexual Offences Act 1956.
+
+      5. Keeping a brothel used for prostitution: section 33A, Sexual Offences Act 1956.
+
+      6. Landlord letting premises for use as a brothel: section 34, Sexual Offences Act 1956.
+
+      7. Tenant permitting premises to be used as a brothel: section 35, Sexual Offences Act 1956.
+
+      8. Paying for sexual services: section 19, Policing and Crime Act 2009.
+
+      9. Any offence under a byelaw, local Act, or subordinate legislation relating to soliciting or loitering for the purposes of prostitution.
+  - title: "Qualifying offences for the purposes of Part 2"
+    text: |
+      *Section 7*
+
+      **Part 1 — Offences automatically qualifying for disregard**
+
+      The following offences are qualifying offences for the purposes of section 7—
+
+      1. Loitering or soliciting for the purposes of prostitution: section 1, Street Offences Act 1959.
+
+      2. Soliciting by a person in a street or public place: section 51A, Sexual Offences Act 2003.
+
+      3. Paying for sexual services of a prostitute subjected to force: section 53A, Sexual Offences Act 2003 — where the person convicted was the person providing the sexual services, not the person paying.
+
+      4. Keeping a brothel: section 33, Sexual Offences Act 1956 — where the person convicted was themselves a sex worker working from the premises.
+
+      5. Keeping a brothel used for prostitution: section 33A, Sexual Offences Act 1956 — where the person convicted was themselves a sex worker working from the premises.
+
+      6. Paying for sexual services: section 19, Policing and Crime Act 2009.
+
+      7. Any offence under a byelaw, local Act, or subordinate legislation relating to soliciting or loitering for the purposes of prostitution.
+
+      8. Any offence under any enactment that has been repealed, whose essence was the offering, advertising, or provision of sexual services by the person who was to provide those services, where the conduct would not have been an offence had this Act been in force at the time.
+
+      **Part 2 — Notes**
+
+      1. An offence under paragraph 4 or 5 of Part 1 only qualifies where the person convicted was a sex worker themselves working from the premises. A person convicted of keeping a brothel solely for the purpose of exploiting other workers does not qualify under this Schedule.
+
+      2. Where there is doubt as to the capacity in which a person was convicted under paragraph 4 or 5, the person may apply for a certificate of disregard under section 12. The Secretary of State must apply the principle in section 13(4) that doubt is to be resolved in favour of the applicant.
+
+      3. A conviction for an offence under paragraph 3 qualifies only where the convicted person was the person providing the sexual services. A conviction where the person convicted was paying for services does not qualify.
+  - title: "Licensing standards for Sex Worker Cooperatives"
+    text: |
+      *Section 19*
+
+      **Part 1 — Premises standards**
+
+      1. Premises must comply with all applicable building regulations and fire safety requirements.
+
+      2. Premises must have adequate private spaces for the provision of services, including working rooms that can be secured from the inside.
+
+      3. Premises must have sanitary facilities meeting the standards applicable to commercial premises under the Health and Safety at Work etc. Act 1974.
+
+      4. Premises must have a clear procedure for summoning assistance in the event of an emergency, known to all members.
+
+      5. Premises must be capable of being locked and secured against unauthorised entry.
+
+      **Part 2 — Health and safety standards**
+
+      1. A cooperative must maintain a first aid kit accessible to all members.
+
+      2. A cooperative must have a written policy on sexual health, including access to sexual health resources and support for members who request it.
+
+      3. A cooperative must not require any member to work whilst unwell.
+
+      4. A cooperative must maintain records of any incident involving violence or threatened violence on the premises and must report such incidents to the police unless the affected member specifically objects.
+
+      **Part 3 — Welfare standards**
+
+      1. A cooperative must have a written policy on member welfare, including a process for raising concerns confidentially.
+
+      2. A cooperative must ensure that no member is pressured by other members or by any third party to provide any particular service or to work at any particular time.
+
+      3. A cooperative must provide all new members with written information about—
+         - (a) their rights as a member;
+         - (b) their right to refuse any service or client; and
+         - (c) relevant support services and organisations.
+
+      4. A cooperative must conduct an annual welfare review with each member.
+
+      **Part 4 — Local authority inspection**
+
+      1. The licensing local authority may inspect the premises of a cooperative at any time on reasonable notice for the purpose of verifying compliance with this Schedule.
+
+      2. An inspection must not be carried out in a manner that unnecessarily disrupts the operation of the cooperative or exposes members to identification.
+
+      3. Inspectors must be trained in working with sex workers and must comply with any guidance issued by the Secretary of State on conducting inspections sensitively.
+  - title: "Permitted categories of financial benefit"
+    text: |
+      *Section 26*
+
+      **Part 1 — The permitted categories**
+
+      **Category A — Worker's own earnings**
+
+      A sex worker retaining the whole or any part of their own earnings from sex work. This includes earnings retained after deducting reasonable personal business expenses.
+
+      *Example: A sex worker charges a client £200. They retain the full £200. Category A applies.*
+
+      **Category B — Cooperative revenue sharing**
+
+      A member of a licensed Sex Worker Cooperative receiving a share of the cooperative's revenue distributed in accordance with its rules under section 20. The share must be calculated by reference to the member's participation in the cooperative's work.
+
+      *Example: Four members of a cooperative share revenue at the end of the month in proportion to the hours each worked. Category B applies.*
+
+      *Example: One member receives 40% of all revenue because they "manage" the cooperative without performing sex work. Category B does not apply. The offence under section 25 is committed.*
+
+      **Category C — Cooperative employment**
+
+      Wages paid to a person employed by a cooperative under section 22 for genuine support functions at no more than market rate.
+
+      *Example: A receptionist employed by a cooperative at the national living wage receives their monthly wages. Category C applies.*
+
+      **Category D — Ancillary services to a cooperative**
+
+      Payment for ancillary services provided to a Sex Worker Cooperative under section 21 at no more than market rate, independently verified where disputed.
+
+      *Example: A cleaning company charges a cooperative £150 per week for cleaning services. The market rate for equivalent cleaning is £120–£180 per week. Category D applies.*
+
+      *Example: A landlord charges a cooperative £2,000 per week for premises worth £400 per week on the open market. Category D does not apply. The offence under section 27 is committed.*
+
+      **Category E — Ancillary services to an individual worker**
+
+      Payment for ancillary services provided to an individual sex worker at no more than market rate.
+
+      *Example: An accountant charges a sex worker £500 per year to prepare their tax return, the same rate charged to other self-employed clients. Category E applies.*
+
+      **Category F — Worker-owned platform fees**
+
+      Fees received by a certified worker-owned content platform under section 32, where those fees are applied in accordance with the platform's governance rules and distributed to active content creator members as net revenue.
+
+      **Part 2 — Conduct not within any permitted category**
+
+      The following are examples of conduct that does not fall within any permitted category—
+
+      1. An agent or manager taking a percentage of a sex worker's earnings in exchange for arranging bookings or clients.
+
+      2. A landlord charging above market rate for premises used for sex work.
+
+      3. A person taking a share of a sex worker's earnings in exchange for "protection."
+
+      4. A corporate platform retaining net revenue from sex worker-created content for the benefit of shareholders.
+
+      5. A person requiring a sex worker to hand over a portion of their earnings as a condition of working in a particular location.
+
+      6. A person posing as a service provider but providing no genuine service of value.
+  - title: "Worker-owned content platform: governance requirements"
+    text: |
+      *Sections 31 and 32*
+
+      **Part 1 — Minimum governance requirements**
+
+      1. The platform must be incorporated as—
+         - (a) a cooperative society registered under the Co-operative and Community Benefit Societies Act 2014;
+         - (b) a company limited by guarantee where all guarantee members are active content creator members; or
+         - (c) such other structure as the Secretary of State may approve by regulations, being a structure that ensures genuine worker ownership and control.
+
+      2. The platform's articles or rules must provide that—
+         - (a) each active content creator member has one vote, and no member may hold more than one vote by any means;
+         - (b) no person who is not an active content creator member may hold shares, membership interests, or voting rights;
+         - (c) the platform may not be sold or transferred to any person who is not an active content creator member without a vote of at least 75% of all members; and
+         - (d) on dissolution, any surplus assets are distributed to current members or to a successor worker-owned body, and not to any external investor.
+
+      3. Operating costs deducted before distribution of net revenue to members must be—
+         - (a) genuinely necessary for the operation of the platform;
+         - (b) paid to arm's length suppliers at market rate; and
+         - (c) independently verified annually by a qualified auditor.
+
+      **Part 2 — Annual reporting**
+
+      1. A certified worker-owned content platform must submit to the Secretary of State annually—
+         - (a) independently verified accounts;
+         - (b) total revenue for the year;
+         - (c) total operating costs, itemised by category;
+         - (d) total net revenue distributed to members;
+         - (e) the number of active content creator members; and
+         - (f) a statement that governance requirements continue to be met.
+
+      2. The Secretary of State may publish summaries of the information submitted under paragraph 1 but must not publish information that identifies individual members.
+costs_money: true
 ---
 
 ## Introduction
 
-1. These Explanatory Notes relate to the Sex Work (Decriminalisation and Worker Protection) Bill. They have been prepared to assist the reader of the Bill and to help inform debate. They do not form part of the Bill and have not been endorsed by Parliament.
-
-## Summary
-
-{:start="2"}
-2. The Bill does five things. It decriminalises sex work between consenting adults, removing criminal penalties for workers and clients and repealing brothel-keeping offences. It provides for the automatic disregard and deletion of historical convictions and cautions for the offences it abolishes. It prohibits financial institutions from discriminating against sex workers. It creates a cooperative ownership and licensing framework for sex worker-run venues. It creates criminal and civil offences targeting the extraction of financial benefit from another person's sex work. It also defines worker-owned content platforms in terms that qualify them for exemption from the Content Extraction Levy established under the Finance Act.
+1. These Explanatory Notes relate to the Sex Work (Decriminalisation and Worker Protection) Bill. They have been prepared by Purple to help the reader and do not form part of the Bill.
 
 ## Policy background
 
-{:start="3"}
-3. The Bill draws on the evidence base from New Zealand's Prostitution Reform Act 2003, which demonstrates that full decriminalisation improves worker safety without increasing trafficking. The Bill's approach to cooperative ownership reflects the Purple Party's production/extraction framework: sex work is production by the worker; third-party extraction of revenue from that work without genuine value exchange is the harm the criminal law should address.
-4. The National Income Threshold established under the Social Security (National Income Threshold) Act is the structural foundation of this policy. Where no adult is compelled into sex work by economic necessity, the remaining choices are more genuinely free and more clearly deserving of legal protection.
+{:start="2"}
+2. Selling sex is not in itself an offence in England and Wales, and nor is buying it. But the law makes safe working hard. Street workers can be prosecuted for soliciting. Two workers who share a flat for safety can be treated as keeping a brothel. A criminal record can then follow a person into job, housing and immigration decisions.
+
+3. The Bill removes those offences for consenting adults. It draws on New Zealand's Prostitution Reform Act 2003. That Act lets up to four sex workers work together without an operator's certificate if each controls their own earnings. The Bill goes further and requires no certificate or licence at any size.
+
+4. The Bill treats sex work as work, and treats exploitation as the harm that the criminal law should address. It therefore keeps the offences that protect people who are forced, deceived or under 18. It adds a new offence of exploitative extraction, aimed at people who take a share of a sex worker's earnings.
+
+## Legal background
+
+{:start="5"}
+5. The main offences now are in the Street Offences Act 1959 (loitering or soliciting, by a person aged 18 or over), the Sexual Offences Act 1956 (brothel-keeping and related offences) and the Sexual Offences Act 2003. Section 51A of the 2003 Act covers buyers who solicit in public. Section 53A covers paying for the services of a person who has been subjected to force, threats, coercion or deception, whether or not the buyer could have known. Section 53 covers controlling prostitution for gain, and does not require force or coercion (*R v Massey* [2007] EWCA Crim 2664).
+
+6. The Protection of Freedoms Act 2012 allows convictions for certain same-sex offences to be disregarded on application. Section 116 of the Crime and Policing Act 2026 adds an automatic disregard for loitering or soliciting convictions and cautions received by people under 18, from 15 January 2027. Part 2 of the Bill extends automatic disregard to adults.
+
+7. Since 28 April 2026, payment providers must in general give 90 days' notice and specific reasons before ending new open-ended contracts. Part 3 builds on those rules.
 
 ## Territorial extent and application
 
-{:start="5"}
-5. This Act extends to England and Wales, Scotland, and Northern Ireland. The provisions relating to decriminalisation, historical conviction disregard, cooperative licensing, and anti-extraction offences (Parts 1, 2, 4, 5, and 7) extend to England and Wales only, as sexual offences and licensing are devolved matters. Financial non-discrimination (Part 3) and worker-owned content platforms (Part 6) extend to the whole of the United Kingdom, as financial services and online regulation are reserved matters. Legislative consent motions are required from the Scottish Parliament and the Northern Ireland Assembly. The Scottish Government and Northern Ireland Executive are invited to introduce equivalent legislation to extend the decriminalisation and historical conviction disregard provisions to those nations.
+{:start="8"}
+8. Most of the Bill extends to England and Wales only, because criminal law is largely devolved in Scotland and Northern Ireland.
+
+9. Part 3 (financial services), Part 7 (except the fund in clause 43) and Schedule 6 (platform fees) extend to the whole United Kingdom, as do the immigration effects of a disregard. Purple considers that these concern reserved matters, so legislative consent should not be needed. If any provision were found to be within devolved competence, consent would be sought under the usual convention.
+
+10. The disregard covers convictions and cautions under the law of England and Wales. Purple invites the Scottish Government and the Northern Ireland Executive to bring forward equivalent legislation.
 
 ## Commentary on clauses
 
-### Part 1 — Decriminalisation
+{:start="11"}
+11. Clauses 1 to 3 abolish the soliciting and brothel-keeping offences. Clause 1(2) stops existing prosecutions of sex workers for soliciting, because a conviction would be disregarded at once. Clause 2 confirms that paying a consenting adult is not an offence, and that no one can be required to provide sexual services.
 
-{:start="6"}
-6. Clauses 1 to 3 abolish the criminal offences that make sex work in practice extremely unsafe: soliciting, purchasing, and brothel-keeping. The Nordic model — criminalising buyers while leaving workers technically legal — is rejected on the evidence that it pushes the market underground and prevents workers from vetting clients openly or working in groups for safety. Schedule 1 lists every offence abolished.
-7. Clauses 4 and 5 are the essential savings provisions. Nothing in Part 1 affects trafficking or slavery offences under the Modern Slavery Act 2015, or any offence involving persons under 18. The Bill decriminalises consensual adult sex work only.
+12. Clause 4 preserves offences of trafficking, slavery and coercion. Clause 5 preserves every offence that protects people under 18, and ensures that no defendant has to prove a person's age.
 
-### Part 2 — Historical convictions: disregard and deletion
+13. Clause 6 makes contracts for sexual services valid, so that a worker can enforce payment. It also makes clear that consent can be withdrawn at any time and that no contract can override that.
 
-{:start="8"}
-8. Clauses 6 to 13 provide for the automatic disregard of historical convictions and cautions for the offences abolished by Part 1. This follows the model of the Protection of Freedoms Act 2012, which provided for the disregard of historical convictions for consensual same-sex offences. A disregard is stronger than a pardon: a pardon forgives the conviction but leaves it on record; a disregard treats the conviction as if it had never occurred for all legal purposes. Clause 9 makes clear that a disregarded conviction need not be disclosed in response to any question, however framed, and that failure to disclose does not give rise to liability.
-9. Clause 10 imposes an active duty on the Secretary of State to delete records — from the Police National Computer, the DBS database, and biometric databases — within 6 months of commencement. This is critical: the disregard is meaningless if the conviction remains on databases consulted by employers, landlords, and the Home Office.
-10. Clause 11 addresses the particular position of people whose immigration status has been affected by a qualifying conviction. A disregarded conviction is treated as if it never existed in immigration and nationality proceedings, and a review mechanism is provided for people who have previously been refused status or deported where a qualifying conviction was a material factor.
-11. Schedule 2 defines the qualifying offences with care. The brothel-keeping offences under sections 33 and 33A of the Sexual Offences Act 1956 qualify only where the convicted person was themselves a sex worker working from the premises — not where the person was exploiting others. The notes in Schedule 2 Part 2 and the doubt-resolution principle in clause 13(4) ensure that ambiguous cases are resolved in favour of the applicant.
+14. Clause 7 and Part 1 of Schedule 1 disregard soliciting convictions automatically. Clause 8 and Part 2 of Schedule 1 require an application for other offences, because the record will often not show whether the person was a sex worker. Convictions of buyers are not disregarded.
 
-### Part 3 — Financial non-discrimination
+15. Clause 9 excludes people who were also convicted of serious exploitation. Clause 10 sets out the effect of a disregard. Clause 11 requires records to be deleted, but keeps those needed to decide a dispute until it is resolved.
 
-{:start="12"}
-12. Clauses 14 to 17 address the practical exclusion of sex workers from the financial system. Banks and payment processors routinely debank sex workers despite the lawful status of their work. Without a bank account a worker cannot take card payments, pay tax, access credit, or build financial resilience. Clause 14 makes this unlawful. Clause 15 gives enforcement power to the FCA with fines up to 4% of UK revenue, consistent with GDPR enforcement levels and sufficient to be material for large institutions. Clause 16 creates an independent civil remedy.
+16. Clause 12 removes disregarded convictions from United Kingdom immigration and nationality decisions and allows past decisions to be reviewed. It cannot bind other countries. A person may still have to answer another country's visa questions under that country's law. Clauses 13 and 14 deal with certificates and applications. Clause 15 makes it an offence to disclose a disregarded conviction without authority.
 
-### Part 4 — Sex Worker Cooperative framework
+17. Clause 16 stops financial institutions refusing or withdrawing services because a customer does lawful sex work. It also covers the rules of payment systems. Clause 17 requires reasons on request, and requires the institution to explain itself once a customer shows facts suggesting discrimination. Clauses 18 to 20 deal with enforcement, compensation and guidance.
 
-{:start="13"}
-13. Clauses 18 to 24 create the Sex Worker Cooperative. A cooperative must be owned and controlled exclusively by active worker members on a one-member-one-vote basis. Revenue must be distributed to worker members. Ancillary services — cleaning, security, bookings — may be contracted from non-members but only at market rate, independently verified. Local authorities license cooperatives against minimum welfare and safety standards in Schedule 3. Licensing is explicitly not moral enforcement: Schedule 3 Part 4 requires inspectors to be trained in working with sex workers and to conduct inspections sensitively.
+18. Clause 21 allows sex workers to share premises without a licence, whatever their number. Clauses 22 and 25 define sex worker cooperatives for those who want to form one. Clause 22(3) protects members who are ill, pregnant, on parental leave or caring for someone.
 
-### Part 5 — Anti-extraction offences
+19. Clause 23 says who may run premises used for sex work: the sex workers who work there, their cooperative, or a manager hired by either. A company or other outside owner may not, even for a set charge. A landlord who charges rent and takes no part in the business is not running the premises. Nor is a website that sells a service to a sex worker or a cooperative. Schedule 6 limits what content platforms can take, and clause 31 covers a website that takes a share of earnings for arranging in-person work. Clause 23 and Schedule 2 also ban people convicted of trafficking or exploitation. A court can lift the ban after five years if the person is no longer a risk. Clause 24 makes it an offence, with a maximum of 7 years in prison, to run premises without being allowed to, or to let a barred person manage them. That is the present maximum for keeping a brothel used for prostitution. There is no register of premises or of sex workers.
 
-{:start="14"}
-14. Clause 25 creates the core offence: receiving a financial benefit from another person's sex work outside the permitted categories. Schedule 4 sets out in detail what is and is not permitted, with worked examples. Clause 26 makes clear what is permitted: a worker keeping their own earnings, cooperative revenue sharing, genuine employment, and ancillary services at market rate. Clause 27 addresses above-market-rate ancillary service charges — the landlord charging five times market rent knowing the tenant cannot complain. Civil recovery under clause 29 is critical: it allows workers to recoup extracted earnings without criminal proceedings, and legal aid eligibility is explicitly preserved.
+20. Clause 26 defines ancillary services, including rent, and allows a worker or cooperative to ask for an independent valuation. One a year is free, paid for by central government, and any more are charged at cost. Clauses 27 to 29 deal with employment, accounts and confidentiality. Clause 27(4) lets a hired manager set the rota if the members vote for it. Members still decide prices and working terms. Clause 30 applies ordinary safety, planning and housing law to premises, and stops authorities treating them worse because of the work done there.
 
-### Part 6 — Worker-owned content platforms
+21. Clause 31 creates the offence of exploitative extraction. The prosecution must prove exploitative conduct and knowledge or recklessness. It covers force, coercion, deception, abuse of vulnerability, and taking a share of a worker's earnings. It protects people who were coerced or under 18 as well as consenting adults.
 
-{:start="15"}
-15. Clauses 31 and 32 define worker-owned content platforms and provide for certification that qualifies them for exemption from the Content Extraction Levy and for investment under the Worker-Owned Adult Content Platform Investment Programme. This Part does not create a licensing regime — it creates a definition and a certification mechanism. Clause 31(5) makes the governance and annual reporting requirements in Schedule 5 part of that definition, so a platform that does not meet them cannot be certified. The regulatory framework governing online platforms, including age verification, content standards, and illegal content obligations, is the Online Safety Act 2023, which applies to worker-owned platforms on exactly the same basis as any other platform. Clause 31(7) makes this explicit. The investment programme itself is a policy instrument established under the Sovereign Wealth Fund Act, not this Bill. This Part simply defines what qualifies.
+22. These examples show how clauses 31 and 32 are meant to work.
+   - An agent takes 30% of a worker's fees for finding clients. This is an offence.
+   - A person takes a cut of earnings in return for "protection". This is an offence.
+   - A cooperative member is paid a share under the cooperative's rules. This is not an offence.
+   - A landlord charges a normal rent. This is not an offence.
+   - A card processor charges a worker its usual percentage. This is not an offence.
+   - A partner shares household bills with a worker. This is not an offence.
 
-### Part 7 — Consequential amendments and repeals
+23. Clause 32(2) and Schedule 6 set a separate rule for online platforms. A platform may take its costs plus 2.5%, and must repay anything above that to performers. Ofcom can fine a platform that does not publish its accounts or repay performers, up to 10% of its worldwide revenue. If a platform does not pay, Ofcom can ask a court to have it blocked. The court must order every internet provider in the United Kingdom to block it, unless that would be disproportionate. The court can also order payment, advertising and search companies to stop serving it. Knowingly taking far more, and not repaying it, is an offence. The rule protects performers who live in the United Kingdom, wherever the platform is based. Ministers can change the margin with Parliament's approval. The platform's profits could still be taxed. Clause 32(3) means that a website which arranges in-person bookings for a share of earnings is treated like any other agent. A platform that uses force, coercion or deception can be prosecuted under clause 31.
 
-{:start="16"}
-16. Clauses 33 to 39 and Schedules 6 and 7 make the necessary consequential changes. The amendments to the Sexual Offences Act 2003 sections 52 and 53 are particularly important: they make clear that participating in a licensed cooperative or providing genuine ancillary services at market rate is not an offence under the existing controlling prostitution provisions, which are not repealed and continue to apply to genuine exploitation.
+24. Clause 33 makes overcharging a crime only in serious cases. The price must grossly exceed the normal range, and the supplier must know that and be exploiting the customer's position. Clause 34 deals with ordinary overcharging through civil recovery, without needing to prove knowledge.
 
-### Part 8 — Interpretation, commencement and extent
+25. For example, similar premises let for £1,500 to £1,900 a month. A landlord who charges a sex worker £2,100 must repay the £200 above the range, but commits no offence. A landlord who knowingly charges £6,000 because the tenant is a sex worker may commit an offence.
 
-{:start="17"}
-17. Clause 41 staggers commencement. Decriminalisation, historical conviction disregard, and financial non-discrimination take effect on Royal Assent. The cooperative framework, the anti-extraction offences, and the worker-owned platform certification in Part 6 take effect on a day appointed by the Secretary of State, no later than 12 months after Royal Assent. Clause 42(4) clarifies that the disregard under Part 2 is automatic and the duty to delete records must be completed within 6 months of Royal Assent. Clause 43 makes clear that the Act extends to all of the United Kingdom, though the decriminalisation provisions extend to England and Wales only pending equivalent legislation in Scotland and Northern Ireland.
+26. Clause 35 sets maximum penalties. Clause 36 allows people to recover what was taken from them, and up to twice as much again where the extraction was deliberate. Clause 37 deals with company officers.
+
+27. Clause 38 amends the Sexual Offences Act 2003. It protects ordinary cooperation between workers from the offences in sections 52 and 53. It also protects a manager hired by sex workers or their cooperative for that specific role under a written contract, whose pay does not depend on anyone's earnings from sex work and who exploits nobody. Anyone else who controls another person's prostitution for gain still commits the offence, and the prosecution does not have to prove force. The clause keeps section 53A, but requires that the buyer knew, or had reasonable grounds to suspect, that the person had been exploited. It limits closure orders for adult premises to cases involving exploitation.
+
+28. Clauses 39 to 41 and Schedule 3 define and certify worker-owned content platforms. Certification creates no tax relief or funding of its own. It is there for clause 42 and for other legislation to use.
+
+29. Clause 42 requires the government to give a grant to set up one platform that is owned by the people who make its content, and to offer independent expert help. Spending is limited to £50 million. The cooperative owns it from the start. Ministers cannot control it or see who uses it. What was paid for with public money must stay with a worker-owned platform for at least 10 years, or be repaid. Clause 44 requires an independent review of the Act after 5 years.
+
+30. Clause 43 sets up a fund of up to £50 million. It lets sex workers take over premises from the people who run them now, or start their own. Up to 20% of each award is a grant, and the rest is a loan repaid over 10 to 20 years. The fund can pay for a lease, property or equipment at an independent valuation. It cannot pay for goodwill, because running a brothel is a crime under the present law. It cannot pay anyone who is banned from running premises or is under investigation for exploitation. Repayments stay in the fund and pay for new awards. The fund must open at least 6 months before the offence in clause 24 starts.
+
+31. Clauses 45 to 51 are general. Clause 50 brings decriminalisation of soliciting, premises run by the sex workers who use them, the disregard and the banking provisions into force at once. The rest of clause 3 cannot start before the new offences in clause 24 and Part 5, so that there is no period without controls.
 
 ## Financial implications
 
-{:start="18"}
-18. The Bill has the following estimated financial implications—
+{:start="32"}
+32. The Bill's effect on tax revenue has not been estimated. No source found for these Notes shows how many sex workers already declare their income. A 2019 report for the Home Office found that no data source allowed representative estimates of the number of sex workers.
 
-- **Historical conviction disregard**: Record deletion across the Police National Computer, DBS, and biometric databases is estimated as a one-off administrative cost of £5–15 million. The ongoing benefit to individuals — through improved employment prospects, housing access, and financial inclusion — is not directly quantifiable but is significant for an estimated 30,000–100,000 people with qualifying convictions or cautions on record.
-- **Income tax**: Bringing sex workers into the formal economy through financial inclusion and decriminalisation is estimated to generate £300–500 million annually in additional tax revenues, driven by increased declaration of income previously undeclared due to financial exclusion.
-- **Licensing administration**: Local authorities will incur costs estimated at £40–60 million annually across England and Wales. Licence fees may recover a proportion of this cost.
-- **FCA enforcement**: Estimated additional cost of £5–10 million annually in the first five years, declining as compliance improves.
-- **Legal aid**: Extension to civil recovery proceedings under clause 29 is estimated at £10–20 million annually.
-- **Net position**: Estimated net annual benefit of £220–420 million, with a one-off cost of £5–15 million for record deletion.
+33. The Bill would have costs: deleting records, deciding applications, setting up a worker-owned platform, the fund for premises, free valuations, Financial Conduct Authority enforcement, prosecutions and civil legal aid. Purple's Sex Work Reform policy gives estimates and sets out the assumptions behind them. They do not include the cost of overseeing platform fees.
 
-## Relationship with the Finance Act
+## Human rights
 
-{:start="19"}
-19. The Content Extraction Levy is established by the Finance Act. This Bill defines the conditions for the worker-owned platform exemption. The two pieces of legislation work together: this Bill sets the governance standard, the Finance Act sets the fiscal consequence.
+{:start="34"}
+34. The Bill supports the right to respect for private life in Article 8 of the European Convention on Human Rights, by removing criminal penalties for consensual conduct between adults and by deleting records. It supports Article 4 (slavery and forced labour) by keeping and adding offences against exploitation.
 
-## Parliamentary procedure
+35. The Bill engages the presumption of innocence in Article 6(2). It places no legal burden of proof on a defendant in criminal proceedings. The burden in clause 17(3) applies only in civil proceedings.
 
-{:start="20"}
-20. The Bill follows standard parliamentary procedure. Provisions extending to Scotland and Northern Ireland require legislative consent motions. Secondary legislation amending primary legislation is subject to the affirmative procedure; other secondary legislation is subject to the negative procedure.
+36. The limits on prices in clauses 33 and 34, and the rule in clause 23 on who may run premises, engage the right to property in Article 1 of Protocol 1. The rule on premises is meant to prevent exploitation, and it does not make unlawful anything that outside owners may lawfully do now. Purple considers the price limits proportionate, because they apply only above the normal market range and because a supplier's genuine costs and risks are taken into account. The limit on platform fees in Schedule 6 engages the same right. Purple considers it proportionate, because platforms keep their costs and a return on them, the margin can be changed, and penalties can be appealed. Restriction orders also engage freedom of expression in Article 10. Only a court can make one, and it can refuse one that would be disproportionate.
+
+## Delegated powers
+
+- **Clause 8(4):** the Secretary of State may add offences to Schedule 1 or change their conditions. Affirmative procedure.
+- **Clause 26(2)(g):** the Secretary of State may add to the list of ancillary services. Affirmative procedure.
+- **Clause 39(6)(d):** the Secretary of State may add costs that platforms can deduct from revenue. Affirmative procedure.
+- **Clause 47(2):** the Secretary of State may make consequential provision. Affirmative procedure if it amends or repeals an Act, and otherwise negative.
+- **Clause 50(2):** the Secretary of State may bring provisions into force, within 12 months. No parliamentary procedure.
+- **Schedule 3, paragraph 1(c):** the Secretary of State may specify other kinds of body that can operate a worker-owned platform. Affirmative procedure.
+- **Schedule 6, paragraph 3:** the Secretary of State may change the margin that platforms can keep. Affirmative procedure, after consulting Ofcom, performers and platform operators.
+
+## Existing law amended or repealed
+
+- **Sexual Offences Act 1956:** sections 33 to 36 repealed.
+- **Street Offences Act 1959:** sections 1 and 1A and the Schedule repealed.
+- **Sexual Offences Act 2003:** section 51A repealed; sections 52, 53, 53A and 136A amended.
+- **Policing and Crime Act 2009:** sections 16, 17 and 19 repealed.
+- **Equality Act 2010:** Schedule 9 amended.
+- **Proceeds of Crime Act 2002:** Schedule 2 amended.
+- **Housing Act 2004 and Legal Aid, Sentencing and Punishment of Offenders Act 2012:** their effect is modified by Schedule 4.
