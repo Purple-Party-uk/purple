@@ -8,9 +8,8 @@ bills: ["sex-work-bill"]
 nations: "The whole of the UK"
 costing: "estimate"
 when: "year1"
-image: "/assets/img/uploads/p23.jpg"
-image_alt: "Sex Worker"
-image_credit: "cottonbro studio"
+image: "/assets/img/uploads/p24.jpg"
+image_alt: "Sex Work is Work"
 paper: "/papers/justice/sex-work/"
 flagship: false
 ---
