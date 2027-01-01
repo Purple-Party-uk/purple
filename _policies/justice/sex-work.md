@@ -8,8 +8,8 @@ bills: ["sex-work-bill"]
 nations: "The whole of the UK"
 costing: "estimate"
 when: "year1"
-image: "/assets/img/uploads/p24.jpg"
-image_alt: "Sex Work is Work"
+image: "/assets/img/uploads/p25.jpg"
+image_alt: "Sex work is work"
 paper: "/papers/justice/sex-work/"
 flagship: false
 ---

@@ -5,8 +5,8 @@ policy_title: "Sex work decriminalisation"
 theme: "justice"
 summary: "Adults who sell sex should be able to work safely, keep a bank account and leave the work without a criminal record following them. We would decriminalise sex work between consenting adults, clear old soliciting records and prosecute the people who exploit sex workers."
 nations: "The whole of the UK"
-image: "/assets/img/uploads/p24.jpg"
-image_alt: "Sex Work is Work"
+image: "/assets/img/uploads/p25.jpg"
+image_alt: "Sex work is work"
 ---
 
 ## Summary
